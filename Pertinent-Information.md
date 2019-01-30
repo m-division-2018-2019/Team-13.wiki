@@ -49,23 +49,23 @@ Components:
 16. Stepper Motor 28BYJ48
 
 
-Components:
-1.  Arduino Mego +cable
-2.  IR Sensor
-3.  60 OR 30 RPM DC Motor
-4.  2 Channel
-5.  Potentiometer 10K
-6.  Breadboard 440 Points
-7.  Wire stripper
-8.  Single strand wire Packet
-9.  LED Assorted Colour
-10. Toy Servo SG 90
-11. Stepper Motor Driver ULN2003
-12. Jumper wire male to female and female to female
-13. 12V 2A adapter
-14. 7805 IC
-15. Resistor Box
-16. Stepper Motor 28BYJ48
+|Sl no.|Components|Mechanism and Working principle|
+|1.|  |Arduino Mego +cable|
+|2.| |IR Sensor|
+|3.| | 60 OR 30 RPM DC Motor|
+|4. | |2 Channel|
+|5.|  |Potentiometer 10K|
+|6.| |Breadboard 440 Points|
+|7.| | Wire stripper|
+|8.| | Single strand wire Packet|
+|9. | |LED Assorted Colour|
+|10.|| Toy Servo SG 90|
+|11.||Stepper Motor Driver ULN2003|
+|12.| |Jumper wire male to female and female to female|
+|13. ||12V 2A adapter|
+|14.| |7805 IC|
+|15.| |Resistor Box|
+|16.| |Stepper Motor 28BYJ48|
 
 
 
