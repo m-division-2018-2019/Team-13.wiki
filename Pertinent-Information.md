@@ -17,6 +17,6 @@ Gesture based robotics is slowly gaining its momentum in industrial applications
 
 ### Introduction
 
- Everyone wishes to control everything  sitting in one  chair and controlling things.In this project, we will design a simple Hand Gesture Controlled Robot using Arduino.Technically this robot is controlled by the tilt of the hand.  
+ Everyone wishes to control everything  sitting in one  chair and controlling things.In this project, we will design a simple Hand Gesture Controlled Robot using Arduino. Technically this robot is controlled by the tilt of the hand.A gesture controlled robot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the robot.  
 
 
