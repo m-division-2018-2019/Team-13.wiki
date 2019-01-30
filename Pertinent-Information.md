@@ -43,27 +43,34 @@ Components:
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
-
+## Components and their mechanism
 |S1 no.|Components            |Mechanism and Working principle                                            |
 |------|----------------------|---------------------------------------------------------------------------|
 |1.    | Arduino Uno          |activates the motor                                                        |
-|------|----------------------|---------------------------------------------------------------------------|
 |2.    |ADXL335 accelerometer |ability to capture intensity of physical activity and attached belt clip   |
-|------|----------------------|---------------------------------------------------------------------------|
 |3.    |433 MHz RF transmitter| used to transmit the signals to the receiver                              |
-|------|----------------------|---------------------------------------------------------------------------|
 |4.    |Breadboard            |  these are used for making temporary circuits and prototyping             |
-|------|----------------------|---------------------------------------------------------------------------|
 |5.    |Chassis and wheels    | Provides basic framework to your robot                                    |
-|------|----------------------|---------------------------------------------------------------------------|
 |6.    |Motor Driver L293D    |allows DC motor to drive on either direction                               |
-|------|----------------------|---------------------------------------------------------------------------|
-|7.    |jumper wires          | Used to interconnect the components of the breadboard with other equipment|
-|------|----------------------|---------------------------------------------------------------------------|  
+|7.    |jumper wires          | Used to interconnect the components of the breadboard with other equipment|  
 |8.    | 2 DC Motors          | used to convert Electrical energy into mechanical energy                  |
-|------|----------------------|---------------------------------------------------------------------------|
 |9.    |9 Volt Battery        | provides source of energy to drive the motor                              |
-|
+
+## Observations
+
+## Cost table
+|S1 no.|Components            |Source Link             | Cost|
+|------|----------------------|------------------------|-----|
+|1.    | Arduino Uno          |                        |     |
+|2.    |ADXL335 accelerometer |                        |     |
+|3.    |433 MHz RF transmitter|                        |     |
+|4.    |Breadboard            |                        |     |
+|5.    |Chassis and wheels    |                        |     |
+|6.    |Motor Driver L293D    |                        |     |
+|7.    |jumper wires          |                        |     |     
+|8.    | 2 DC Motors          |                        |     |
+|9.    |9 Volt Battery        |                        |     | 
+|      |  TOTAL               |                        |     |
 
 ### References
 1. https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
