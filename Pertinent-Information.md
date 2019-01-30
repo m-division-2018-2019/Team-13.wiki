@@ -31,41 +31,43 @@ Existing Solutions:
 
 
 Components:
-1.  Arduino Mego +cable
-2.  IR Sensor
-3.  60 OR 30 RPM DC Motor
-4.  2 Channel
-5.  Potentiometer 10K
-6.  Breadboard 440 Points
-7.  Wire stripper
-8.  Single strand wire Packet
-9.  LED Assorted Colour
-10. Toy Servo SG 90
-11. Stepper Motor Driver ULN2003
-12. Jumper wire male to female and female to female
-13. 12V 2A adapter
-14. 7805 IC
-15. Resistor Box
-16. Stepper Motor 28BYJ48
+1. Arduino Uno
+2.ADXL335 accelerometer
+3.433 MHz RF transmitter 
+4. Breadboard
+5. L293D Motor driver IC
+6.Chassis and wheels
+7.Motor Driver L293D
+8. jumper wires and 9 Volt Battery
+9. 2 DC Motors
 
 
-|Sl no.|Components|Mechanism and Working principle|
-|1.|  |Arduino Mego +cable|
-|2.| |IR Sensor|
-|3.| | 60 OR 30 RPM DC Motor|
-|4. | |2 Channel|
-|5.|  |Potentiometer 10K|
-|6.| |Breadboard 440 Points|
-|7.| | Wire stripper|
-|8.| | Single strand wire Packet|
-|9. | |LED Assorted Colour|
-|10.|| Toy Servo SG 90|
-|11.||Stepper Motor Driver ULN2003|
-|12.| |Jumper wire male to female and female to female|
-|13. ||12V 2A adapter|
-|14.| |7805 IC|
-|15.| |Resistor Box|
-|16.| |Stepper Motor 28BYJ48|
+
+|S1 no.|Components|Mechanism and Working principle|
+|1.| Arduino Uno|
+|2.|ADXL335 accelerometer|
+|3.|433 MHz RF transmitter| used to transmit the signals to the receiver| 
+|4.|Breadboard|  these are used for making temporary circuits and prototyping|
+|5.|L293D Motor driver IC|allows DC motor to drive on either direction|
+|6.|Chassis and wheels| Provides basic framework to your robot|
+|7.|jumper wires | Used to interconnect the components of the breadboard with other equipment|  
+|8.| 2 DC Motors| used to convert Electrical energy into mechanical energy|
+|9.|9 Volt Battery| provides source of energy to drive the motor |
+
+
+### References
+https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
+http://www.pjrc.com/teensy/td_libs_VirtualWire.htm..
+http://www.circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino
+http://www.electronicshub.org/hand-gesture-controlled-robot
+https://www.instructables.com/id/Gesture-controlled-robot-using-Arduino
+ https://www.quora.com/What-are-the-applications-of-accelerometer-based-gesture-controlled-robot/answer/Prathik-Gurudatt?ch=3&share=026c4fbd&srid=tDq0f
+
+
+
+
+
+
 
 
 
