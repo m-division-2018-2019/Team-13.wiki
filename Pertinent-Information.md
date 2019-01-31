@@ -40,9 +40,11 @@ Components:
 7. jumper wires 
 8. Led 
 9. Toy servo SG90
-
-10
-11
+10.Stepper motor 28BYJ48
+11.Stepper motor driver ULN 2003
+12.12V 2A adapter
+13.7805 IC
+14.Resistor box.
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
@@ -50,8 +52,8 @@ Components:
 |S1 no.|Components            |Mechanism and Working principle                                            |
 |------|----------------------|---------------------------------------------------------------------------|
 |1.    | Arduino mega 2560    |activates the motor                                                        |
-|2.    |ADXL335 accelerometer |ability to capture intensity of physical activity and attached belt clip   |
-|3.    |433 MHz RF transmitter| used to transmit the signals to the receiver                              |
+|2.    | IR sensor            |ability to capture intensity of physical activity and attached belt clip   |
+|3.    |2 channel relay       | used to transmit the signals to the receiver                              |
 |4.    |Breadboard            |  these are used for making temporary circuits and prototyping             |
 |5.    |Chassis and wheels    | Provides basic framework to your robot                                    |
 |6.    |Motor Driver L293D    |allows DC motor to drive on either direction                               |
@@ -64,8 +66,8 @@ Components:
 ## Cost table
 |S1 no.|Components            |Source Link             | Cost|
 |------|----------------------|------------------------|-----|
-|1.    | Arduino Uno          |                        |     |
-|2.    |ADXL335 accelerometer |                        |     |
+|1.    | Arduino mega 2560    |                        |     |
+|2.    |  IR sensor           |                        |     |
 |3.    |433 MHz RF transmitter|                        |     |
 |4.    |Breadboard            |                        |     |
 |5.    |Chassis and wheels    |                        |     |
