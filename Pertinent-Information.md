@@ -34,12 +34,15 @@ Components:
 1. Arduino mega 2560
 2. IR sensor
 3. 2 channel relay 
-4. Breadboard
+4. 60 RPM DC motor
 5. Potentiometer 10K
-6. Motor Driver L293D
+6. Breadboard
 7. jumper wires 
-8. 2 DC Motors
-9. 9 Volt Battery
+8. Led 
+9. Toy servo SG90
+
+10
+11
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
