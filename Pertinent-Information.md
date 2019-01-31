@@ -31,11 +31,11 @@ Existing Solutions:
 
 
 Components:
-1. Arduino Uno
-2. ADXL335 accelerometer
-3. 433 MHz RF transmitter 
+1. Arduino mega 2560
+2. IR sensor
+3. 2 channel relay 
 4. Breadboard
-5. Chassis and wheels
+5. Potentiometer 10K
 6. Motor Driver L293D
 7. jumper wires 
 8. 2 DC Motors
@@ -46,7 +46,7 @@ Components:
 ## Components and their mechanism
 |S1 no.|Components            |Mechanism and Working principle                                            |
 |------|----------------------|---------------------------------------------------------------------------|
-|1.    | Arduino Uno          |activates the motor                                                        |
+|1.    | Arduino mega 2560    |activates the motor                                                        |
 |2.    |ADXL335 accelerometer |ability to capture intensity of physical activity and attached belt clip   |
 |3.    |433 MHz RF transmitter| used to transmit the signals to the receiver                              |
 |4.    |Breadboard            |  these are used for making temporary circuits and prototyping             |
