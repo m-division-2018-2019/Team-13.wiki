@@ -44,38 +44,41 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 
 
 ### 2. Hand Gesture Controlled Appliance Switch
-Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photoresistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
+Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photo resistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
 ## Components:
 1. Arduino mega 2560
 2. IR sensor
-3. 2 channel relay 
-4. 60 RPM DC motor
+3. channel relay 
+4. DC motor
 5. Potentiometer 10K
 6. Breadboard
 7. jumper wires 
-8. Led 
-9. Toy servo SG90
-10.Stepper motor 28BYJ48
-11.Stepper motor driver ULN 2003
-12.12V 2A adapter
-13.7805 IC
-14.Resistor box.
+8. LED
+9. DC Motor
+10.Motor driver L293D
+11.4017 IC
+12.Resistor box.
+13. LM741 Op-amp
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
 ## Components and their mechanism
-|S1 no.|Components            |Mechanism and Working principle                                            |
-|------|----------------------|---------------------------------------------------------------------------|
-|1.    | Arduino mega 2560    |activates the motor                                                        |
-|2.    | IR sensor            |ability to capture intensity of physical activity and attached belt clip   |
-|3.    |2 channel relay       | used to transmit the signals to the receiver                              |
-|4.    |Breadboard            |  these are used for making temporary circuits and prototyping             |
-|5.    |Chassis and wheels    | Provides basic framework to your robot                                    |
-|6.    |Motor Driver L293D    |allows DC motor to drive on either direction                               |
-|7.    |jumper wires          | Used to interconnect the components of the breadboard with other equipment|  
-|8.    | 2 DC Motors          | used to convert Electrical energy into mechanical energy                  |
-|9.    |9 Volt Battery        | provides source of energy to drive the motor                              |
+|S1|Electrical        |Mechanical        |Mechanism and Working principle |Application|
+|--|------------------|------------------|--------------------------------|------------|
+|1 |Arduino mega 2560 |                  |receive and send information|activates the motor|
+|2 |IR sensor         |                  |sense near by objects|capture intensity of physical activity|
+|3 |channel relay     |                  |works on electromagnetic attraction|transmit the signals to the receiver|
+|4 |Breadboard        |                  |construction base|making temporary circuits and prototyping |
+|5 |Op-amp            |                  |performs various operations|sense the change in voltage|
+|6 |                  |Motor Driver L293D|control 2 DC motor|allows DC motor to drive on either direction|
+|7 |jumper wires      |                  |connect components|interconnect the components of the breadboard|  
+|8 |                  | DC Motors        |Electrical energy to mechanical energy||
+|9 |9 Volt Battery    |                  |chemical to electrical energy|source of energy to drive the motor|
+|10.|Potentiometer    |                  |
+|11.|LED              |                  | emits light when activated |
+|12.|4017 IC          |                  |
+|13.|Resistor Box     |                  |
 
 ### 3. Unmanned ground vehicle(UGV)
 The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.
@@ -127,21 +130,7 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
  
 
 
-   ## Observations
-
-## Cost table
-|S1 no.|Components            |Source Link             | Cost|
-|------|----------------------|------------------------|-----|
-|1.    | Arduino mega 2560    |                        |     |
-|2.    |  IR sensor           |                        |     |
-|3.    |433 MHz RF transmitter|                        |     |
-|4.    |Breadboard            |                        |     |
-|5.    |Chassis and wheels    |                        |     |
-|6.    |Motor Driver L293D    |                        |     |
-|7.    |jumper wires          |                        |     |     
-|8.    | 2 DC Motors          |                        |     |
-|9.    |9 Volt Battery        |                        |     | 
-|      |  TOTAL               |                        |     |
+  
 
 ### References
 1. https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
