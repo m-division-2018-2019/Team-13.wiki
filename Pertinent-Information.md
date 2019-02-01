@@ -22,7 +22,8 @@ Gesture control is very helpful for handicapped and physically disabled people t
 
 ![](https://www.elementzonline.com/image/cache/catalog/data/Projects/RF%20flex/rfflex-500x500.JPG)
 
-Existing Solutions:  
+Existing Solutions:
+  
 ### 1.Gesture Controlled Wheel Chair
 In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures.It uses flex sensors to record finger gestures. The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. Major building blocks of the system are flex sensors, microcontroller ATmega32, motor driver L293D, DC motors, LCD display and LED indicators.
 https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pGqS2eci02.jpg?auto=compress%2Cformat&w=900&h=675&fit=min
@@ -38,11 +39,11 @@ https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pG
        |electrical|mechanical|
 
 |------|-----------|---------------------|---------|----------|
-|  1. | Flex sensor | it works when bent with the ink on the outside  | converts finger gestures into analogue voltages |             
-|  2 . | ATmega32 microcontroller|  |  move the wheelchair in the desired direction |   
-|3.|LCD |     |LED indicators
-|4.|DC motors|
-|5.|LED indicators
+|  1. | Flex sensor || it works when bent with the ink on the outside  | converts finger gestures into analogue voltages |             
+|  2 . | ATmega32 microcontroller| | |  move the wheelchair in the desired direction |   
+|3.|LCD | |    |displays messages |
+|4.||DC motors|      |The four DC motors move the wheelchair in all the four directions|
+|5.|LED indicators|||indicate the wheelchair’s direction of movement|
 
 
 
