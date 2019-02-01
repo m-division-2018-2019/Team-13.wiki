@@ -106,17 +106,17 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
 ## Components with mechanism
 |Sl|electrical               |mechanical |mechanism and working            | Application                          |
 |--|-------------------------|-----------|---------------------------------|-------------------------|
-|1 |Arduino Microcontroller  |           ||receives  signals and performs movement|             
-|2 |                         |Servo motor| |control the direction turn of  the UGV |   
-|3 |                         |DC Motor   || for  the  UGV movement|
-|4 |IMU                      |           ||tracks the orientation of the hand used           |      
-|5 |Zigbee Radio Modem       |           ||provide  wireless  data transfer for auto mode|
+|1 |Arduino Microcontroller  |           |receive and send information|receives  signals and performs movement|             
+|2 |                         |Servo motor|push or rotate an object with great precision |control the turn of the UGV |   
+|3 |                         |DC Motor   |electrical to mechanical energy| for  the  UGV movement|
+|4 |IMU                      |           |detecting linear acceleration|tracks the orientation of the hand used|      
+|5 |Zigbee Radio Modem       |           |converts data|provide  wireless  data transfer for auto mode|
 |6 |78XX ICS                 |           ||used  in the  obstacle avoidance  mechanism|
 |7 |Electromagnetic Compass  |           ||acquire  the  direction of UGV|
 |8 |Module GPS Receiver      |           ||for  obtaining  location  co-ordinates|
 |9|Lithium Polymer Battery   |           ||power soucre|
 |10|Webcam                   |           ||provides the video required for UGV vision|
-|11|Nickel-Cadmium Battery   |           | powering up different components|
+|11|Nickel-Cadmium Battery   |           ||powering up different components|
 
 
 
