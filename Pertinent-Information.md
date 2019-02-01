@@ -27,19 +27,20 @@ Existing Solutions:
 ### 1. Gesture controlled wheel chair
 In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures. 
 The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. Major building blocks of the system are flex sensors, microcontroller ATmega32, motor driver L293D, DC motors, LCD display and LED indicators.
+
 ADVANTAGES :It is easy to design and manufacture as all the components are easily available. It is portable and hence can be placed anywhere. It has low cost of manufacturing .Power consumption is less.
+
 DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
-|Sl  |   components          |mechanism and working | Application|
-|no. |electrical|mechanical|
-
-| |-----------|---------------------|---------|----------|
-|1| Flex sensor| |variable resistor| converts finger gestures into analogue voltages |             
-|2| ATmega32 microcontroller| used as an embedded system| |  move the wheelchair in the desired direction |   
-|3|LCD | | displays screen by blocking light   |displays messages |
-|4||DC motors|converts electrical energy into mechanical energy |The 4 DC motors move the wheelchair in 4 directions|
-|5|LED indicators||emits light when activated|indicate the wheelchair’s direction of movement|
+|Sl.No|   components          |mechanism and working       | Application                                     |
+|     |electrical|mechanical  |                            |                                                 |
+|-----|----------|------------|----------------------------|-------------------------------------------------|
+|1    | Flex sensor             |          |variable resistor           |converts finger gestures into analogue voltages |             
+|2    | ATmega32 microcontroller| used as an embedded system|  move the wheelchair in the desired direction |   
+|3    |LCD | | displays screen by blocking light   |displays messages |
+|4    ||DC motors|converts electrical energy into mechanical energy |The 4 DC motors move the wheelchair in 4 directions|
+|5    |LED indicators||emits light when activated|indicate the wheelchair’s direction of movement|
 
 
 ### 2. Hand Gesture Controlled Appliance Switch
