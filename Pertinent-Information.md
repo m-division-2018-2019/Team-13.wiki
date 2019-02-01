@@ -24,11 +24,11 @@ Gesture control is very helpful for handicapped and physically disabled people t
 ![](https://www.elementzonline.com/image/cache/catalog/data/Projects/RF%20flex/rfflex-500x500.JPG)
 
 Existing Solutions:  
-### Gesture controlled wheel chair
+### 1. Gesture controlled wheel chair
 In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures. 
 The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. Major building blocks of the system are flex sensors, microcontroller ATmega32, motor driver L293D, DC motors, LCD display and LED indicators.
-ADVANTAGES It is easy to design and manufacture as all the components are easily available. It is portable and hence can be placed anywhere. It has low cost of manufacturing .Power consumption is less.
-9. DISADVANTAGES If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
+ADVANTAGES :It is easy to design and manufacture as all the components are easily available. It is portable and hence can be placed anywhere. It has low cost of manufacturing .Power consumption is less.
+DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
 |Sl  |   components          |mechanism and working | Application|
@@ -42,12 +42,8 @@ ADVANTAGES It is easy to design and manufacture as all the components are easily
 |5|LED indicators||emits light when activated|indicate the wheelchair’s direction of movement|
 
 
-
-### Hand Gesture Controlled Appliance Switch
+### 2. Hand Gesture Controlled Appliance Switch
 Every one of us felt an electric shock in our lifetime.In this we are using photoresistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photoresistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photoresistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
-
-
-
 
 Components:
 1. Arduino mega 2560
@@ -79,6 +75,41 @@ Components:
 |7.    |jumper wires          | Used to interconnect the components of the breadboard with other equipment|  
 |8.    | 2 DC Motors          | used to convert Electrical energy into mechanical energy                  |
 |9.    |9 Volt Battery        | provides source of energy to drive the motor                              |
+
+### 3. Unmanned ground vehicle(UGV)
+The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.
+ADVANTAGES: Unmanned robotics can learn or gain new capabilities without outside assistance , It can adjust the strategies based on the surroundings , It can adapt to the surroundings without outside assistance and it can develop the sense of ethics regarding mission goals .The technology programmed into the unmanned robotics then it allows the soldier to spot out the enemies on the patrol or waiting to ambush our soldiers , It can help save the lives , Unmanned robotics can stop out the enemy snipers in the area which is one of the deadliest weapons used in any form of the warfare .
+DISADVANTAGES: UGVs are not a reliable as the human , many of these vehicles are stealthy vehicles that are not capable of detecting where the enemy soldiers are , and even developing the detailed description of the enemy household and the autonomous robots still require regular maintenance as all machines .
+UGVs are likely to over heat in many situations , and once they overheat they are stuck in that same position until the vehicle is cooled down , So , if the UGV gets stuck in the enemy house it blows its cover of being a stealthy soldier and warns the enemy that these soldiers are coming in for an attack .
+![](https://www.online-sciences.com/wp-content/uploads/2016/08/Unmanned-ground-vehicle-1.jpg)
+components:
+ ARDUINO MICROCONTROLLER 
+ SERVO MOTOR 
+ DC MOTOR 
+ INERTIAL MEASUREMENT UNIT
+ ZIGBEE RADIO MODEM 
+ 78XX ICS 
+ ELECTROMAGNETIC COMPASS 
+ MODULE GPS RECIEVER SYSTEM 
+ H-BRIDGE 
+ LITHIUM POLYMER BATTERY 
+ FTDI CHIP 
+ WEBCAM 
+ 2X RELAY BOARD IR SENSORS 
+ NICKEL-CADMIUM BATTERY
+
+Ni-Cd  battery: Used  for  powering up  the Control Unit, Zigbee and the IMU.
+DC  motor:  These  are  used  mainly  for  the  UGV move-ment. 
+Webcam: An image acquiring device which provides the video required for UGV vision. 
+Servo motor: they are used to control the direction turn of  the UGV  and the 2  axis movement  of the turret.
+Li-PO  Battery  and  voltage  regulator:  the  power source  supplying  the  entire  UGV  with  voltage regulation to provide optimum power ratings.
+Wireless  modem:  Zigbee  to  provide  wireless  data trans-fer for auto mode.
+Compass:  To  acquire  the  direction  to  which  the UGV is facing. 
+IMU: An inertial measurement unit which tracks the orientation of the hand used for hand Gesture control (ArmCon mode).
+IR  sensors: Infra-red  Sensors used  in the  obstacle avoidance  mechanism  incorporated  into  the autonomous mode.
+GPS  Unit:  A  navigation  system  used  in  the autonomous  mode  for  obtaining  location  co-ordinates. 
+Control  Unit:  It’s the  Arduino  microcontroller which  receives  signals  from  the  user  and  other sensors and performs tasks such as turret movement and UGV movement. 
+
 
    ## Observations
 
