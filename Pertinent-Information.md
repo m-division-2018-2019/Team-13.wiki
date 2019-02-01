@@ -32,6 +32,8 @@ ADVANTAGES :It is easy to design and manufacture as all the components are easil
 
 DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
 
+## Components
+
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
 |Sl|electrical              |mechanical|mechanism and working            | Application                                   |
@@ -119,6 +121,30 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
 |9|Lithium Polymer Battery   |           |converts chemical to electrical energy|power soucre|
 |10|Webcam                   |           |captures videos|provides the video required for UGV vision|
 |11|Nickel-Cadmium Battery   |           |converts chemical to electrical energy|powering up different components|
+
+###3. Gesture Mouse
+AIR Mouse is also called gesture-controlled mouse and it works based on hand gesture. In this project an accelerometer is used for measuring the tilt of hand in X and Y direction and moves the cursor according the tilt.
+In the project two types of circuit are used, one is the transmitter circuit and other is the receiver circuit. Transmitter circuit makes use of MPU6050 series of accelerometer, which is connected to Arduino through I2C communication. The data is transferred to receiver Circuit using RF module, ASK433. Two switches are also used in transmitter circuit to work as Left Click and Right Click.
+In the receiver side an Arduino Leonardo is used. The purpose of using Arduino Leonardo is that it supports HID (Human Interface Device). HID allows us to control the mouse and Keyboard of our PC or Laptop.
+
+## Components with mechanism
+|Sl|electrical               |mechanical |mechanism and working            | Application                          |
+|1|Arduino Leonardo| | used for connection SCL and SDA pin of MPU6050| controls mouse and keyboard|
+|2|Arduino	Nano	|
+|Accelerometer MPU6050	
+RF Module ASK433	
+Switch	Momentary	
+Switch	DPDT 
+Resistance 10K	
+Battery	9 Volt	
+Battery Holder		
+USB Cable	
+Resistance 10K	
+Battery	9 Volt	
+Battery Holder		
+USB Cable
+
+
 
 
 
