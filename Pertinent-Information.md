@@ -106,33 +106,25 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
 ## Components with mechanism
 |Sl|electrical               |mechanical |mechanism and working            | Application                          |
 |--|-------------------------|-----------|---------------------------------|-------------------------|
-|1 |Arduino Microcontroller  |           |||             
+|1 |Arduino Microcontroller  |           ||receives  signals and performs movement|             
 |2 |                         |Servo motor| |control the direction turn of  the UGV |   
 |3 |                         |DC Motor   || for  the  UGV movement|
-|4 |IMU                      |           ||move the wheelchair in 4 directions            |      
-|5 |Zigbee Radio Modem       |           |||
-|6 |78XX ICS                 |           |
-|7 |Electromagnetic Compass  |           | 
-|8 |Module GPS Receiver      |           |
-|9 |H-Bridge                 |           |
-|10|Lithium Polymer Battery  |           | 
-|11|FTDI Chip                |           |
-|12|Webcam                   |           |
-|13|2X Relay Board IR sensors|           |
-|14|Nickel-Cadmium Battery   |           |
+|4 |IMU                      |           ||tracks the orientation of the hand used           |      
+|5 |Zigbee Radio Modem       |           ||provide  wireless  data transfer for auto mode|
+|6 |78XX ICS                 |           ||used  in the  obstacle avoidance  mechanism|
+|7 |Electromagnetic Compass  |           ||acquire  the  direction of UGV|
+|8 |Module GPS Receiver      |           ||for  obtaining  location  co-ordinates|
+|9|Lithium Polymer Battery   |           ||power soucre|
+|10|Webcam                   |           ||provides the video required for UGV vision|
+|11|Nickel-Cadmium Battery   |           | powering up different components|
 
 
-Ni-Cd  battery: Used  for  powering up  the Control Unit, Zigbee and the IMU.
-DC  motor:  These  are  used  mainly 
-Webcam: An image acquiring device which provides the video required for UGV vision. 
 
-Li-PO  Battery  and  voltage  regulator:  the  power source  supplying  the  entire  UGV  with  voltage regulation to provide optimum power ratings.
-Wireless  modem:  Zigbee  to  provide  wireless  data trans-fer for auto mode.
-Compass:  To  acquire  the  direction  to  which  the UGV is facing. 
-IMU: An inertial measurement unit which tracks the orientation of the hand used for hand Gesture control (ArmCon mode).
-IR  sensors: Infra-red  Sensors used  in the  obstacle avoidance  mechanism  incorporated  into  the autonomous mode.
-GPS  Unit:  A  navigation  system  used  in  the autonomous  mode  for  obtaining  location  co-ordinates. 
-Control  Unit:  It’s the  Arduino  microcontroller which  receives  signals  from  the  user  and  other sensors and performs tasks such as turret movement and UGV movement. 
+
+
+ 
+
+ 
 
 
    ## Observations
@@ -153,17 +145,17 @@ Control  Unit:  It’s the  Arduino  microcontroller which  receives  signals  f
 
 ### References
 1. https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
-2. http://www.pjrc.com/teensy/td_libs_VirtualWire.htm..
-3. http://www.circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino
+2. http://www.pjrc.com/teensy/td_libs_VirtualWire.htm.
 4. http://www.electronicshub.org/hand-gesture-controlled-robot
 5. https://www.instructables.com/id/Gesture-controlled-robot-using-Arduino
-6. https://www.quora.com/What-are-the-applications-of-accelerometer-based-gesture-controlled-robot/answer/Prathik-Gurudatt?ch=3&share=026c4fbd&srid=tDq0f
 7. https://www.hubertvesterhonda.com/blogs/1336/4-chassis-details-know/
-8. https://en.wikipedia.org/wiki/Jump_wire
-9. https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
-10. https://www.bbc.com/bitesize/clips/z7ys34j
-11. http://www.parcph.org/accDef.aspx
-12. https://www.arduino.cc/en/Guide/Introduction
+6. https://en.wikipedia.org/wiki/Jump_wire
+7. https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+8. https://www.bbc.com/bitesize/clips/z7ys34j
+9. http://www.parcph.org/accDef.aspx
+10. https://www.arduino.cc/en/Guide/Introduction
+11. https://www.researchgate.net/publication/265425730_GESTURE_CONTROLLED_ROBOT_FOR_MILITARY_PURPOSE
+12. https://www.online-sciences.com/robotics/unmanned-ground-vehicle-ugv-advantages-and-disadvantages/
 
 
  
