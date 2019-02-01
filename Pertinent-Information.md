@@ -44,7 +44,7 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 
 
 ### 2. Hand Gesture Controlled Appliance Switch
-Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photo resistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
+Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp ,4017 IC. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photo resistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
 ## Components:
 1. Arduino mega 2560
@@ -58,8 +58,7 @@ Every one of us felt an electric shock in our lifetime.In this we are using phot
 9. DC Motor
 10.Motor driver L293D
 11.4017 IC
-12.Resistor box.
-13. LM741 Op-amp
+12. LM741 Op-amp
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
@@ -75,10 +74,10 @@ Every one of us felt an electric shock in our lifetime.In this we are using phot
 |7 |jumper wires      |                  |connect components|interconnect the components of the breadboard|  
 |8 |                  | DC Motors        |Electrical energy to mechanical energy||
 |9 |9 Volt Battery    |                  |chemical to electrical energy|source of energy to drive the motor|
-|10.|Potentiometer    |                  |
-|11.|LED              |                  | emits light when activated |
-|12.|4017 IC          |                  |
-|13.|Resistor Box     |                  |
+|10.|Potentiometer    |                  |provides variable resistance|in the regulator|
+|11.|LED              |                  |emits light when current flows|emits light when activated |
+|12.|4017 IC          |                  |||
+
 
 ### 3. Unmanned ground vehicle(UGV)
 The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.
