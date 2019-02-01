@@ -35,7 +35,7 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 
 |Sl|   components                      |mechanism and working            | Application                                   |
 |--|------------------------|--------- |---------------------------------|-----------------------------------------------|
-|  |electrical              |mechanical|                                 |                                               |
+| t|electrical              |mechanical|                               t |                                              t|
 |1 | Flex sensor            |          |variable resistor                |converts finger gestures into analogue voltages|             
 |2 |ATmega34 microcontroller|          |used as an embedded system       |move the wheelchair in the desired direction   |   
 |3 |LCD                     |          |displays screen by blocking light|displays messages                              |
