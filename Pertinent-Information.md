@@ -23,7 +23,9 @@ Gesture control is very helpful for handicapped and physically disabled people t
 ![](https://www.elementzonline.com/image/cache/catalog/data/Projects/RF%20flex/rfflex-500x500.JPG)
 
 Existing Solutions:  
-
+|Sl no.|Application|photo|components           |mechanism|advantages|disadvantages|
+|------|-----------|-----|---------------------|---------|----------|-------------|
+|      |           |     |electrical|mechanical|         |          |             |
 
 
 
@@ -31,35 +33,25 @@ Existing Solutions:
 
 
 Components:
-1. Arduino mega 2560
-2. IR sensor
-3. 2 channel relay 
-4. 60 RPM DC motor
-5. Potentiometer 10K
-6. Breadboard
-7. jumper wires 
-8. Led 
-9. Toy servo SG90
-10.Stepper motor 28BYJ48
-11.Stepper motor driver ULN 2003
-12.12V 2A adapter
-13.7805 IC
-14.Resistor box.
+1. Accelerometer ADXL335
+2. MicrocontrollerAtmega 328
+3. Encoder HT12E
+4. 433MHz Transmitter Module
+5. 433MHz Receiver Module
+6. Decoder HT12D
+7. Motor Driver L293D.
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
 ## Components and their mechanism
 |S1 no.|Components            |Mechanism and Working principle                                            |
 |------|----------------------|---------------------------------------------------------------------------|
-|1.    | Arduino mega 2560    |activates the motor                                                        |
-|2.    | IR sensor            |ability to capture intensity of physical activity and attached belt clip   |
-|3.    |2 channel relay       | used to transmit the signals to the receiver                              |
-|4.    |Breadboard            |  these are used for making temporary circuits and prototyping             |
-|5.    |Chassis and wheels    | Provides basic framework to your robot                                    |
-|6.    |Motor Driver L293D    |allows DC motor to drive on either direction                               |
-|7.    |jumper wires          | Used to interconnect the components of the breadboard with other equipment|  
-|8.    | 2 DC Motors          | used to convert Electrical energy into mechanical energy                  |
-|9.    |9 Volt Battery        | provides source of energy to drive the motor                              |
+|1.    |Accelerometer ADXL335  |                                                     |
+|2.    |MicrocontrollerAtmega 328 |  |
+|3.    |Encoder HT12E       |                              |
+|4.    |433MHz Transmitter Module          |               |
+|5.    |Decoder HT12D   |                                     |
+|6.    |Motor Driver L293D|                               |
 
 ## Observations
 
