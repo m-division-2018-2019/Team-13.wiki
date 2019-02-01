@@ -1,3 +1,4 @@
+ 
 ## ENGINEERING EXPLORATION COURSE PROJECT
 ## Team Number-13
 ### Need Statement-Gesture Based Robotics 
@@ -9,7 +10,7 @@ Members:
  
 3 Rohit Kurdekar
 
-4 Harshavardhana B
+4  Harshavardhana B
 
 ### Need statement
 
@@ -22,28 +23,7 @@ Gesture control is very helpful for handicapped and physically disabled people t
 
 ![](https://www.elementzonline.com/image/cache/catalog/data/Projects/RF%20flex/rfflex-500x500.JPG)
 
-Existing Solutions:
-  
-### 1.Gesture Controlled Wheel Chair
-In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures.It uses flex sensors to record finger gestures. The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. Major building blocks of the system are flex sensors, microcontroller ATmega32, motor driver L293D, DC motors, LCD display and LED indicators.
-https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pGqS2eci02.jpg?auto=compress%2Cformat&w=900&h=675&fit=min
-
-
-
-
-
-
-
-
-|Sl no.|   components        |mechanism and working | Application|
-       |electrical|mechanical|
-
-|------|-----------|---------------------|---------|----------|
-|  1. | Flex sensor || it works when bent with the ink on the outside  | converts finger gestures into analogue voltages |             
-|  2 . | ATmega32 microcontroller| | |  move the wheelchair in the desired direction |   
-|3.|LCD | |    |displays messages |
-|4.||DC motors|      |The four DC motors move the wheelchair in all the four directions|
-|5.|LED indicators|||indicate the wheelchair’s direction of movement|
+Existing Solutions:  
 
 
 
@@ -52,27 +32,37 @@ https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pG
 
 
 Components:
-1. Accelerometer ADXL335
-2. MicrocontrollerAtmega 328
-3. Encoder HT12E
-4. 433MHz Transmitter Module
-5. 433MHz Receiver Module
-6. Decoder HT12D
-7. Motor Driver L293D.
+1. Arduino mega 2560
+2. IR sensor
+3. 2 channel relay 
+4. 60 RPM DC motor
+5. Potentiometer 10K
+6. Breadboard
+7. jumper wires 
+8. Led 
+9. Toy servo SG90
+10.Stepper motor 28BYJ48
+11.Stepper motor driver ULN 2003
+12.12V 2A adapter
+13.7805 IC
+14.Resistor box.
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
 ## Components and their mechanism
 |S1 no.|Components            |Mechanism and Working principle                                            |
 |------|----------------------|---------------------------------------------------------------------------|
-|1.    |Accelerometer ADXL335  |                                                     |
-|2.    |MicrocontrollerAtmega 328 |  |
-|3.    |Encoder HT12E       |                              |
-|4.    |433MHz Transmitter Module          |               |
-|5.    |Decoder HT12D   |                                     |
-|6.    |Motor Driver L293D|                               |
+|1.    | Arduino mega 2560    |activates the motor                                                        |
+|2.    | IR sensor            |ability to capture intensity of physical activity and attached belt clip   |
+|3.    |2 channel relay       | used to transmit the signals to the receiver                              |
+|4.    |Breadboard            |  these are used for making temporary circuits and prototyping             |
+|5.    |Chassis and wheels    | Provides basic framework to your robot                                    |
+|6.    |Motor Driver L293D    |allows DC motor to drive on either direction                               |
+|7.    |jumper wires          | Used to interconnect the components of the breadboard with other equipment|  
+|8.    | 2 DC Motors          | used to convert Electrical energy into mechanical energy                  |
+|9.    |9 Volt Battery        | provides source of energy to drive the motor                              |
 
-## Observations
+   ## Observations
 
 ## Cost table
 |S1 no.|Components            |Source Link             | Cost|
@@ -103,6 +93,6 @@ Components:
 12. https://www.arduino.cc/en/Guide/Introduction
 
 
-
+ 
 
 
