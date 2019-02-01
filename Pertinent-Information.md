@@ -23,9 +23,22 @@ Gesture control is very helpful for handicapped and physically disabled people t
 ![](https://www.elementzonline.com/image/cache/catalog/data/Projects/RF%20flex/rfflex-500x500.JPG)
 
 Existing Solutions:  
-|Sl no.|Application|photo|components           |mechanism|advantages|disadvantages|
-|------|-----------|-----|---------------------|---------|----------|-------------|
-|      |           |     |electrical|mechanical|         |          |             |
+### 1.Gesture Controlled Wheel Chair
+In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures.It uses flex sensors to record finger gestures. The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. 
+https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pGqS2eci02.jpg?auto=compress%2Cformat&w=900&h=675&fit=min
+
+
+
+
+
+
+
+
+|Sl no.|Application|   components        |mechanism and working |
+                   |electrical|mechanical|
+
+|------|-----------|---------------------|---------|----------|
+|      |           |                     |         |          |   
 
 
 
