@@ -33,13 +33,12 @@ ADVANTAGES :It is easy to design and manufacture as all the components are easil
 DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
-|Sl|   components                      |mechanism and working            | Application                                   |
+|Sl|electrical              |mechanical|mechanism and working            | Application                                   |
 |--|------------------------|--------- |---------------------------------|-----------------------------------------------|
-| t|electrical              |mechanical|                               t |                                              t|
 |1 | Flex sensor            |          |variable resistor                |converts finger gestures into analogue voltages|             
 |2 |ATmega34 microcontroller|          |used as an embedded system       |move the wheelchair in the desired direction   |   
 |3 |LCD                     |          |displays screen by blocking light|displays messages                              |
-|4 |                        |DC motors |converts electrical to mechanical|move the wheelchair in 4 directions            |
+|4 |                        |DC motors |electrical to mechanical energy  |move the wheelchair in 4 directions     |      
 |5 |LED indicators          |          |emits light when activated       |indicate the wheelchair’s direction of movement|
 
 
