@@ -33,18 +33,18 @@ ADVANTAGES :It is easy to design and manufacture as all the components are easil
 DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
-|Sl.No|   components          |mechanism and working       | Application                                     |
-|     |electrical|mechanical  |                            |                                                 |
-|-----|----------|------------|----------------------------|-------------------------------------------------|
-|1    | Flex sensor             |          |variable resistor           |converts finger gestures into analogue voltages |             
-|2    | ATmega32 microcontroller| used as an embedded system|  move the wheelchair in the desired direction |   
-|3    |LCD | | displays screen by blocking light   |displays messages |
-|4    ||DC motors|converts electrical energy into mechanical energy |The 4 DC motors move the wheelchair in 4 directions|
-|5    |LED indicators||emits light when activated|indicate the wheelchair’s direction of movement|
+|Sl|   components                      |mechanism and working            | Application                                   |
+|  |electrical              |mechanical|                                 |                                               |
+|--|------------------------|--------- |---------------------------------|-----------------------------------------------|
+|1 | Flex sensor            |          |variable resistor                |converts finger gestures into analogue voltages|             
+|2 |ATmega34 microcontroller|          |used as an embedded system       |move the wheelchair in the desired direction   |   
+|3 |LCD                     |          |displays screen by blocking light|displays messages                              |
+|4 |                        |DC motors |converts electrical to mechanical energy |move the wheelchair in 4 directions    |
+|5 |LED indicators          |          |emits light when activated       |indicate the wheelchair’s direction of movement|
 
 
 ### 2. Hand Gesture Controlled Appliance Switch
-Every one of us felt an electric shock in our lifetime.In this we are using photoresistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photoresistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photoresistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
+Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photoresistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
 Components:
 1. Arduino mega 2560
