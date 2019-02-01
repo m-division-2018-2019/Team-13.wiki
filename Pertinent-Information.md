@@ -31,6 +31,7 @@ The gesture signals are fed to ATmega32 microcontroller, which processes the inf
 ADVANTAGES :It is easy to design and manufacture as all the components are easily available. It is portable and hence can be placed anywhere. It has low cost of manufacturing .Power consumption is less.
 
 DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
+
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
 |Sl|electrical              |mechanical|mechanism and working            | Application                                   |
@@ -38,14 +39,14 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 |1 | Flex sensor            |          |variable resistor                |converts finger gestures into analogue voltages|             
 |2 |ATmega34 microcontroller|          |used as an embedded system       |move the wheelchair in the desired direction   |   
 |3 |LCD                     |          |displays screen by blocking light|displays messages                              |
-|4 |                        |DC motors |electrical to mechanical energy  |move the wheelchair in 4 directions     |      
+|4 |                        |DC motors |electrical to mechanical energy  |move the wheelchair in 4 directions            |      
 |5 |LED indicators          |          |emits light when activated       |indicate the wheelchair’s direction of movement|
 
 
 ### 2. Hand Gesture Controlled Appliance Switch
 Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp IC and 4017 decade counter. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photoresistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
-Components:
+## Components:
 1. Arduino mega 2560
 2. IR sensor
 3. 2 channel relay 
@@ -78,30 +79,53 @@ Components:
 
 ### 3. Unmanned ground vehicle(UGV)
 The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.
+
 ADVANTAGES: Unmanned robotics can learn or gain new capabilities without outside assistance , It can adjust the strategies based on the surroundings , It can adapt to the surroundings without outside assistance and it can develop the sense of ethics regarding mission goals .The technology programmed into the unmanned robotics then it allows the soldier to spot out the enemies on the patrol or waiting to ambush our soldiers , It can help save the lives , Unmanned robotics can stop out the enemy snipers in the area which is one of the deadliest weapons used in any form of the warfare .
+
 DISADVANTAGES: UGVs are not a reliable as the human , many of these vehicles are stealthy vehicles that are not capable of detecting where the enemy soldiers are , and even developing the detailed description of the enemy household and the autonomous robots still require regular maintenance as all machines .
 UGVs are likely to over heat in many situations , and once they overheat they are stuck in that same position until the vehicle is cooled down , So , if the UGV gets stuck in the enemy house it blows its cover of being a stealthy soldier and warns the enemy that these soldiers are coming in for an attack .
+
 ![](https://www.online-sciences.com/wp-content/uploads/2016/08/Unmanned-ground-vehicle-1.jpg)
-components:
- ARDUINO MICROCONTROLLER 
- SERVO MOTOR 
- DC MOTOR 
- INERTIAL MEASUREMENT UNIT
- ZIGBEE RADIO MODEM 
- 78XX ICS 
- ELECTROMAGNETIC COMPASS 
- MODULE GPS RECIEVER SYSTEM 
- H-BRIDGE 
- LITHIUM POLYMER BATTERY 
- FTDI CHIP 
- WEBCAM 
- 2X RELAY BOARD IR SENSORS 
- NICKEL-CADMIUM BATTERY
+
+## Components:
+ 1. Arduino Microcontroller
+ 2.Servo motor
+ 3.DC Motor 
+ 4.Inertial Measurement unit(IMU)
+ 5. Zigbee Radio Modem 
+ 6. 78XX ICS 
+ 7. Electromagnetic Compass
+ 8. Module GPS Receiver 
+ 9. H-Bridge
+ 10. Lithium Polymer Battery 
+ 11. FTDI Chip 
+ 12. Webcam 
+ 13. 2X Relay Board IR sensors 
+ 14. Nickel-Cadmium Battery
+
+## Components with mechanism
+|Sl|electrical               |mechanical |mechanism and working            | Application                          |
+|--|-------------------------|-----------|---------------------------------|-------------------------|
+|1 |Arduino Microcontroller  |           |||             
+|2 |                         |Servo motor| |control the direction turn of  the UGV |   
+|3 |                         |DC Motor   || for  the  UGV movement|
+|4 |IMU                      |           ||move the wheelchair in 4 directions            |      
+|5 |Zigbee Radio Modem       |           |||
+|6 |78XX ICS                 |           |
+|7 |Electromagnetic Compass  |           | 
+|8 |Module GPS Receiver      |           |
+|9 |H-Bridge                 |           |
+|10|Lithium Polymer Battery  |           | 
+|11|FTDI Chip                |           |
+|12|Webcam                   |           |
+|13|2X Relay Board IR sensors|           |
+|14|Nickel-Cadmium Battery   |           |
+
 
 Ni-Cd  battery: Used  for  powering up  the Control Unit, Zigbee and the IMU.
-DC  motor:  These  are  used  mainly  for  the  UGV move-ment. 
+DC  motor:  These  are  used  mainly 
 Webcam: An image acquiring device which provides the video required for UGV vision. 
-Servo motor: they are used to control the direction turn of  the UGV  and the 2  axis movement  of the turret.
+
 Li-PO  Battery  and  voltage  regulator:  the  power source  supplying  the  entire  UGV  with  voltage regulation to provide optimum power ratings.
 Wireless  modem:  Zigbee  to  provide  wireless  data trans-fer for auto mode.
 Compass:  To  acquire  the  direction  to  which  the UGV is facing. 
