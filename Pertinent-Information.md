@@ -48,6 +48,11 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 ### 2. Hand Gesture Controlled Appliance Switch
 Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp ,4017 IC. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photo resistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
+ADVANTAGES:Speed and sufficient reliable for recognition system. Good performance of the system. Simple, fast, and easy to
+implement.
+
+DISADVANTAGES:Irrelevant object might overlap with the hand. Wrong object extraction appeared if the objects larger than the hand. 
+
 ## Components:
 1. Arduino mega 2560
 2. IR sensor
