@@ -130,21 +130,22 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 ![](http://www.circuitstoday.com/wp-content/uploads/2017/11/Air-Mouse-Circuit-Using-Arduino-Accelerometer.jpg)
 
 
-## Components
-1.Arduino Leonardo
-2.Arduino Nano
-3.Accelerometer MPU6050	
-4.RF Module ASK433	
-5.Switch Momentary	
-6.Switch DPDT 
-7.Resistance 10K	
-8.Battery 9 Volt	
-9.Battery Holder		
-10.USB Cable	
+## Components:
+1. Arduino Leonardo
+2. Arduino Nano
+3. Accelerometer MPU6050	
+4. RF Module ASK433	
+5. Switch Momentary	
+6. Switch DPDT 
+7. Resistance 10K	
+8. Battery 9 Volt	
+9. Battery Holder		
+10. USB Cable	
 
 
 ## Components with mechanism
 |Sl|electrical          |mechanical|mechanism and working                           | Application               |
+|--|--------------------|----------|------------------------------------------------|---------------------------|
 |1|Arduino Leonardo     |          | used for connection SCL and SDA pin of MPU6050 |controls mouse and keyboard|
 |2|Arduino Nano	        |          |receive and send information     |receives the data from accelerometer|                          
 |3|Accelerometer MPU6050|	   |connected to interrupt pin of Arduino that is D2|supports I2C communication|
