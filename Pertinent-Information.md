@@ -62,8 +62,8 @@ Every one of us felt an electric shock in our lifetime.In this we are using phot
 7. jumper wires 
 8. LED
 9. DC Motor
-10.Motor driver L293D
-11.4017 IC
+10. Motor driver L293D
+11. 4017 IC
 12. LM741 Op-amp
 
 
@@ -173,18 +173,18 @@ Technically this robot is controlled by the tilt of the hand.A gesture controlle
 11. Robot Chassis
 
 ### Components with mechanism
-|sl|electrical           |mechanical|mechanism and working|apllication|
-|1|Arduino Nano          ||
-|2| 434MHz RF Transmitter||
-|3| HT-12E Encoder IC    ||
-|4| MPU6050 Accelerometer||
-|5| Resistor||
-|6| L293D Motor Driver IC||
-|7| HT-12D Decoder IC||
-|8| 434 MHz RF Receiver||
-|9| LED||
-|10| |Geared Motors with Wheels|
-|11| Robot Chassis||
+|sl|electrical           |mechanical|mechanism and working|application|
+|1|Arduino Nano          ||receive and send information     |receives the data from accelerometer|
+|2| 434MHz RF Transmitter||helps in communication|transmits the data to receiver|
+|3| HT-12E Encoder IC    ||converts the 4-bit parallel data into serial data|transmit over RF link| 
+|4| MPU6050 Accelerometer||connected to interrupt pin of Arduino|supports IC communication|
+|5| Resistor||control flow of current|offers resistance|
+|6| L293D Motor Driver IC||provide the necessary current for the motor|activate the Wheel Motors of the Robot|
+|7| HT-12D Decoder IC||converts the serial data into parallel data|used to drive the motors|
+|8| 434 MHz RF Receiver||helps in communication|recieves the data from transmitter|
+|9| LED||emits light when current flows| indicate a valid data transmission|
+|10|geared motor with Wheels|helps in movement|movement of the robot|
+
 
 
 ## 6.Smartphone Controlled Arduino 4WD Robot Car
@@ -202,7 +202,7 @@ This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot
 7. buzzers
 
 ### Components and their mechanism
-|S1 no.|Components                         |Mechanism and Working                           |Applications             |
+|S1    |Components                         |Mechanism and Working                           |Applications             |
 |------|-----------------------------------|------------------------------------------------|-------------------------|                                          
 |1.    |Arduino Uno R3 Board               |receives and send information                   |activates the motor      |
 |2.    |Chassis 4WD with DC Motor and Wheel|DC motor activates the car wheels               |It helps to move vehicle |
@@ -252,7 +252,7 @@ Rowing a boat over a distance has always been a stressful job .So solution to th
 ### Components with Mechanism:
 |sl|electrical|mechanical|mechanism and working|applications|
 |1| Microcontroller       ||receive and send information|receives  signals and performs movement|
-|2|                       |L293D motor driver|
+|2|                       |L293D motor driver|control 2 DC motor|allows DC motor to drive on either direction|
 |3| RF module-433MHz      ||control DC motor|allows DC motor to drive on either direction|
 |4| Analogue accelerometer||connected to interrupt pin of Arduino|supports the boat| 
 |5| HT12E board           ||components are connected|supports the components|
