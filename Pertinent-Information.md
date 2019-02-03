@@ -163,40 +163,28 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 
 
  ### 5. Gesture-Controlled Lock 
-Control a lock by inputting a password via hand gestures.
-
-# Introduction.
-
-This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock. Onto building;
-
-I used a simple cardboard box and cut holes out of it to match where the components would go. You could solder this all to a piece of perfboard, but I just left it in the breadboard and connected jumper wires to the components. After I was finished, it looked like this.
-
-|sl.no|components                        |mechanism                                                |
-|-----|----------------------------------|---------------------------------------------------------|
-|1    |aurdino uno                       |to store the data                                        | 
-|2    |LED - RGB Diffused Common Cathode |it generate combination colours                          |
-|3    |adafruit standard LCD             |displays the text                                        |
-|4    |Resistor 4.75k ohm                |controls the electrical circuit                          |
-|5    |jumper wires                      |used to connect two points                               |
-|6    |resistor 1k ohm                   |controls the electrical circuit                          |
-|7    |Sparkfun APDS 9960                |offers ambient light and color measuring, gesture sensing|
-# Arrangement
-Attach the LCD as shown. If you don't have a 10k potentiometer, use a 1k resistor going from contrast to GND. The APDS-9960 sensor will need to be shifted if using the Arduino Uno, so what I did is take the SCL and SDA and connect them to a 4.7k resistor, then draw them high by taking the 4.7k resistor to 3.3v. Then connect them to A4 and A5, accordingly (see schematic). The Arduino can run off of a 9v battery with a DC power barrel attached.
+Control a lock by inputting a password via hand gestures.This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock. Onto building.
 
 
-# Smartphone Controlled Arduino 4WD Robot Car
-This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot. It can move forward and backward, left and right, change its speed, turn on / off front and back lights and also it can horn.Cause everyone are so fascinated about the gesture.So it has become a new technological trend in the 21st century.![](https://hackster.imgix.net/uploads/attachments/308603/zastavka_xqhMD0RmIi.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+## components:
+1. Aurdino Uno
+2. LED - RGB Diffused Common Cathode
+3. Adafruit standard LCD 
+4. Resistor 4.75k ohm 
+5. jumper wires 
+6. resistor 1k ohm  
+7. Sparkfun APDS 9960
 
-## Components and their mechanism
-|S1 no.|Components                            |Mechanism and Working principle                 |Applications             |
-                                          
-|1.    |Arduino Uno R3 Board                  |receives and send information                   |activates the motor      |
-|2.    |Chassis 4WD with DC Motor and Wheel x4|DC motor activates the car wheels               |It helps to move vehicle |
-|3.    |Motor Driver L298N x2                 |low-current control signal into a higher-current|Used in automobile       |                              
-|4.    |Bluetooth module HC-06                |Connects the devices                            |Wireless connection      |
-|5.    |Li-ion battery 18650 x2               |Activates the battery                           |Used to start the device |           
-|6.    |lEDs + resistors 220 Ohm x4           | Electroluminescence                            |Electronics devices      |
-|7.    |buzzers                               |Audio signalling                                |Security                 |
+## components with mechanism
+|sl.no|Electrical           |mechanical|mechanism and working  |Application |
+|-----|---------------------|----------|------------|------------|
+|1    |aurdino uno          ||to store the data |                                       | 
+|2    |LED                  ||it generate combination colors|                          |
+|3    |adafruit standard LCD||displays the text |                                       |
+|4    |Resistor 4.75k ohm   ||controls current|controls the electrical circuit     |
+|5    |jumper wires         ||connect two points|                               |
+|6    |resistor 1k ohm      ||controls the electrical circuit|                          |
+|7    |Sparkfun APDS 9960   ||offers light,color measuring, gesture sensing||
 
 
 
@@ -238,8 +226,6 @@ This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot
 6.https://www.petervis.com/electronics/Standard_Resistor_Values/1K0.html
 
 7.https://create.arduino.cc/projecthub/gatoninja236/gesture-controlled-lock-e98332?ref=tag&ref_id=gesture&offset=6#toc-7--an-example-6
-8.https://www.hackster.io/andriy-baranov/smartphone-controlled-arduino-4wd-robot-car-14d239
-
 
 
 
