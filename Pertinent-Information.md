@@ -211,16 +211,20 @@ Our microcontroller for this project is Adafruit’s Flora microcontroller. This
 wearable gadgets. It’s pre-programmed but the usb connector can be used to reprogram the board when needed.
 
 
-Components:
-1.Microcontroller-Iv used AVR atmega 8
-2.Programmer-ie if ur mcu demands it!!!
-3.L293D motor driver board
-4.RF module-433MHz use 4GHz
-5.Analogue accelerometer ,MMA7361 
-6.HT12E board
-7.HT12D
-8.Motors,wheels,chassis,castor wheel
-9.female to female wires
+components:
+1.32u4 Microcontroller – Arduino compatible
+2.pixel ring
+3.Accelerometer –motion sensor
+4.JST connector 
+5.Lithium ion battery 3.7v
+6.Velcro strips
+7.Push pins
+8.30 gauge wire – stainless steel thread
+9.Foam – for wristband
+10.Wire strippers
+11.Alligator clips
+12.Scissors
+
 
 components with Mechanism:
 1.32u4 Microcontroller – Arduino compatible
@@ -238,14 +242,32 @@ components with Mechanism:
 
 
 
+###8 Gestured Controlled Boat
+Rowing a boat over a distance has always been a stessful job .so solution to this is the gesture controlled boat.So basically ul have to connect ur motors to the motor driver and the motor driver input pins(the 4 pins at the top-usually labeled Signal In 11,12,13,14) to the decoder/receiver pins D8,9,10,11...and of course, do not forget to insert ur Rx rf module into the suitable female BRT heads of your decoder board(same goes with the Tx....give VCC and GND from motor driver to the decoder...this is ur set up on ur bot...no other board needs to go onto ur bot(apart from these two) for ur wireless magneto)The mcu(microcontroller) along with the encoder/transmitter will go on ur hand, with the accelerometer of course. U can use a programmer to program ur mcu...so the connections are thus: as per ur code, connect pins PB0,1,2,3(or whatever uv initialised in ur code) to ur encoder pins A10,11,12,14...make sure that the connections u make from the mcu to ur encoder have the exact pin configuration as that of ur motor driver to ur decoder, simple reason being that the encoder and decoder will basically act as the bridge between mcu and motor driver to make ur bot wireless. Had the encoder-decoder not been there, ud have directly connected the motor driver input pins into the mcu output pins in the same pattern of pin...to understand this better, if uv connected pin nos 11,12,13,14 of the motor driver to d8,9,10,11 of ur decoder, then connect pin PB0,1,2,3 of ur mcu to ur pins A10,11,12,13 of ur encoder(iv coded pinsPB0,1,2,3 as my output pins)...supply VCC and GND to the encoder from the mcu...as per the code, connect Pins PC0,1 to ur accelerometer's X and Y pins respectively...connect sleep and 5V of accelerometer to VCC of MCU, gnd of accelerometer to gnd of MCU... 
+That's it!! Ur hardware is ready...
 
-
+Components:
+1.Microcontroller-Iv used AVR atmega 8
+2.Programmer-ie if ur mcu demands it!!!
+3.L293D motor driver board
+4.RF module-433MHz use 4GHz
+5.Analogue accelerometer ,MMA7361 
+6.HT12E board
+7.HT12D
+8.Motors,wheels,chassis,castor wheel
+9.female to female wires
  
-
+components with Mechanism:
+1.Microcontroller-Iv used AVR atmega 8
+2.Programmer-ie if ur mcu demands it!!!
+3.L293D motor driver board
+4.RF module-433MHz use 4GHz
+5.Analogue accelerometer ,MMA7361 
+6.HT12E board
+7.HT12D
+8.Motors,wheels,chassis,castor wheel
+9.female to female wires
  
-
-
-  
 
 ### References
 1. https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
