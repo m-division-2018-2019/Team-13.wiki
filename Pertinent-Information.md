@@ -215,18 +215,13 @@ Control a lock by inputting a password via hand gestures.This project is easy to
 10. https://www.arduino.cc/en/Guide/Introduction
 11. https://www.researchgate.net/publication/265425730_GESTURE_CONTROLLED_ROBOT_FOR_MILITARY_PURPOSE
 12. https://www.online-sciences.com/robotics/unmanned-ground-vehicle-ugv-advantages-and-disadvantages/
-
-
-
-# Citation.
-1.https://create.arduino.cc/projecthub/products/buy/41?s=BAhJIhYzMTI4NyxCYXNlQXJ0aWNsZQY6BkVG%0A
-2.3.https://www.newark.com/adafruit-industries/181/standard-lcd-16x2-extras-white/dp/53W5770?COM=ref_hackster
-3.https://www.newark.com/adafruit-industries/181/standard-lcd-16x2-extras-white/dp/53W5770?COM=ref_hackster
-4.4.https://www.newark.com/multicomp/mcmf0w4ff4751a50/metal-film-resistor-4-75kohm-250mw/dp/58K3862?COM=ref_hackster
-5.https://create.arduino.cc/projecthub/products/buy/45?s=BAhJIhYzMTI4NyxCYXNlQXJ0aWNsZQY6BkVG%0A
-6.https://www.petervis.com/electronics/Standard_Resistor_Values/1K0.html
-
-7.https://create.arduino.cc/projecthub/gatoninja236/gesture-controlled-lock-e98332?ref=tag&ref_id=gesture&offset=6#toc-7--an-example-6
+13. https://create.arduino.cc/projecthub/products/buy/41?s=BAhJIhYzMTI4NyxCYXNlQXJ0aWNsZQY6BkVG%0A
+14. 3.https://www.newark.com/adafruit-industries/181/standard-lcd-16x2-extras-white/dp/53W5770?COM=ref_hackster
+15. https://www.newark.com/adafruit-industries/181/standard-lcd-16x2-extras-white/dp/53W5770?COM=ref_hackster
+16. 4.https://www.newark.com/multicomp/mcmf0w4ff4751a50/metal-film-resistor-4-75kohm-250mw/dp/58K3862?COM=ref_hackster
+17. https://create.arduino.cc/projecthub/products/buy/45?s=BAhJIhYzMTI4NyxCYXNlQXJ0aWNsZQY6BkVG%0A
+18. https://www.petervis.com/electronics/Standard_Resistor_Values/1K0.html
+19. https://create.arduino.cc/projecthub/gatoninja236/gesture-controlled-lock-e98332?ref=tag&ref_id=gesture&offset=6#toc-7--an-example-6
 
 
 
