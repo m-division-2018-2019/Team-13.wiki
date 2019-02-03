@@ -174,6 +174,7 @@ Technically this robot is controlled by the tilt of the hand.A gesture controlle
 
 ### Components with mechanism
 |sl|electrical           |mechanical|mechanism and working|application|
+|--|---------------------|----------|---------------------|-----------|
 |1|Arduino Nano          ||receive and send information     |receives the data from accelerometer|
 |2| 434MHz RF Transmitter||helps in communication|transmits the data to receiver|
 |3| HT-12E Encoder IC    ||converts the 4-bit parallel data into serial data|transmit over RF link| 
