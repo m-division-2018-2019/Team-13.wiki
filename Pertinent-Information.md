@@ -23,8 +23,8 @@ Gesture control is very helpful for handicapped and physically disabled people t
 
 ![](https://www.elementzonline.com/image/cache/catalog/data/Projects/RF%20flex/rfflex-500x500.JPG)
 
-Existing Solutions:  
-### 1. Gesture controlled wheel chair
+## Existing Solutions:  
+## 1. Gesture controlled wheel chair
 In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures. 
 The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. Major building blocks of the system are flex sensors, microcontroller ATmega32, motor driver L293D, DC motors, LCD display and LED indicators.
 
@@ -32,10 +32,16 @@ ADVANTAGES :It is easy to design and manufacture as all the components are easil
 
 DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
 
-## Components
-
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
+### Components:
+1. Flex sensor
+2. ATmega34 microcontroller
+3. LCD   
+4. DC motors 
+5. LED indicators
+
+### Components with mechanism
 |Sl|electrical              |mechanical|mechanism and working            | Application                                   |
 |--|------------------------|--------- |---------------------------------|-----------------------------------------------|
 |1 | Flex sensor            |          |variable resistor                |converts finger gestures into analogue voltages|             
@@ -45,7 +51,7 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 |5 |LED indicators          |          |emits light when activated       |indicate the wheelchair’s direction of movement|
 
 
-### 2. Hand Gesture Controlled Appliance Switch
+## 2. Hand Gesture Controlled Appliance Switch
 Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp ,4017 IC. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photo resistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
 ADVANTAGES:Speed and sufficient reliable for recognition system. Good performance of the system. Simple, fast, and easy to
@@ -53,7 +59,9 @@ implement.
 
 DISADVANTAGES:Irrelevant object might overlap with the hand. Wrong object extraction appeared if the objects larger than the hand. 
 
-## Components:
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
+
+### Components:
 1. Arduino mega 2560
 2. IR sensor
 3. channel relay 
@@ -67,10 +75,8 @@ DISADVANTAGES:Irrelevant object might overlap with the hand. Wrong object extrac
 11.4017 IC
 12. LM741 Op-amp
 
-https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pGqS2eci02.jpg?auto=compress%2Cformat&w=900&h=675&fit=min
-![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
-## Components and their mechanism
+### Components with mechanism
 |S1|Electrical        |Mechanical        |Mechanism and Working principle |Application|
 |--|------------------|------------------|--------------------------------|------------|
 |1 |Arduino mega 2560 |                  |receive and send information|activates the motor|
@@ -87,7 +93,7 @@ https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pG
 |12.|4017 IC          |                  |||
 
 
-### 3. Unmanned ground vehicle(UGV)
+## 3. Unmanned ground vehicle(UGV)
 The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.
 
 ADVANTAGES: Unmanned robotics can learn or gain new capabilities without outside assistance , It can adjust the strategies based on the surroundings , It can adapt to the surroundings without outside assistance and it can develop the sense of ethics regarding mission goals .The technology programmed into the unmanned robotics then it allows the soldier to spot out the enemies on the patrol or waiting to ambush our soldiers , It can help save the lives , Unmanned robotics can stop out the enemy snipers in the area which is one of the deadliest weapons used in any form of the warfare .
@@ -97,11 +103,11 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
 
 ![](https://www.online-sciences.com/wp-content/uploads/2016/08/Unmanned-ground-vehicle-1.jpg)
 
-## Components:
+###  Components:
  1. Arduino Microcontroller
- 2.Servo motor
- 3.DC Motor 
- 4.Inertial Measurement unit(IMU)
+ 2. Servo motor
+ 3. DC Motor 
+ 4. Inertial Measurement unit(IMU)
  5. Zigbee Radio Modem 
  6. 78XX ICS 
  7. Electromagnetic Compass
@@ -113,7 +119,7 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
  13. 2X Relay Board IR sensors 
  14. Nickel-Cadmium Battery
 
-## Components with mechanism
+### Components with mechanism
 |Sl|electrical               |mechanical |mechanism and working            | Application                          |
 |--|-------------------------|-----------|---------------------------------|-------------------------|
 |1 |Arduino Microcontroller  |           |receive and send information|receives  signals and performs movement|             
@@ -128,15 +134,14 @@ UGVs are likely to over heat in many situations , and once they overheat they ar
 |10|Webcam                   |           |captures videos|provides the video required for UGV vision|
 |11|Nickel-Cadmium Battery   |           |converts chemical to electrical energy|powering up different components|
 
-### 4. Gesture Mouse
-
+## 4. Gesture Mouse
 AIR Mouse is also called gesture-controlled mouse and it works based on hand gesture. In this project an accelerometer is used for measuring the tilt of hand in X and Y direction and moves the cursor according the tilt.
 In the project two types of circuit are used, one is the transmitter circuit and other is the receiver circuit. Transmitter circuit makes use of MPU6050 series of accelerometer, which is connected to Arduino through I2C communication. The data is transferred to receiver Circuit using RF module, ASK433. Two switches are also used in transmitter circuit to work as Left Click and Right Click.
 In the receiver side an Arduino Leonardo is used. The purpose of using Arduino Leonardo is that it supports HID (Human Interface Device). HID allows us to control the mouse and Keyboard of our PC or Laptop.
+
 ![](http://www.circuitstoday.com/wp-content/uploads/2017/11/Air-Mouse-Circuit-Using-Arduino-Accelerometer.jpg)
 
-
-## Components:
+### Components:
 1. Arduino Leonardo
 2. Arduino Nano
 3. Accelerometer MPU6050	
@@ -149,7 +154,7 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 10. USB Cable	
 
 
-## Components with mechanism
+### Components with mechanism
 |Sl|electrical          |mechanical|mechanism and working                           | Application               |
 |--|--------------------|----------|------------------------------------------------|---------------------------|
 |1|Arduino Leonardo     |          | used for connection SCL and SDA pin of MPU6050 |controls mouse and keyboard|
@@ -163,12 +168,12 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 |9|USB Cable            |          |connects the mouse to device|connects the mouse to device|
 
 
- ### 5. Gesture-Controlled Lock 
+## 5. Gesture-Controlled Lock 
 Control a lock by inputting a password via hand gestures.This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock. Onto building.
 
 ![](https://hackster.imgix.net/uploads/attachments/253696/dsc_1519_oLGnpGMKba.JPG?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
-## components:
+### Components:
 1. Aurdino Uno
 2. LED - RGB Diffused Common Cathode
 3. Adafruit standard LCD 
@@ -177,7 +182,7 @@ Control a lock by inputting a password via hand gestures.This project is easy to
 6. resistor 1k ohm  
 7. Sparkfun APDS 9960
 
-## components with mechanism
+### Components with mechanism
 |sl.no|Electrical           |mechanical|mechanism and working  |Application |
 |-----|---------------------|----------|------------|------------|
 |1    |aurdino uno          ||to store the data|                                       | 
@@ -189,65 +194,75 @@ Control a lock by inputting a password via hand gestures.This project is easy to
 |7    |Sparkfun APDS 9960   ||offers light,color measuring, gesture sensing||
 
 
-# 6.Smartphone Controlled Arduino 4WD Robot Car
-This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot. It can move forward and backward, left and right, change its speed, turn on / off front and back lights and also it can horn.Cause everyone are so fascinated about the gesture.So it has become a new technological trend in the 21st century.![](https://hackster.imgix.net/uploads/attachments/308603/zastavka_xqhMD0RmIi.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+## 6.Smartphone Controlled Arduino 4WD Robot Car
+This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot. It can move forward and backward, left and right, change its speed, turn on / off front and back lights and also it can horn.Cause everyone are so fascinated about the gesture.So it has become a new technological trend in the 21st century.
 
-## Components and their mechanism
-|S1 no.|Components                            |Mechanism and Working principle                 |Applications             |
-                                          
-|1.    |Arduino Uno R3 Board                  |receives and send information                   |activates the motor      |
-|2.    |Chassis 4WD with DC Motor and Wheel x4|DC motor activates the car wheels               |It helps to move vehicle |
-|3.    |Motor Driver L298N x2                 |low-current control signal into a higher-current|Used in automobile       |                              
-|4.    |Bluetooth module HC-06                |Connects the devices                            |Wireless connection      |
-|5.    |Li-ion battery 18650 x2               |Activates the battery                           |Used to start the device |           
-|6.    |lEDs + resistors 220 Ohm x4           | Electroluminescence                            |Electronics devices      |
-|7.    |buzzers                               |Audio signalling                                |Security                 |
+![](https://hackster.imgix.net/uploads/attachments/308603/zastavka_xqhMD0RmIi.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+### Components:
+1. Arduino Uno R3 Board 
+2. Chassis 4WD with DC Motor and Wheel
+3. Motor Driver L298N  
+4. Bluetooth module HC-06 
+5. Li-ion battery 18650 
+6. lEDs + resistors 220 Ohm 
+7. buzzers
+
+### Components and their mechanism
+|S1 no.|Components                         |Mechanism and Working                           |Applications             |
+|------|-----------------------------------|------------------------------------------------|-------------------------|                                          
+|1.    |Arduino Uno R3 Board               |receives and send information                   |activates the motor      |
+|2.    |Chassis 4WD with DC Motor and Wheel|DC motor activates the car wheels               |It helps to move vehicle |
+|3.    |Motor Driver L298N                 |low-current control signal into a higher-current|Used in automobile       |                              
+|4.    |Bluetooth module HC-06             |Connects the devices                            |Wireless connection      |
+|5.    |Li-ion battery 18650               |Activates the battery                           |Used to start the device |           
+|6.    |lEDs + resistors 220 Ohm           | Electroluminescence                            |Electronics devices      |
+|7.    |buzzers                            |Audio signalling                                |Security                 |
 
 
-### 7.Gesture Controlled Watchband
-This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement. This is a simple, do-it-yourself project that can be done by anyone with an interest in crafts or electronics! Don’t worry, no experience with circuits is necessary for this project! It’s as simple as connecting wires from one place to another. 
-![](https://cdn.instructables.com/FPL/Q1ZE/I6RSJ0RC/FPLQ1ZEI6RSJ0RC.LARGE.jpg?auto=webp&width=393)
-This gesture controlled wristband is powered by an Arduino compatible microcontroller.
+## 7.Gesture Controlled Watchband
+This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement. This is a simple, do-it-yourself project that can be done by anyone with an interest in crafts or electronics! Don’t worry, no experience with circuits is necessary for this project! It’s as simple as connecting wires from one place to another. This gesture controlled wristband is powered by an Arduino compatible microcontroller.
 Our microcontroller for this project is Adafruit’s Flora microcontroller. This microcontroller comes with an onboard power switch and a protected power supply, which we can connect with our lithium ion 3.7 volt battery. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative
 wearable gadgets. It’s pre-programmed but the usb connector can be used to reprogram the board when needed.
 
-
-components:
-1.32u4 Microcontroller – Arduino compatible
-2.pixel ring
-3.Accelerometer –motion sensor
-4.JST connector 
-5.Lithium ion battery 3.7v
-6.Velcro strips
-7.Push pins
-8.30 gauge wire – stainless steel thread
-9.Foam – for wristband
-10.Wire strippers
-11.Alligator clips
-12.Scissors
+![](https://cdn.instructables.com/FPL/Q1ZE/I6RSJ0RC/FPLQ1ZEI6RSJ0RC.LARGE.jpg?auto=webp&width=393)
 
 
-components with Mechanism:
-1.32u4 Microcontroller – Arduino compatible
-2.pixel ring
-3.Accelerometer –motion sensor
-4.JST connector 
-5.Lithium ion battery 3.7v
-6.Velcro strips
-7.Push pins
-8.30 gauge wire – stainless steel thread
-9.Foam – for wristband
-10.Wire strippers
-11.Alligator clips
-12.Scissors
+### Components:
+1. 32u4 Microcontroller – Arduino compatible
+2. pixel ring
+3. Accelerometer –motion sensor
+4. JST connector 
+5. Lithium ion battery 3.7v
+6. Velcro strips
+7. Push pins
+8. 30 gauge wire – stainless steel thread
+9. Foam – for wristband
+10. Wire strippers
+11. Alligator clips
+12. Scissors
+
+
+### Components with Mechanism:
+1. 32u4 Microcontroller – Arduino compatible
+2. pixel ring
+3. Accelerometer –motion sensor
+4. JST connector 
+5. Lithium ion battery 3.7v
+6. Velcro strips
+7. Push pins
+8. 30 gauge wire – stainless steel thread
+9. Foam – for wristband
+10. Wire strippers
+11. Alligator clips
+12. Scissors
 
 
 
-###8 Gestured Controlled Boat
-Rowing a boat over a distance has always been a stessful job .so solution to this is the gesture controlled boat.So basically ul have to connect ur motors to the motor driver and the motor driver input pins(the 4 pins at the top-usually labeled Signal In 11,12,13,14) to the decoder/receiver pins D8,9,10,11...and of course, do not forget to insert ur Rx rf module into the suitable female BRT heads of your decoder board(same goes with the Tx....give VCC and GND from motor driver to the decoder...this is ur set up on ur bot...no other board needs to go onto ur bot(apart from these two) for ur wireless magneto)The mcu(microcontroller) along with the encoder/transmitter will go on ur hand, with the accelerometer of course. U can use a programmer to program ur mcu...so the connections are thus: as per ur code, connect pins PB0,1,2,3(or whatever uv initialised in ur code) to ur encoder pins A10,11,12,14...make sure that the connections u make from the mcu to ur encoder have the exact pin configuration as that of ur motor driver to ur decoder, simple reason being that the encoder and decoder will basically act as the bridge between mcu and motor driver to make ur bot wireless. Had the encoder-decoder not been there, ud have directly connected the motor driver input pins into the mcu output pins in the same pattern of pin...to understand this better, if uv connected pin nos 11,12,13,14 of the motor driver to d8,9,10,11 of ur decoder, then connect pin PB0,1,2,3 of ur mcu to ur pins A10,11,12,13 of ur encoder(iv coded pinsPB0,1,2,3 as my output pins)...supply VCC and GND to the encoder from the mcu...as per the code, connect Pins PC0,1 to ur accelerometer's X and Y pins respectively...connect sleep and 5V of accelerometer to VCC of MCU, gnd of accelerometer to gnd of MCU... 
-That's it!! Ur hardware is ready...
+## 8. Gestured Controlled Boat
+Rowing a boat over a distance has always been a stressful job .So solution to this is the gesture controlled boat.So basically you have to connect your motors to the motor driver and the motor driver input pins(the 4 pins at the top-usually labeled Signal In 11,12,13,14) to the decoder/receiver pins D8,9,10,11...and of course, do not forget to insert your Rx rf module into the suitable female BRT heads of your decoder board.The mcu(microcontroller) along with the encoder/transmitter will go on your hand, with the accelerometer of course. 
 
-Components:
+### Components:
 1.Microcontroller-Iv used AVR atmega 8
 2.Programmer-ie if ur mcu demands it!!!
 3.L293D motor driver board
@@ -260,7 +275,6 @@ Components:
  
 components with Mechanism:
 1.Microcontroller-Iv used AVR atmega 8
-2.Programmer-ie if ur mcu demands it!!!
 3.L293D motor driver board
 4.RF module-433MHz use 4GHz
 5.Analogue accelerometer ,MMA7361 
@@ -271,8 +285,7 @@ components with Mechanism:
  
 
 
-hand gesture control
-![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
+
 
 ### References
 1. https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
