@@ -184,6 +184,21 @@ I used a simple cardboard box and cut holes out of it to match where the compone
 Attach the LCD as shown. If you don't have a 10k potentiometer, use a 1k resistor going from contrast to GND. The APDS-9960 sensor will need to be shifted if using the Arduino Uno, so what I did is take the SCL and SDA and connect them to a 4.7k resistor, then draw them high by taking the 4.7k resistor to 3.3v. Then connect them to A4 and A5, accordingly (see schematic). The Arduino can run off of a 9v battery with a DC power barrel attached.
 
 
+# Smartphone Controlled Arduino 4WD Robot Car
+This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot. It can move forward and backward, left and right, change its speed, turn on / off front and back lights and also it can horn.Cause everyone are so fascinated about the gesture.So it has become a new technological trend in the 21st century.![](https://hackster.imgix.net/uploads/attachments/308603/zastavka_xqhMD0RmIi.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+## Components and their mechanism
+|S1 no.|Components                            |Mechanism and Working principle                 |Applications             |
+                                          
+|1.    |Arduino Uno R3 Board                  |receives and send information                   |activates the motor      |
+|2.    |Chassis 4WD with DC Motor and Wheel x4|DC motor activates the car wheels               |It helps to move vehicle |
+|3.    |Motor Driver L298N x2                 |low-current control signal into a higher-current|Used in automobile       |                              
+|4.    |Bluetooth module HC-06                |Connects the devices                            |Wireless connection      |
+|5.    |Li-ion battery 18650 x2               |Activates the battery                           |Used to start the device |           
+|6.    |lEDs + resistors 220 Ohm x4           | Electroluminescence                            |Electronics devices      |
+|7.    |buzzers                               |Audio signalling                                |Security                 |
+
+
 
 
 
@@ -223,6 +238,8 @@ Attach the LCD as shown. If you don't have a 10k potentiometer, use a 1k resisto
 6.https://www.petervis.com/electronics/Standard_Resistor_Values/1K0.html
 
 7.https://create.arduino.cc/projecthub/gatoninja236/gesture-controlled-lock-e98332?ref=tag&ref_id=gesture&offset=6#toc-7--an-example-6
+8.https://www.hackster.io/andriy-baranov/smartphone-controlled-arduino-4wd-robot-car-14d239
+
 
 
 
