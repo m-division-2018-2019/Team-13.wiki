@@ -203,8 +203,38 @@ This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot
 |7.    |buzzers                               |Audio signalling                                |Security                 |
 
 
+### 7.Gesture Controlled Watchband
+This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement. This is a simple, do-it-yourself project that can be done by anyone with an interest in crafts or electronics! Don’t worry, no experience with circuits is necessary for this project! It’s as simple as connecting wires from one place to another. 
+![](https://cdn.instructables.com/FPL/Q1ZE/I6RSJ0RC/FPLQ1ZEI6RSJ0RC.LARGE.jpg?auto=webp&width=393)
+This gesture controlled wristband is powered by an Arduino compatible microcontroller.
+Our microcontroller for this project is Adafruit’s Flora microcontroller. This microcontroller comes with an onboard power switch and a protected power supply, which we can connect with our lithium ion 3.7 volt battery. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative
+wearable gadgets. It’s pre-programmed but the usb connector can be used to reprogram the board when needed.
 
 
+Components:
+1.Microcontroller-Iv used AVR atmega 8
+2.Programmer-ie if ur mcu demands it!!!
+3.L293D motor driver board
+4.RF module-433MHz use 4GHz
+5.Analogue accelerometer ,MMA7361 
+6.HT12E board
+7.HT12D
+8.Motors,wheels,chassis,castor wheel
+9.female to female wires
+
+components with Mechanism:
+1.32u4 Microcontroller – Arduino compatible
+2.pixel ring
+3.Accelerometer –motion sensor
+4.JST connector 
+5.Lithium ion battery 3.7v
+6.Velcro strips
+7.Push pins
+8.30 gauge wire – stainless steel thread
+9.Foam – for wristband
+10.Wire strippers
+11.Alligator clips
+12.Scissors
 
 
 
@@ -236,7 +266,7 @@ This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot
 16. 4.https://www.newark.com/multicomp/mcmf0w4ff4751a50/metal-film-resistor-4-75kohm-250mw/dp/58K3862?COM=ref_hackster
 17. https://create.arduino.cc/projecthub/products/buy/45?s=BAhJIhYzMTI4NyxCYXNlQXJ0aWNsZQY6BkVG%0A
 18. https://www.petervis.com/electronics/Standard_Resistor_Values/1K0.html
-19. https://create.arduino.cc/projecthub/gatoninja236/gesture-controlled-lock-e98332?ref=tag&ref_id=gesture&offset=6#toc-7--an-example-6
+
 
 
 
