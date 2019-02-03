@@ -68,7 +68,7 @@ Every one of us felt an electric shock in our lifetime.In this we are using phot
 
 
 ### Components with mechanism
-|S1|Electrical        |Mechanical        |Mechanism and Working principle |Application|
+|Sl|Electrical        |Mechanical        |Mechanism and Working principle |Application|
 |--|------------------|------------------|--------------------------------|------------|
 |1 |Arduino mega 2560 |                  |receive and send information|reads the data|
 |2 |IR sensor         |                  |sense near by objects|capture intensity of physical activity|
@@ -81,16 +81,11 @@ Every one of us felt an electric shock in our lifetime.In this we are using phot
 |9 |9 Volt Battery    |                  |chemical to electrical energy|source of energy to drive the motor|
 |10.|Potentiometer    |                  |provides variable resistance|in the regulator|
 |11.|LED              |                  |emits light when current flows|emits light when activated |
-|12.|4017 IC          |                  |||
+|12.|4017 IC          |                  |collection of electronic components||
 
 
 ## 3. Unmanned ground vehicle(UGV)
-The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.
-
-ADVANTAGES: Unmanned robotics can learn or gain new capabilities without outside assistance , It can adjust the strategies based on the surroundings , It can adapt to the surroundings without outside assistance and it can develop the sense of ethics regarding mission goals .The technology programmed into the unmanned robotics then it allows the soldier to spot out the enemies on the patrol or waiting to ambush our soldiers , It can help save the lives , Unmanned robotics can stop out the enemy snipers in the area which is one of the deadliest weapons used in any form of the warfare .
-
-DISADVANTAGES: UGVs are not a reliable as the human , many of these vehicles are stealthy vehicles that are not capable of detecting where the enemy soldiers are , and even developing the detailed description of the enemy household and the autonomous robots still require regular maintenance as all machines .
-UGVs are likely to over heat in many situations , and once they overheat they are stuck in that same position until the vehicle is cooled down , So , if the UGV gets stuck in the enemy house it blows its cover of being a stealthy soldier and warns the enemy that these soldiers are coming in for an attack .
+The aim of this mode is to enable gesture functioning of the unmanned ground vehicle without base station assistance. To accomplish this operation,  hand gesture commands need  to be  acquired  using  inertial  measurement  unit  and  then  be transferred wireless using zigbee technology.Unmanned robotics can learn or gain new capabilities without outside assistance . It can adjust the strategies based on the surroundings . It can adapt to the surroundings without outside assistance and it can develop the sense of ethics regarding mission goals .The technology programmed into the unmanned robotics then it allows the soldier to spot out the enemies on the patrol or waiting to ambush our soldiers.
 
 ![](https://www.online-sciences.com/wp-content/uploads/2016/08/Unmanned-ground-vehicle-1.jpg)
 
@@ -150,7 +145,7 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 |--|--------------------|----------|------------------------------------------------|---------------------------|
 |1|Arduino Leonardo     |          | used for connection SCL and SDA pin of MPU6050 |controls mouse and keyboard|
 |2|Arduino Nano	        |          |receive and send information     |receives the data from accelerometer|                          
-|3|Accelerometer MPU6050|	   |connected to interrupt pin of Arduino that is D2|supports I2C communication|
+|3|Accelerometer MPU6050|	   |connected to interrupt pin of Arduino|supports IC communication|
 |4|RF Module ASK433     |          |transmit and/or receive radio signals|transfer data to receiver circuit|                                         
 |5|Switch Momentary     |          |used in the power line of RF Receiver|used for ON/OFF of the RF Receiver|
 |6|Switch DPDT          |          |separate two circuits electrically |used to Enable/Disable the mouse|
@@ -159,30 +154,37 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 |9|USB Cable            |          |connects the mouse to device|connects the mouse to device|
 
 
-## 5. Gesture-Controlled Lock 
-Control a lock by inputting a password via hand gestures.This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock. Onto building.
+## 5.Hand Gesture-Controlled robot 
+Technically this robot is controlled by the tilt of the hand.A gesture controlled robot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the robot.
 
-![](https://hackster.imgix.net/uploads/attachments/253696/dsc_1519_oLGnpGMKba.JPG?auto=compress%2Cformat&w=1280&h=960&fit=max)
+![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
 
-### Components:
-1. Aurdino Uno
-2. LED - RGB Diffused Common Cathode
-3. Adafruit standard LCD 
-4. Resistor 4.75k ohm 
-5. jumper wires 
-6. resistor 1k ohm  
-7. Sparkfun APDS 9960
+### Components
+1. Arduino Nano
+2. 434MHz RF Transmitter
+3. HT-12E Encoder IC
+4. MPU6050 Accelerometer/Gyroscope Sensor
+5. Resistor(750kΩ, 33KΩ,330KΩ)
+6. L293D Motor Driver IC
+7. HT-12D Decoder IC
+8. 434 MHz RF Receiver
+9. LED
+10. Geared Motors with Wheels
+11. Robot Chassis
 
 ### Components with mechanism
-|sl.no|Electrical           |mechanical|mechanism and working  |Application |
-|-----|---------------------|----------|------------|------------|
-|1    |aurdino uno          ||to store the data|                                       | 
-|2    |LED                  ||it generate combination colors|                          |
-|3    |adafruit standard LCD||displays the text |                                       |
-|4    |Resistor 4.75k ohm   ||controls current|controls the electrical circuit     |
-|5    |jumper wires         ||connect two points|                               |
-|6    |resistor 1k ohm      ||controls the electrical circuit|                          |
-|7    |Sparkfun APDS 9960   ||offers light,color measuring, gesture sensing||
+|sl|electrical           |mechanical|mechanism and working|apllication|
+|1|Arduino Nano          ||
+|2| 434MHz RF Transmitter||
+|3| HT-12E Encoder IC    ||
+|4| MPU6050 Accelerometer||
+|5| Resistor||
+|6| L293D Motor Driver IC||
+|7| HT-12D Decoder IC||
+|8| 434 MHz RF Receiver||
+|9| LED||
+|10| |Geared Motors with Wheels|
+|11| Robot Chassis||
 
 
 ## 6.Smartphone Controlled Arduino 4WD Robot Car
@@ -212,70 +214,52 @@ This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot
 
 
 ## 7.Gesture Controlled Watchband
-This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement. This is a simple, do-it-yourself project that can be done by anyone with an interest in crafts or electronics! Don’t worry, no experience with circuits is necessary for this project! It’s as simple as connecting wires from one place to another. This gesture controlled wristband is powered by an Arduino compatible microcontroller.
-Our microcontroller for this project is Adafruit’s Flora microcontroller. This microcontroller comes with an onboard power switch and a protected power supply, which we can connect with our lithium ion 3.7 volt battery. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative
-wearable gadgets. It’s pre-programmed but the usb connector can be used to reprogram the board when needed.
+This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement.  It’s as simple as connecting wires from one place to another. This gesture controlled wristband is powered by an Arduino compatible microcontroller. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative wearable gadgets. It’s preprogrammed but the USB connector can be used to reprogram the board when needed.
 
 ![](https://cdn.instructables.com/FPL/Q1ZE/I6RSJ0RC/FPLQ1ZEI6RSJ0RC.LARGE.jpg?auto=webp&width=393)
 
-
 ### Components:
 1. 32u4 Microcontroller – Arduino compatible
 2. pixel ring
-3. Accelerometer –motion sensor
+3. Accelerometer 
 4. JST connector 
-5. Lithium ion battery 3.7v
-6. Velcro strips
-7. Push pins
-8. 30 gauge wire – stainless steel thread
-9. Foam – for wristband
-10. Wire strippers
-11. Alligator clips
-12. Scissors
+5. Lithium ion battery 3.7 V
 
 
 ### Components with Mechanism:
-1. 32u4 Microcontroller – Arduino compatible
-2. pixel ring
-3. Accelerometer –motion sensor
-4. JST connector 
-5. Lithium ion battery 3.7v
-6. Velcro strips
-7. Push pins
-8. 30 gauge wire – stainless steel thread
-9. Foam – for wristband
-10. Wire strippers
-11. Alligator clips
-12. Scissors
-
-
+|sl|electrical              |mechanical|mechanism and working|applications|
+|--|------------------------|----------|---------------------|------------|
+|1| 32u4 Microcontroller    ||receive and send information|receives  signals and performs movement|
+|2| Accelerometer           ||connected to interrupt pin of Arduino|supports the watch|
+|3| JST connector           ||connect the components|connect the components|
+|4| Lithium ion battery 3.7v||power source|power for the watch|
 
 ## 8. Gestured Controlled Boat
-Rowing a boat over a distance has always been a stressful job .So solution to this is the gesture controlled boat.So basically you have to connect your motors to the motor driver and the motor driver input pins(the 4 pins at the top-usually labeled Signal In 11,12,13,14) to the decoder/receiver pins D8,9,10,11...and of course, do not forget to insert your Rx rf module into the suitable female BRT heads of your decoder board.The mcu(microcontroller) along with the encoder/transmitter will go on your hand, with the accelerometer of course. 
+Rowing a boat over a distance has always been a stressful job .So solution to this is the gesture controlled boat.So basically you have to connect your motors to the motor driver and the motor driver input pins(the 4 pins at the top-usually labeled Signal In 11,12,13,14) to the decoder/receiver pins D8,9,10,11...and of course, do not forget to insert your Rx rf module into the suitable female BRT heads of your decoder board.The mcu(microcontroller) along with the encoder/transmitter will go on your hand, with the accelerometer of course.
+
+![](https://tse3.mm.bing.net/th?id=OIP.ZZCd4hjWADNoofPgKliotQHaDe&pid=15.1&P=0&w=348&h=164) 
 
 ### Components:
-1.Microcontroller-Iv used AVR atmega 8
-2.Programmer-ie if ur mcu demands it!!!
-3.L293D motor driver board
-4.RF module-433MHz use 4GHz
-5.Analogue accelerometer ,MMA7361 
-6.HT12E board
-7.HT12D
-8.Motors,wheels,chassis,castor wheel
-9.female to female wires
+1. Microcontroller
+2. L293D motor driver 
+3. RF module-433MHz
+4. Analogue accelerometer  
+5. HT12E board
+6. Motors
+7. chassi and wheels
+8. female to female wires
  
-components with Mechanism:
-1.Microcontroller-Iv used AVR atmega 8
-3.L293D motor driver board
-4.RF module-433MHz use 4GHz
-5.Analogue accelerometer ,MMA7361 
-6.HT12E board
-7.HT12D
-8.Motors,wheels,chassis,castor wheel
-9.female to female wires
+### Components with Mechanism:
+|sl|electrical|mechanical|mechanism and working|applications|
+|1| Microcontroller       ||receive and send information|receives  signals and performs movement|
+|2|                       |L293D motor driver|
+|3| RF module-433MHz      ||control DC motor|allows DC motor to drive on either direction|
+|4| Analogue accelerometer||connected to interrupt pin of Arduino|supports the boat| 
+|5| HT12E board           ||components are connected|supports the components|
+|6|                       |motors|electrical to mechanical energy| for  the  UGV movement|
+|7| chassi and wheels     ||supports the entire system|helps in movement|
+|8| female to female wires||connect components together|connect components together|
  
-
-
 
 
 ### References
