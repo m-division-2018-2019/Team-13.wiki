@@ -184,7 +184,7 @@ Technically this robot is controlled by the tilt of the hand.A gesture controlle
 |7| HT-12D Decoder IC||converts the serial data into parallel data|used to drive the motors|
 |8| 434 MHz RF Receiver||helps in communication|recieves the data from transmitter|
 |9| LED||emits light when current flows| indicate a valid data transmission|
-|10|geared motor with Wheels|helps in movement|movement of the robot|
+|10|geared motor with Wheels||helps in movement|movement of the robot|
 
 
 
@@ -195,24 +195,25 @@ This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot
 
 ### Components:
 1. Arduino Uno R3 Board 
-2. Chassis 4WD with DC Motor and Wheel
+2. DC Motor
 3. Motor Driver L298N  
 4. Bluetooth module HC-06 
 5. Li-ion battery 18650 
 6. lEDs + resistors 220 Ohm 
 7. buzzers
+8. Chassi and  Wheels
 
 ### Components and their mechanism
-|S1    |Components                         |Mechanism and Working                           |Applications             |
-|------|-----------------------------------|------------------------------------------------|-------------------------|                                          
-|1.    |Arduino Uno R3 Board               |receives and send information                   |activates the motor      |
-|2.    |Chassis 4WD with DC Motor and Wheel|DC motor activates the car wheels               |It helps to move vehicle |
-|3.    |Motor Driver L298N                 |low-current control signal into a higher-current|Used in automobile       |                              
-|4.    |Bluetooth module HC-06             |Connects the devices                            |Wireless connection      |
-|5.    |Li-ion battery 18650               |Activates the battery                           |Used to start the device |           
-|6.    |lEDs + resistors 220 Ohm           | Electroluminescence                            |Electronics devices      |
-|7.    |buzzers                            |Audio signalling                                |Security                 |
-
+|S1    |electrical         |mechanical     |Mechanism and Working                           |Applications  |
+|------|-------------------|---------------|------------------------------------------------|-------------------------|                                          
+|1    |Arduino Uno R3 Board               |receives and send information                   |activates the motor      |
+|2    |                    | DC Motor |DC motor activates the car wheels               |It helps to move vehicle |
+|3    ||Motor Driver L298N                 |low-current control signal into a higher-current|Used in automobile       |                              
+|4    |Bluetooth module HC-06 |            |Connects the devices                            |Wireless connection      |
+|5    |Li-ion battery 18650  |             |Activates the battery                           |Used to start the device |           
+|6    |lEDs + resistors 220 Ohm |          | Electroluminescence                            |Electronics devices      |
+|7    |buzzers           |                 |Audio signalling                                |Security                 |
+|8    |Chassi and Wheels|provides framework|basic support and helps in movement|
 
 ## 7.Gesture Controlled Watchband
 This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement.  It’s as simple as connecting wires from one place to another. This gesture controlled wristband is powered by an Arduino compatible microcontroller. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative wearable gadgets. It’s preprogrammed but the USB connector can be used to reprogram the board when needed.
@@ -252,6 +253,7 @@ Rowing a boat over a distance has always been a stressful job .So solution to th
  
 ### Components with Mechanism:
 |sl|electrical|mechanical|mechanism and working|applications|
+|--|----------|----------|---------------------|------------|
 |1| Microcontroller       ||receive and send information|receives  signals and performs movement|
 |2|                       |L293D motor driver|control 2 DC motor|allows DC motor to drive on either direction|
 |3| RF module-433MHz      ||control DC motor|allows DC motor to drive on either direction|
