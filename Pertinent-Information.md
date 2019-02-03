@@ -28,10 +28,6 @@ Gesture control is very helpful for handicapped and physically disabled people t
 In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures. 
 The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. Major building blocks of the system are flex sensors, microcontroller ATmega32, motor driver L293D, DC motors, LCD display and LED indicators.
 
-ADVANTAGES :It is easy to design and manufacture as all the components are easily available. It is portable and hence can be placed anywhere. It has low cost of manufacturing .Power consumption is less.
-
-DISADVANTAGES:If power supply fails system won’t work ,Failure of device/components may have dire consequences, fatal accidents can occur.
-
 ![](https://electronicsforu.com/wp-contents/uploads/2018/05/Authors-prototype-including-sensor-arrangement-attached-to-a-hand-glove-332x500.jpg)
 
 ### Components:
@@ -54,11 +50,6 @@ DISADVANTAGES:If power supply fails system won’t work ,Failure of device/compo
 ## 2. Hand Gesture Controlled Appliance Switch
 Every one of us felt an electric shock in our lifetime.In this we are using photo resistor, LM741 Op-Amp ,4017 IC. When you take your hand over the photo resistor while the switch is off, it will turn the appliance on. For the second time, when you take your hand over the photo resistor again, it will toggle the switch and switch off the appliance. This change in voltage is sensed by LM741 Op-Amp and this will in turn control 4017 IC output which is connected to the AC light through relay module. So, each time we move our hand over the LDR, the intensity of light drops and it will either switch on or off the AC load.
 
-ADVANTAGES:Speed and sufficient reliable for recognition system. Good performance of the system. Simple, fast, and easy to
-implement.
-
-DISADVANTAGES:Irrelevant object might overlap with the hand. Wrong object extraction appeared if the objects larger than the hand. 
-
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
 ### Components:
@@ -79,14 +70,14 @@ DISADVANTAGES:Irrelevant object might overlap with the hand. Wrong object extrac
 ### Components with mechanism
 |S1|Electrical        |Mechanical        |Mechanism and Working principle |Application|
 |--|------------------|------------------|--------------------------------|------------|
-|1 |Arduino mega 2560 |                  |receive and send information|activates the motor|
+|1 |Arduino mega 2560 |                  |receive and send information|reads the data|
 |2 |IR sensor         |                  |sense near by objects|capture intensity of physical activity|
 |3 |channel relay     |                  |works on electromagnetic attraction|transmit the signals to the receiver|
 |4 |Breadboard        |                  |construction base|making temporary circuits and prototyping |
 |5 |Op-amp            |                  |performs various operations|sense the change in voltage|
 |6 |                  |Motor Driver L293D|control 2 DC motor|allows DC motor to drive on either direction|
 |7 |jumper wires      |                  |connect components|interconnect the components of the breadboard|  
-|8 |                  | DC Motors        |Electrical energy to mechanical energy||
+|8 |                  | DC Motors        |Electrical energy to mechanical energy|for the switch|
 |9 |9 Volt Battery    |                  |chemical to electrical energy|source of energy to drive the motor|
 |10.|Potentiometer    |                  |provides variable resistance|in the regulator|
 |11.|LED              |                  |emits light when current flows|emits light when activated |
