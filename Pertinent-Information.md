@@ -165,6 +165,7 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
  ### 5. Gesture-Controlled Lock 
 Control a lock by inputting a password via hand gestures.This project is easy to make and use. Feel free to use any kind of servo or latching mechanism with this project. This is meant to be a starting platform for a gesture based lock. Onto building.
 
+![](https://hackster.imgix.net/uploads/attachments/253696/dsc_1519_oLGnpGMKba.JPG?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
 ## components:
 1. Aurdino Uno
@@ -178,7 +179,7 @@ Control a lock by inputting a password via hand gestures.This project is easy to
 ## components with mechanism
 |sl.no|Electrical           |mechanical|mechanism and working  |Application |
 |-----|---------------------|----------|------------|------------|
-|1    |aurdino uno          ||to store the data |                                       | 
+|1    |aurdino uno          ||to store the data|                                       | 
 |2    |LED                  ||it generate combination colors|                          |
 |3    |adafruit standard LCD||displays the text |                                       |
 |4    |Resistor 4.75k ohm   ||controls current|controls the electrical circuit     |
