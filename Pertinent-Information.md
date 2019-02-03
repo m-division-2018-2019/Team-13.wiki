@@ -67,6 +67,7 @@ DISADVANTAGES:Irrelevant object might overlap with the hand. Wrong object extrac
 11.4017 IC
 12. LM741 Op-amp
 
+https://hackster.imgix.net/uploads/attachments/697982/img_20181222_000026_1_2_pGqS2eci02.jpg?auto=compress%2Cformat&w=900&h=675&fit=min
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
 ## Components and their mechanism
@@ -268,6 +269,10 @@ components with Mechanism:
 8.Motors,wheels,chassis,castor wheel
 9.female to female wires
  
+
+
+hand gesture control
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-7.jpg)
 
 ### References
 1. https://www.hackster.io/mayooghgirish/hand-gesture-controlled-robot-4d7587
