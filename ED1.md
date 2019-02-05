@@ -58,7 +58,4 @@
 6.Which type of connectivity would u like to get?
 7.What is ur budget ?
 8.What should be the battery backup?
-9.Do u want to have projecting screen?
-
-# Gesture controlled boat
-1.
+9.Do u want to have projec
