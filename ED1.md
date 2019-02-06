@@ -5,28 +5,17 @@
 
 | Sl No.|        Questions    |           Answer        |         Category      |
 |-------|---------------------|-------------------------|-----------------------|
-|1.|                          |                         |                       |
-|2.|
-|3.|
-|4.|
-|5.|
-|6.|
-|7.|
-|8.|
-|9.|
-|10.|
+|1.|    Where this machine will be going to work?       |On land and wall|objective|
+|2.|    Do u want to look it attractive?                |As a military bot looks|objective|
+|3.|    What type of security do you want on your device?|Overheating |   |
+|4.|    What output do you want from the device|Hit the target| 
+|5.|    What should be the mass of the bot|Easy to carry /less than 1000g| | 
+|6.|    What is the required dimension of the robot|| |
+|7.|    What should be the cost of the product?|It should be less than 4000|constraint|
+|8.|    What should be used for launching?|Balls|function|
+|9.|    What connectivity do you require for this device|bluetooth|constraint|
+|10.|   Who will be using this bot||| 
 
-
-Where this machine will be going to work?
-|2.|Do u want to look it attractive?
-|3.|What type of security do you want on your device?
-|4.|In which climate season this device is gonna used?
-|5.|Is the device will be used for spectating?
-|6.|Is this device will be travelling in the night?
-|7.|Is this device gonna used for a long time?
-|8.|Is  there neccessary to get communiated with the others even if ur on the tank?
-|9.|What should be the space allocated inside the tank?
-|10.|What is the budget disccused for this device
 
 
 ### Obtain  the information through basic survey and customer interaction and arrive at requirements
