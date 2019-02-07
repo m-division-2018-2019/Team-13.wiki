@@ -5,13 +5,13 @@
 
 | Sl No.|        Questions    |           Answer        |         Category      |
 |-------|---------------------|-------------------------|-----------------------|
-|1.|    On what surface should the machine work      |On smooth and rough surface|Objective|
-|2.|    Do u want to look it attractive?                |As a military bot looks|objective|
+|1.|    On what surface should the machine work?   |On smooth and rough surface|Objective|
+|2.|    Any specific Design Specification     ?         |Appearance like a military Robot|objective|
 |3.|    What safety measures do you want in your device?|The device should not get Overheated  | Objective  |
-|4.|   Who all can use the machines|Children and teenagers|Objective| 
-|5.|    What output do you want from the device|Hit the target| Objective|
-|6.|    What should be the mass of the bot|Easy to carry (less than 1000g)|Constraint | 
-|7.|    What is the required dimension of the robot|The robot should be easily carried (35cm x 25cm x 12cm)|Constraint |
+|4.|   Who all can use the machines?|Children and teenagers|Objective| 
+|5.|    What output do you want from the device?|Hit the target| Objective|
+|6.|    What should be the mass of the bot?|Easy to carry (less than 1000g)|Constraint | 
+|7.|    What is the required dimension of the robot?|The robot should be easily carried (35cm x 25cm x 12cm)|Constraint |
 |8.|    What should be the cost of the product?|It should be less than 4500|constraint|
 |9.|    What should be used for launching?|Balls/pins/chocolates|Function|
 |10.|  Do you  want any extra features?|Notification in the form of light|Function| 
