@@ -66,7 +66,7 @@ Rank the objectives in order of decreasing value of importance
 
 ## Problem Definition version 1.1
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled Launching Machine which is safe to use.The machine should be affordable .It should be able to move smoothly on any surface and should be able  pick the obstacle and 
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .It should be able to move smoothly on any even surface.The robot should be affordable. 
 
 ### Identify the Constraints
 
@@ -78,7 +78,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Problem Definition version 1.2
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Launching Machine which is safe to use.The machine should be affordable .It should be able to move smoothly on any surface and should be able to hit the target.The cost  of  building the robot should not exceed 4500 Rs.The dimensions of the robot should be 35cm x 25cm x 12cm. The  robot should be ready within 3 months.
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .It should be able to move smoothly on any even surface.The robot should be affordable. The cost of building the robot should not exced 4,500Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for atleast 2 hours The robot should be ready in 3 months.
 
 ### Establish Functions
 
@@ -91,7 +91,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Problem Definition version 1.3
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Launching Machine which is safe to use.The machine should be affordable .It should be able to move smoothly on any surface and should be able to hit the target.The cost  of  building the robot should not exceed 4500 Rs.The dimensions of the robot should be 35cm x 25cm x 12cm. The  robot should be ready within 3 months.The robot should  respond  hand gestures.It should be able to launch the objects at the target.The working of the robot should be indicated by a led light.
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .It should be able to move smoothly on any even surface.The robot should be affordable. The cost of building the robot should not exced 4,500Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for atleast 2 hours The robot should be ready in 3 months.The robot should  respond to hand gestures.The working of the robot should be indicated by a LED light.It should pick the objects & shoot them.
 
 
 
