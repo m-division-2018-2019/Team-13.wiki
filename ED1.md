@@ -1,4 +1,15 @@
+Members:
 
+1 Ruthika Hosmani
+
+2 Rutuja Kage
+
+3 Rohit Kurdekar
+
+4 Harshavardhana B
+
+Need statement
+Gesture based robotics is slowly gaining its momentum in industrial applications. A science museum is interested in showcasing this new trend.
 
 ### User :
 **Kaushik Sir**
