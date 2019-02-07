@@ -47,22 +47,22 @@ Step 1: Prepare a list of design objectives
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called pair-Wise comparison chart(PCC)
 
- |Objectives| **Safety**   |   **Hit the target**       | **Move smoothly**    | **Affordable**|**Score**|
+ |Objectives| **Safety**   |   **stable**       | **Move smoothly**    | **Affordable**|**Score**|
  |----------|------------|-------------------------|------------------|-----------|-----|
  |**Safety**  |****        |1                        |1                 |1          |3    |
- |  **Hit the target** |   0  |****                    | 0                |0          |0    |
- | **Move smoothly**  |0      |1                       |****              |0          |1    |
- | **Affordable**|0           |1                       |1                 |****       |2    |
+ |  **stable |   0  |****                    | 1                |1          | 2  |
+ | **Move smoothly**  |0      |0                       |****              |1          |1    |
+ | **Affordable**|0           |0                       |0                 |****       |0    |
 
 Rank the objectives in order of decreasing value of importance 
 
 1.Safety(No heating of components)
 
-2.Affordable 
+2.Stable 
 
 3.Move smoothly
 
-4.Pick and shoot the object
+4.Affortable
 
 ## Problem Definition version 1.1
 
