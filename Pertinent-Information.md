@@ -120,7 +120,7 @@ The aim of this mode is to enable gesture functioning of the unmanned ground veh
 |10|Webcam                   |           |captures videos|provides the video required for UGV vision|
 |11|Nickel-Cadmium Battery   |           |converts chemical to electrical energy|powering up different components|
 
-## 4. Gesture Mouse
+## 4. Gesture  Controlled Mouse
 AIR Mouse is also called gesture-controlled mouse and it works based on hand gesture. In this project an accelerometer is used for measuring the tilt of hand in X and Y direction and moves the cursor according the tilt.
 In the project two types of circuit are used, one is the transmitter circuit and other is the receiver circuit. Transmitter circuit makes use of MPU6050 series of accelerometer, which is connected to Arduino through I2C communication. The data is transferred to receiver Circuit using RF module, ASK433. Two switches are also used in transmitter circuit to work as Left Click and Right Click.
 In the receiver side an Arduino Leonardo is used. The purpose of using Arduino Leonardo is that it supports HID (Human Interface Device). HID allows us to control the mouse and Keyboard of our PC or Laptop.
@@ -143,7 +143,7 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 ### Components with mechanism
 |Sl|electrical          |mechanical|mechanism and working                           | Application               |
 |--|--------------------|----------|------------------------------------------------|---------------------------|
-|1|Arduino Leonardo     |          | used for connection SCL and SDA pin of MPU6050 |controls mouse and keyboard|
+|1|Arduino Leonardo     |          | Supports HID  |controls mouse and keyboard|
 |2|Arduino Nano	        |          |receive and send information     |receives the data from accelerometer|                          
 |3|Accelerometer MPU6050|	   |connected to interrupt pin of Arduino|supports IC communication|
 |4|RF Module ASK433     |          |transmit and/or receive radio signals|transfer data to receiver circuit|                                         
