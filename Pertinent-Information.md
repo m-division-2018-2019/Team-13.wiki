@@ -106,15 +106,15 @@ The aim of this mode is to enable gesture functioning of the unmanned ground veh
  14. Nickel-Cadmium Battery
 
 ### Components with mechanism
-|Sl|electrical               |mechanical |mechanism and working            | Application                          |
+|Sl|electrical  |          mechanical |mechanism and working            | Application                          |
 |--|-------------------------|-----------|---------------------------------|-------------------------|
-|1 |Arduino Microcontroller  |           |receive and send information|receives  signals and performs movement|             
+|1 |Microcontroller  |           |receive information|Feds information to the Dc motor|             
 |2 |                         |Servo motor|push or rotate an object with great precision |control the turn of the UGV |   
 |3 |                         |DC Motor   |electrical to mechanical energy| for  the  UGV movement|
 |4 |IMU                      |           |detecting linear acceleration|tracks the orientation of the hand used|      
 |5 |Zigbee Radio Modem       |           |converts data|provide  wireless  data transfer for auto mode|
 |6 |78XX ICS                 |           |detect motion|used  in the  obstacle avoidance  mechanism|
-|7 |Electromagnetic Compass  |           |provide direction|acquire  the  direction of UGV|
+|7 |Arduino mega 2560 |                  |receive and send information|reads the data|
 |8 |Module GPS Receiver      |           |used for navigation|for  obtaining  location  co-ordinates|
 |9|Lithium Polymer Battery   |           |converts chemical to electrical energy|power soucre|
 |10|Webcam                   |           |captures videos|provides the video required for UGV vision|
@@ -154,7 +154,104 @@ In the receiver side an Arduino Leonardo is used. The purpose of using Arduino L
 |9|USB Cable            |          |connects the mouse to device|connects the mouse to device|
 
 
-## 5.Hand Gesture-Controlled robot 
+
+
+
+## 5.Smartphone Controlled Arduino 4WD Robot Car
+This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot. It can move forward and backward, left and right, change its speed, turn on / off front and back lights and also it can horn.Cause everyone are so fascinated about the gesture.So it has become a new technological trend in the 21st century.
+
+![](https://hackster.imgix.net/uploads/attachments/308603/zastavka_xqhMD0RmIi.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+### Components:
+1. Arduino Uno R3 Board 
+2. DC Motor
+3. Motor Driver L298N  
+4. Bluetooth module HC-06 
+5. Li-ion battery 18650 
+6. lEDs + resistors 220 Ohm 
+7. buzzers
+8. Chassi and  Wheels
+
+### Components and their mechanism
+|S1    |electrical         |mechanical     |Mechanism and Working                           |Applications  |
+|------|-------------------|---------------|------------------------------------------------|-------------------------|                                          
+|1    |Arduino Uno R3 Board               |receives and send information                   |activates the motor      |
+|2    |                    | DC Motor |DC motor activates the car wheels               |It helps to move vehicle |
+|3    ||Motor Driver L298N                 |low-current control signal into a higher-current|Used in automobile       |                              
+|4    |Bluetooth module HC-06 |            |Connects the devices                            |Wireless connection      |
+|5    |Li-ion battery 18650  |             |Activates the battery                           |Used to start the device |           
+|6    |lEDs + resistors 220 Ohm |          | Electroluminescence                            |Electronics devices      |
+|7    |buzzers           |                 |Audio signalling                                |Security                 |
+|8    |Chassi and Wheels|provides framework|basic support and helps in movement|
+
+## 6.Gesture Controlled Watchband
+This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement.  It’s as simple as connecting wires from one place to another. This gesture controlled wristband is powered by an Arduino compatible microcontroller. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative wearable gadgets. It’s preprogrammed but the USB connector can be used to reprogram the board when needed.
+In order to understand the principle of operation of Hand Gesture Controlled watchband, let us divide the project into three parts.
+The first part is getting data from the MPU6050 Accelerometer  by the Arduino. The Arduino continuously acquires data from the MPU6050 and based on the predefined parameters, it sends a data to the RF Transmitter.
+The second part of the project is the Wireless Communication between the RF Transmitter and RF Receiver. The RF Transmitter, upon receiving data from Arduino , transmits it through the RF Communication to the RF Receiver.
+Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot.          
+At the receiver end we have used RF receiver to receive data and then applied to HT12D decoder. This decoder IC converts received serial data to parallel and then read by using arduino. Based on the finger gestures the digital wrist watch functions and responds to gestures.
+
+![](https://cdn.instructables.com/FPL/Q1ZE/I6RSJ0RC/FPLQ1ZEI6RSJ0RC.LARGE.jpg?auto=webp&width=393)
+
+### Components:
+1. 32u4 Microcontroller – Arduino compatible
+2. pixel ring
+3. Accelerometer 
+4. JST connector 
+5.Arduino Nano         
+6. 434MHz RF Transmitter
+7. HT-12E Encoder IC    
+8. MPU6050 Accelerometer
+9. Resistor||c
+10. Lithium ion battery 3.7 V
+
+
+### Components with Mechanism:
+|sl|electrical              |mechanical|mechanism and working|applications|
+|--|------------------------|----------|---------------------|------------|
+|1| 32u4 Microcontroller    ||receive and send information|receives  signals and performs movement|
+|2| Accelerometer           ||connected to interrupt pin of Arduino|supports the watch|
+|3| JST connector           ||connect the components|connect the components|
+|4| Lithium ion battery 3.7v||power source|power for the watch|
+|1|Arduino Nano          ||receive and send information     |receives the data from accelerometer|
+|2| 434MHz RF Transmitter||helps in communication|transmits the data to receiver|
+|3| HT-12E Encoder IC    ||converts the 4-bit parallel data into serial data|transmit over RF link| 
+|4| MPU6050 Accelerometer||connected to interrupt pin of Arduino|supports IC communication|
+|5| Resistor||control flow of current|offers resistance|
+
+## 7. Gestured Controlled Boat
+Rowing a boat over a distance has always been a stressful job .So solution to this is the gesture controlled boat.The first part is getting data from the MPU6050 Accelerometer  by the Arduino. The Arduino continuously acquires data from the MPU6050 and based on the predefined parameters, it sends a data to the RF Transmitter.
+The second part of the project is the Wireless Communication between the RF Transmitter and RF Receiver. The RF Transmitter, upon receiving data from Arduino , transmits it through the RF Communication to the RF Receiver.
+Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot.          
+At the receiver end we have used RF receiver to receive data and then applied to HT12D decoder. This decoder IC converts received serial data to parallel and then read by using arduino. The motors then activate the fan and drives the boat ahead in a particular direction.
+
+![](https://tse3.mm.bing.net/th?id=OIP.ZZCd4hjWADNoofPgKliotQHaDe&pid=15.1&P=0&w=348&h=164) 
+
+### Components:
+1. Microcontroller
+2. L293D motor driver 
+3. RF module-433MHz
+4. Analogue accelerometer  
+5. HT12E board
+6. Motors
+7. chassi and wheels
+8. female to female wires
+ 
+### Components with Mechanism:
+|sl|electrical|mechanical|mechanism and working|applications|
+|--|----------|----------|---------------------|------------|
+|1| Microcontroller       ||receive and send information|receives  signals and performs movement|
+|2|                       |L293D motor driver|control 2 DC motor|allows DC motor to drive on either direction|
+|3| RF module-433MHz      ||control DC motor|allows DC motor to drive on either direction|
+|4| Analogue accelerometer||connected to interrupt pin of Arduino|supports the boat| 
+|5| HT12E board           ||components are connected|supports the components|
+|6|                       |motors|electrical to mechanical energy| for  the  UGV movement|
+|7| chassi and wheels     ||supports the entire system|helps in movement|
+|8| female to female wires||connect components together|connect components together|
+ 
+
+## 8.Hand Gesture-Controlled robot 
 Technically this robot is controlled by the tilt of the hand.A gesture controlled robot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the robot.
 
 ![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
@@ -186,83 +283,6 @@ Technically this robot is controlled by the tilt of the hand.A gesture controlle
 |9| LED||emits light when current flows| indicate a valid data transmission|
 |10|geared motor with Wheels||helps in movement|movement of the robot|
 
-
-
-## 6.Smartphone Controlled Arduino 4WD Robot Car
-This is a smartphone-controlled Arduino 4WD robot car or Bluetooth Arduino robot. It can move forward and backward, left and right, change its speed, turn on / off front and back lights and also it can horn.Cause everyone are so fascinated about the gesture.So it has become a new technological trend in the 21st century.
-
-![](https://hackster.imgix.net/uploads/attachments/308603/zastavka_xqhMD0RmIi.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
-
-### Components:
-1. Arduino Uno R3 Board 
-2. DC Motor
-3. Motor Driver L298N  
-4. Bluetooth module HC-06 
-5. Li-ion battery 18650 
-6. lEDs + resistors 220 Ohm 
-7. buzzers
-8. Chassi and  Wheels
-
-### Components and their mechanism
-|S1    |electrical         |mechanical     |Mechanism and Working                           |Applications  |
-|------|-------------------|---------------|------------------------------------------------|-------------------------|                                          
-|1    |Arduino Uno R3 Board               |receives and send information                   |activates the motor      |
-|2    |                    | DC Motor |DC motor activates the car wheels               |It helps to move vehicle |
-|3    ||Motor Driver L298N                 |low-current control signal into a higher-current|Used in automobile       |                              
-|4    |Bluetooth module HC-06 |            |Connects the devices                            |Wireless connection      |
-|5    |Li-ion battery 18650  |             |Activates the battery                           |Used to start the device |           
-|6    |lEDs + resistors 220 Ohm |          | Electroluminescence                            |Electronics devices      |
-|7    |buzzers           |                 |Audio signalling                                |Security                 |
-|8    |Chassi and Wheels|provides framework|basic support and helps in movement|
-
-## 7.Gesture Controlled Watchband
-This project is a form of wearable electronic gadget that could be easily be used for personal use while working out or other activity measurement.  It’s as simple as connecting wires from one place to another. This gesture controlled wristband is powered by an Arduino compatible microcontroller. It uses a 32u4 microprocessor that has a built-in USB port, which can act like keyboard and other input devices by just connecting its USB connector to computer. This microcontroller can easily be used to design innovative wearable gadgets. It’s preprogrammed but the USB connector can be used to reprogram the board when needed.
-
-![](https://cdn.instructables.com/FPL/Q1ZE/I6RSJ0RC/FPLQ1ZEI6RSJ0RC.LARGE.jpg?auto=webp&width=393)
-
-### Components:
-1. 32u4 Microcontroller – Arduino compatible
-2. pixel ring
-3. Accelerometer 
-4. JST connector 
-5. Lithium ion battery 3.7 V
-
-
-### Components with Mechanism:
-|sl|electrical              |mechanical|mechanism and working|applications|
-|--|------------------------|----------|---------------------|------------|
-|1| 32u4 Microcontroller    ||receive and send information|receives  signals and performs movement|
-|2| Accelerometer           ||connected to interrupt pin of Arduino|supports the watch|
-|3| JST connector           ||connect the components|connect the components|
-|4| Lithium ion battery 3.7v||power source|power for the watch|
-
-## 8. Gestured Controlled Boat
-Rowing a boat over a distance has always been a stressful job .So solution to this is the gesture controlled boat.So basically you have to connect your motors to the motor driver and the motor driver input pins(the 4 pins at the top-usually labeled Signal In 11,12,13,14) to the decoder/receiver pins D8,9,10,11...and of course, do not forget to insert your Rx rf module into the suitable female BRT heads of your decoder board.The mcu(microcontroller) along with the encoder/transmitter will go on your hand, with the accelerometer of course.
-
-![](https://tse3.mm.bing.net/th?id=OIP.ZZCd4hjWADNoofPgKliotQHaDe&pid=15.1&P=0&w=348&h=164) 
-
-### Components:
-1. Microcontroller
-2. L293D motor driver 
-3. RF module-433MHz
-4. Analogue accelerometer  
-5. HT12E board
-6. Motors
-7. chassi and wheels
-8. female to female wires
- 
-### Components with Mechanism:
-|sl|electrical|mechanical|mechanism and working|applications|
-|--|----------|----------|---------------------|------------|
-|1| Microcontroller       ||receive and send information|receives  signals and performs movement|
-|2|                       |L293D motor driver|control 2 DC motor|allows DC motor to drive on either direction|
-|3| RF module-433MHz      ||control DC motor|allows DC motor to drive on either direction|
-|4| Analogue accelerometer||connected to interrupt pin of Arduino|supports the boat| 
-|5| HT12E board           ||components are connected|supports the components|
-|6|                       |motors|electrical to mechanical energy| for  the  UGV movement|
-|7| chassi and wheels     ||supports the entire system|helps in movement|
-|8| female to female wires||connect components together|connect components together|
- 
 
 
 ### References
