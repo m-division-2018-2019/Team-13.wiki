@@ -5,18 +5,20 @@
 
 | Sl No.|        Questions    |           Answer        |         Category      |
 |-------|---------------------|-------------------------|-----------------------|
-|1.|    On what surface should the machine work?   |On smooth and rough surface|Objective|
-|2.|    Any specific design specification     ?         |Appearance like a military Robot|objective|
-|3.|    What safety measures do you want in your device?|The device should not get Overheated  | Objective  |
-|4.|    Who all can use the machines?|Children and teenagers|Objective| 
-|5.|    What output do you want from the device?|Hit the target| Objective|
-|6.|    What should be the mass of the bot?|Easy to carry (less than 1000g)|Constraint | 
-|7.|    What is the required dimension of the robot?|The robot should be easily carried (35cm x 25cm x 12cm)|Constraint |
-|8.|    What should be the cost of the product?|It should be less than 4500|constraint|
-|9.|    What should be used for launching?|Balls/pins/chocolates|Function|
-|10.|  Do you  want any extra features?|Notification in the form of light|Function| 
-|11.|  How should the robot interact?|Through hand gestures| Function|
-
+|1.|    On what surface should the robot work?   |On smooth as well as rough surface|Objective|
+|2.|    Any specific design specification?         |Appearance should be like a humanoid|objective|
+|3.|    What safety measures do you want in your device?|The device should not get Overheated  | Objective |
+|4.|    Should the robot be portable or stationary?|It should be freely movable |Objective|
+|5.|    What output do you want from the device?|Pick and shoot things| Objective|
+|6.|    What should be the functioning time?|It should work  at least for  2 hours |Constraint| 
+|6.|    What should be the mass of the robot?|On an average the weight should be 2 kg |Constraint| 
+|7.|    What should be dimension of the robot?|The robot should be easily carried(35 cm x 25 cm x 12 cm)|Constraint |
+|8.|    What should be the cost of the product?|It should be less than 4500 Rs|constraint|
+|9.|    How should the robot interact?|Through hand gestures| Function|
+|10.|   what are the functions the robot should perform?|It should pick the objects and shoot them|Function|
+|11.|   How does the robot benefit the children?| Its toy which entertains the children in shooting object|Function|
+|12.|   Any Extra features Required?|It should have an extended hand |Function| 
+|
 
 
 ### Obtain  the information through basic survey and customer interaction and arrive at requirements
@@ -24,8 +26,8 @@
 |S No.|Observation and from Lit-survey|Requirements|
 |-----|-------------------------------|------------|
 |1.| Based on the cost of the machines from the market | the cost of the machine should not exceed 4500 Rs|
-|2.| Based on the size of the available machines   |the size should be 2 feet x 2 feet x 1 feet   |
-|3.| Based on the standard weights available in the market   | the weight should not exceed 1 kg       |
+|2.| Based on the size of the available machines   |the size should be 2 feet x 1.5 feet x 2 feet   |
+|3.| Based on the standard weights available in the market   | the weight should not exceed 2 kg       |
 |4.| Based on the functioning time of machines available from market |it should work for about 2 hours            |                 
  
 
@@ -37,7 +39,7 @@ Step 1: Prepare a list of design objectives
 
 |Sl No.|  Objectives |
 |------|-------------|
-|1.| The Robot should be able to hit the target|
+|1.| The Robot should be  stable on the surface  and should not topple|
 |2.| There should be no heating of components inside the machine|
 |3.| The robot should be able to move smoothly on any surface|
 |4.|The robot should be affordable|
@@ -60,11 +62,11 @@ Rank the objectives in order of decreasing value of importance
 
 3.Move smoothly
 
-4.Hit the target
+4.Pick and shoot the object
 
 ## Problem Definition version 1.1
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled Launching Machine which is safe to use.The machine should be affordable .It should be able to move smoothly on any surface and should be able to hit the target.
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled Launching Machine which is safe to use.The machine should be affordable .It should be able to move smoothly on any surface and should be able  pick the obstacle and 
 
 ### Identify the Constraints
 
