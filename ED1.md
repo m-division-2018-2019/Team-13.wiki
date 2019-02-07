@@ -6,9 +6,9 @@
 | Sl No.|        Questions    |           Answer        |         Category      |
 |-------|---------------------|-------------------------|-----------------------|
 |1.|    On what surface should the machine work?   |On smooth and rough surface|Objective|
-|2.|    Any specific Design Specification     ?         |Appearance like a military Robot|objective|
+|2.|    Any specific design specification     ?         |Appearance like a military Robot|objective|
 |3.|    What safety measures do you want in your device?|The device should not get Overheated  | Objective  |
-|4.|   Who all can use the machines?|Children and teenagers|Objective| 
+|4.|    Who all can use the machines?|Children and teenagers|Objective| 
 |5.|    What output do you want from the device?|Hit the target| Objective|
 |6.|    What should be the mass of the bot?|Easy to carry (less than 1000g)|Constraint | 
 |7.|    What is the required dimension of the robot?|The robot should be easily carried (35cm x 25cm x 12cm)|Constraint |
