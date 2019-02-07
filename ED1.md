@@ -12,7 +12,7 @@
 |5.|    What output do you want from the device?|Pick and shoot things| Objective|
 |6.|    What should be the functioning time?|It should work  at least for  2 hours |Constraint| 
 |6.|    What should be the mass of the robot?|On an average the weight should be 2 kg |Constraint| 
-|7.|    What should be dimension of the robot?|The robot should be easily carried(35 cm x 25 cm x 12 cm)|Constraint |
+|7.|    What should be dimension of the robot?|The robot should be easily carried(35 cm x 25 cm x 35 cm)|Constraint |
 |8.|    What should be the cost of the product?|It should be less than 4500 Rs|constraint|
 |9.|    How should the robot interact?|Through hand gestures| Function|
 |10.|   what are the functions the robot should perform?|It should pick the objects and shoot them|Function|
