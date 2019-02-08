@@ -71,7 +71,7 @@ Rank the objectives in order of decreasing value of importance
 
 2.Stable 
 
-3.Attack and defense
+3.move smoothly
 
 4. Affordable
 
