@@ -98,9 +98,9 @@ There is a need to design a much more convenient means of interaction of machine
 
 1.The robot should be hand Gesture controlled.
 
-2.The robot should be able pick the objects.
+2.The robot should be able to attack.
 
-3.The robot should shoot the objects once after picking.
+3.The robot should be able to defense itself.
 
 4.LED light should indicate the working of the robot.
 
@@ -109,7 +109,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Problem Definition version 1.3
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .It should be able to move smoothly on any even surface.The robot should be affordable. The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 1 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.The working of the robot should be indicated by a LED light.It should pick the objects & shoot them and also defense himself.It should have an wireless connectivity for  making it voice control and also for the led light blinking.
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .It should be able to move smoothly on any even surface.The robot should be affordable. The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 1 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.The working of the robot should be indicated by a LED light.The robot should shoot  and  also defense himself.It should have an wireless connectivity for  making it voice control and also for the led light blinking.
 
 
 
