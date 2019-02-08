@@ -18,7 +18,7 @@ Gesture based robotics is slowly gaining its momentum in industrial applications
 |-------|---------------------|-------------------------|-----------------------|
 |1.|    On what surface should the robot work?   |On smooth as well as rough surface|Objective|
 |2.|    Any specific design specification?         |Appearance should be like a Robot|objective|
-|3.|    What safety measures do you want in your device?|The device should protect himself as well as attack| Objective |
+|3.|    What safety measures do you want in your device?|The device should not get overheated| Objective |
 |4.|    Should the robot be portable or stationary?|It should be freely movable |Objective
 |5.|    What output do you want from the device?|Attack the opponent| Objective|
 |6.|    What should be the functioning time?|It should work for at least 1 hour |Constraint| 
