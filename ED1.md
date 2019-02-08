@@ -9,8 +9,10 @@ Members:
 4 Harshavardhana B
 
 
-Need statement
+### Need statement
 Gesture based robotics is slowly gaining its momentum in industrial applications. A science museum is interested in showcasing this new trend.
+
+## Gesture Controlled Battle Robot
 
 ### User :
 **Kaushik Sir**
