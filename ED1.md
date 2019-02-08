@@ -61,26 +61,26 @@ Step 1: Prepare a list of design objectives
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called pair-Wise comparison chart(PCC)
 
- |Objectives| **Safety**   |   **Stable**       | **Quick**    | **Affordable**|**Score**|
+ |Objectives| **Safety**   |   **Stable**       | **Quick**    | **low cost**|**Score**|
  |----------|------------|-------------------------|------------------|-----------|-----|
  |**Safety**  |****        |1                        |1                 |1          |3    |
  |  **Stable**|   0  |****                    | 1                |1          | 2  |
  | **Quick**  |0      |0                       |****              |0      |0 |
- | **Affordable**|0           |0                       |0                 |****       |1    |
+ | **low cost**|0           |0                       |0                 |****       |1    |
 
 Rank the objectives in order of decreasing value of importance 
 
-1.Safety(No heating of components)
+1.Safety(overheating)
 
-2.Stable 
+2.stable
 
-3.Affordable
+3.low cost
 
 4.Quick
 
 ## Problem Definition version 1.1
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be affordable. It should be able to Quick in attacking and defensing action.
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.
 
 ### Identify the Constraints
 
@@ -90,11 +90,11 @@ There is a need to design a much more convenient means of interaction of machine
 
 3.The robot  should be ready within 3 months.
 
-4.It should work  at least for  1 hours
+4.It should work  at least for  3 hours
 
 ## Problem Definition version 1.2
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be affordable. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 2 hours The robot should be ready in 3 months.
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 2 hours The robot should be ready in 3 months.
 
 ### Establish Functions
 
@@ -104,14 +104,12 @@ There is a need to design a much more convenient means of interaction of machine
 
 3.The robot should be able to defense itself.
 
-4.LED light should indicate the working of the robot.
-
-5.Bluetooth connectivity and voice controlled.
+4.Bluetooth connectivity and voice controlled.
 
 
 ## Problem Definition version 1.3
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be affordable. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 1 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.The working of the robot should be indicated by a LED light.The robot should shoot  and  also defense himself.It should have an wireless connectivity for  making it voice control .
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 1 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.The robot should shoot  and  also defense himself.It should have an wireless connectivity for  making it voice control .
 
 
 
