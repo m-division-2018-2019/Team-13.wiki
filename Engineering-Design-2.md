@@ -22,3 +22,21 @@ There is a need to design a much more convenient means of interaction of machine
                      Data --------> |       ** SYSTEM  **      | -------->Data
                  Material --------> |                          | -------->Material
                                     |__________________________|
+
+## Task 2.3: List the functions of the system shown.
+|Sl no|Functions|
+|-----|---------|
+|1|   |Hand gesture|
+|2|   |Attacking|
+|3|   |Defense|
+|4|   |Bluetooth connectivity|
+
+## 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
+
+## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
+|Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
+|-----|---------|------|------|------|------|------|
+|1.   |Gesture  |Land  |Fingers|Leg|Voice|  |
+|2.   |Attack   |Shoot |Hammer |Sword|Splashing of paint|vacuum|
+|3.   |Defense  |Shield|Harder outer layer|Quick move|Punching gloves|Vacuum|
+|4.   |Connectivity|Bluetooth|Wifi|Wired|Voice|
