@@ -23,7 +23,7 @@ There is a need to design a much more convenient means of interaction of machine
                  Material --------> |                          | -------->Material
                                     |__________________________|
 
-## Task 2.3: List the functions of the system shown.
+### Task 2.3: List the functions of the system shown.
 |Sl no|Functions|
 |-----|---------|
 |1|   |Hand gesture|
@@ -31,9 +31,9 @@ There is a need to design a much more convenient means of interaction of machine
 |3|   |Defense|
 
 
-## 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
+### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
 
-## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
+### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 |Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|---------|------|------|------|------|------|
 |1.   |Gesture  |Hand  |Fingers|Leg|Voice|  |
