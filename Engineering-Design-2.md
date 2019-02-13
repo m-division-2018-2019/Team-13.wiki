@@ -9,24 +9,20 @@ There is a need to design a much more convenient means of interaction of machine
 
   |                 Input               |              Output                 |
   |-------------------------------------|-------------------------------------|
-  |   1. Energy(Power source)           | 1. Heat Dessipation|
-  |   2. Data  (Programme)              | 2. Movement|
-  |   3. Material (Balls,Shield,Hammer) | 3.Attack and defense|
+  |   1. Energy(Electrical energy)      | 1. Heat Dissipation and sound|
+  |   2. Data  (Program)                | 2. Data(Motion)|
+  |   3. Material (Balls)               | 3. Material(Balls)|
                                                                   
 
 ### Black Box Model
 
-                                     __________________________
-                                    |                          |
-                    Energy--------> |                          | -------->Energy
-                     Data --------> |       ** SYSTEM  **      | -------->Data
-                 Material --------> |                          | -------->Material
-                                    |__________________________|
+                                  
+                 
 
 ### Task 2.3: List the functions of the system shown.
 |Sl no|Functions|
 |-----|---------|
-|1|   |Hand gesture|
+|1|   | gesture|
 |2|   |Attacking|
 |3|   |Defense|
 
@@ -38,5 +34,5 @@ There is a need to design a much more convenient means of interaction of machine
 |-----|---------|------|------|------|------|------|
 |1.   |Gesture  |Hand  |Fingers|Leg|Voice|  |
 |2.   |Attack   |Shoot |Hammer |Sword|Splashing of paint|vacuum|
-|3.   |Defense  |Shield|Harder outer layer|Quick move|Punching gloves|Vacuum|
-|4.   |Connectivity|Bluetooth|Wifi|Wired|Voice|
+|3.   |Defense  |Shield|Punching gloves|Vacuum|
+|4.   |Connectivity|Bluetooth|WiFi|IR sensor|Speech Recognition|
