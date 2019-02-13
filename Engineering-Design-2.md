@@ -22,9 +22,9 @@ There is a need to design a much more convenient means of interaction of machine
 ### Task 2.3: List the functions of the system shown.
 |Sl no|Functions|
 |-----|---------|
-|1|   | Movement|
-|2|   |Attacking|
-|3|   |Defense|
+|1   | Movement|
+|2   |Attacking|
+|3   |Defense|
 
 
 ![](https://user-images.githubusercontent.com/47136371/52732681-cbd18400-2fe6-11e9-95fd-05a98d613b9a.png)
