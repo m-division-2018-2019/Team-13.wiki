@@ -16,7 +16,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ### Black Box Model
 
-                                  
+![](https://user-images.githubusercontent.com/47136371/52732566-8ad96f80-2fe6-11e9-9904-5694dc015d95.png)                                  
                  
 
 ### Task 2.3: List the functions of the system shown.
