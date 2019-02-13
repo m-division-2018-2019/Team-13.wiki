@@ -22,10 +22,12 @@ There is a need to design a much more convenient means of interaction of machine
 ### Task 2.3: List the functions of the system shown.
 |Sl no|Functions|
 |-----|---------|
-|1|   | gesture|
+|1|   | Movement|
 |2|   |Attacking|
 |3|   |Defense|
 
+
+![](https://user-images.githubusercontent.com/47136371/52732681-cbd18400-2fe6-11e9-95fd-05a98d613b9a.png)
 
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
@@ -33,7 +35,7 @@ There is a need to design a much more convenient means of interaction of machine
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 |Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|---------|------|------|------|------|------|
-|1.   |Gesture  |Hand  |Fingers|Leg|Voice|  |
+|1.   |Movement  |Hand  |Fingers|Leg|Voice|  |
 |2.   |Attack   |Shoot |Hammer |Sword|Splashing of paint|vacuum|
 |3.   |Defense  |Shield|Punching gloves|Vacuum|
 |4.   |Connectivity|Bluetooth|WiFi|IR sensor|Speech Recognition|
