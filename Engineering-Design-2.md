@@ -27,6 +27,7 @@ There is a need to design a much more convenient means of interaction of machine
 |3|   |Defense|
 
 
+
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
