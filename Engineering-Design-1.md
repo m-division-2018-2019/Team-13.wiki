@@ -104,7 +104,6 @@ There is a need to design a much more convenient means of interaction of machine
 
 3.The robot should be able to defense itself.
 
-4.Bluetooth connectivity and voice controlled.
 
 
 ## Problem Definition version 1.3
