@@ -33,6 +33,8 @@ There is a need to design a much more convenient means of interaction of machine
 
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
+![](https://user-images.githubusercontent.com/47136676/52811535-5edbee00-30bb-11e9-9af8-d4ef921e8c43.png)
+
 |Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|---------|------|------|------|------|------|
 |1.   |Movement  |Hand  |Fingers|Leg|Voice|  |
