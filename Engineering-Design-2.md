@@ -2,7 +2,7 @@
 
 ## Problem Definition:
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 1 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.The robot should shoot  and  also defense himself.It should have an wireless connectivity for  making it voice control .
+There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.The robot should shoot  and  also defense himself.
 
 
 ### Task 2.2 Represent Input,Outputs of the system and represent black box model
@@ -15,7 +15,6 @@ There is a need to design a much more convenient means of interaction of machine
                                                                   
 
 ### Black Box Model
-
 ![](https://user-images.githubusercontent.com/47136371/52777503-ff092700-3069-11e9-9bc4-cacdfcca4e4e.png)
 
 ### Task 2.3: List the functions of the system shown.
@@ -25,8 +24,9 @@ There is a need to design a much more convenient means of interaction of machine
 |2   |Attack|
 |3   |Defense|
 
-
 ![](https://user-images.githubusercontent.com/47136676/52780356-03384300-3070-11e9-927d-cfd09f088ac9.png)
+
+
 
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
@@ -40,3 +40,6 @@ There is a need to design a much more convenient means of interaction of machine
 |1.   |Movement  |Hand  |Fingers|Leg|Voice|  |
 |2.   |Attack   |Shoot |Hammer |Sword|Splashing of paint|vacuum|
 |3.   |Defense  |Shield|Punching gloves|Vacuum|
+
+
+## Conceptual Design
