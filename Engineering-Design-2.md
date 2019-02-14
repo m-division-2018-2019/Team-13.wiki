@@ -9,7 +9,7 @@ There is a need to design a much more convenient means of interaction of machine
 
   |                 Input               |              Output                 |
   |-------------------------------------|-------------------------------------|
-  |   1. Energy(Electrical energy)      | 1. Heat Dissipation and sound|
+  |   1. Energy(Electrical energy)      | 1. mechanical energy ,Heat Dissipation and sound|
   |   2. Data  (Program)                | 2. Data(Motion)|
   |   3. Material (Balls)               | 3. Material(Balls)|
                                                                   
@@ -38,4 +38,3 @@ There is a need to design a much more convenient means of interaction of machine
 |1.   |Movement  |Hand  |Fingers|Leg|Voice|  |
 |2.   |Attack   |Shoot |Hammer |Sword|Splashing of paint|vacuum|
 |3.   |Defense  |Shield|Punching gloves|Vacuum|
-|4.   |Connectivity|Bluetooth|WiFi|IR sensor|Speech Recognition|
