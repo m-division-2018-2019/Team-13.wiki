@@ -9,7 +9,7 @@ There is a need to design a much more convenient means of interaction of machine
 
   |                 Input               |              Output                 |
   |-------------------------------------|-------------------------------------|
-  |   1. Energy(Electrical energy)      | 1. Energy(mechanical energy,sound)|
+  |   1. Energy(Electrical energy)      | 1. Energy(Mechanical energy,sound)|
   |   2. Data  (Program)                | 2. Motion|
   |   3. Material (Balls)               | 3. Material(Balls)|
                                                                   
@@ -36,11 +36,6 @@ There is a need to design a much more convenient means of interaction of machine
 ![](https://user-images.githubusercontent.com/47136676/52811535-5edbee00-30bb-11e9-9af8-d4ef921e8c43.png)
 ![](https://user-images.githubusercontent.com/47136676/52811714-c8f49300-30bb-11e9-863c-0da9a1f8457e.png)
 
-|Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
-|-----|---------|------|------|------|------|------|
-|1.   |Movement  |Hand  |Fingers|Leg|Voice|  |
-|2.   |Attack   |Shoot |Hammer |Sword|Splashing of paint|vacuum|
-|3.   |Defense  |Shield|Punching gloves|Vacuum|
 
 
 ## Conceptual Design
