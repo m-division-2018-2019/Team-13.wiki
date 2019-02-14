@@ -31,6 +31,9 @@ There is a need to design a much more convenient means of interaction of machine
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
 
+![](https://user-images.githubusercontent.com/47136371/52779816-e9e2c700-306e-11e9-9d6e-007a4d08e9af.png)
+
+
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 |Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|---------|------|------|------|------|------|
