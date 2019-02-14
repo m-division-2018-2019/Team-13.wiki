@@ -34,6 +34,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 ![](https://user-images.githubusercontent.com/47136676/52811535-5edbee00-30bb-11e9-9af8-d4ef921e8c43.png)
+![](https://user-images.githubusercontent.com/47136676/52811714-c8f49300-30bb-11e9-863c-0da9a1f8457e.png)
 
 |Sl No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|---------|------|------|------|------|------|
