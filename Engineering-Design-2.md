@@ -26,7 +26,7 @@ There is a need to design a much more convenient means of interaction of machine
 |3   |Defense|
 
 
-![](https://user-images.githubusercontent.com/47136371/52732681-cbd18400-2fe6-11e9-95fd-05a98d613b9a.png)
+![](https://user-images.githubusercontent.com/47136676/52780356-03384300-3070-11e9-927d-cfd09f088ac9.png)
 
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
