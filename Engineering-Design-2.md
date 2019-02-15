@@ -24,6 +24,7 @@ There is a need to design a much more convenient means of interaction of machine
 |1   | Movement|
 |2   |Attack|
 |3   |Defense|
+|4   |Gesture|
 
 ![](https://user-images.githubusercontent.com/47136676/52781159-d8e78500-3071-11e9-989e-bfa94709bf48.png)
 
