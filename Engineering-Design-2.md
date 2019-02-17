@@ -11,7 +11,7 @@ There is a need to design a much more convenient means of interaction of machine
   |-------------------------------------|-------------------------------------|
   |   1. Energy(Electrical energy)      | 1. Energy(Mechanical energy,sound)|
   |   2. Data  (Program)                | 2. Motion|
-  |   3. Material (Balls)               | 3. Material(Balls)|
+  |   3. Material                       | 3. Material|
                                                                   
 
 ### Black Box Model
