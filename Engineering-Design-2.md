@@ -34,15 +34,8 @@ There is a need to design a much more convenient means of interaction of machine
 
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
-![](https://user-images.githubusercontent.com/47136676/52811535-5edbee00-30bb-11e9-9af8-d4ef921e8c43.png)
-![](https://user-images.githubusercontent.com/47136676/52811714-c8f49300-30bb-11e9-863c-0da9a1f8457e.png)
 
 
 
 ## Conceptual Design
 
-![https://user-images.githubusercontent.com/47136676/52785965-7b5a3500-307f-11e9-817b-d7d17ceae549.jpg](https://user-images.githubusercontent.com/47136676/52785965-7b5a3500-307f-11e9-817b-d7d17ceae549.jpg)
-
-![](https://user-images.githubusercontent.com/47136676/52786105-f6235000-307f-11e9-94da-c18301e388f3.jpg)
-
-![](https://user-images.githubusercontent.com/47136676/52786416-caed3080-3080-11e9-82ff-ea546bc43ea7.jpg)
