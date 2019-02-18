@@ -40,5 +40,12 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Conceptual Design
 
+### Design 1
 ![](https://user-images.githubusercontent.com/47136371/52963300-648c4900-33c5-11e9-88d9-e1c925434e50.jpeg)
+
+### Design 2
+![](https://user-images.githubusercontent.com/47136371/52963488-e7150880-33c5-11e9-8239-45c63ca203e4.jpeg)
+
+### Design 3
+
 
