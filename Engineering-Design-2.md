@@ -49,3 +49,6 @@ There is a need to design a much more convenient means of interaction of machine
 ### Design 3
 ![](https://user-images.githubusercontent.com/47136371/52963627-4d9a2680-33c6-11e9-9017-01a846954b8c.jpeg)
 
+### Design 4
+
+
