@@ -20,11 +20,12 @@ There is a need to design a much more convenient means of interaction of machine
 ### Task 2.3: List the functions of the system shown.
 |Sl no|Functions|
 |-----|---------|
-|1   | Movement|
-|2   |Attack|
-|3   |Defense|
-|4   |Gesture|
+|1   |Gesture|
+|2   | Movement|
+|3   |Attack|
+|4   |Defense|
 
+![](https://user-images.githubusercontent.com/47136676/52959994-baf58980-33bd-11e9-9aa3-4a09ec8bd2ef.png)
 
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
