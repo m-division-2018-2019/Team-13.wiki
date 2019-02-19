@@ -6,7 +6,7 @@
 |2|Attacking unit|
 |3|Defensing unit|
 
-               subsystem 1
+              **subsystem 1**
 |-----------------|Subsystem 2 |Subsystem 3 |
 |---------|------------|---------|
 |Energy interaction|***|***|
@@ -15,7 +15,7 @@
 |Spatial interaction|--|---|
 
 
-Explination:
+**Explination**:
 
 
 
@@ -27,7 +27,7 @@ Explination:
 
 
 
-              subsystem 2
+              **subsystem 2**
 |---------|Subsystem 1  |Subsystem 3 |
 |---------|------------|---------|
 |Energy interaction|***|---|
@@ -36,7 +36,7 @@ Explination:
 |spatial interaction|--|***|
 
 
-Explination:
+**Explination:**
 
 
 
@@ -50,7 +50,7 @@ Explination:
 
 
 
-         Subsystem 3
+         **Subsystem 3**
 |---------|Subsystem 1  |Subsystem 2 |
 |---------|------------|---------|
 |Energy interaction|***|***|
@@ -58,7 +58,7 @@ Explination:
 |Material interaction|----|***|
 |spatial interaction|--|--|
 
-Explination:
+**Explination**:
 
 
 
