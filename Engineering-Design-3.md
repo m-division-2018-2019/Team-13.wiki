@@ -36,11 +36,11 @@
 |              | Stable  |   -10    |    The bot can easily topple while defending itself        |
 |              | Quick   |     +9  |     Light weight bot       |
 |              | Low cost|     0    |        belt drives,multiple axes and spokes increase the cost  |
-|  3           | Portable |         |           |
+|  3           | Portable |         |        |
 |              | Stable  |         |           |
 |              | Quick   |         |           |
 |              | Low cost|         |           |
-|  4           | Portable|    +7    |           |
-|              | Stable  |     +10    |           |
-|              | Quick   |     0    |           |
-|              | Low cost|      -16   |           |
+|  4           | Portable|    +7   |      Flat compact robot  |
+|              | Stable  |     +10 |The  weight is uniformly distributed ground|
+|              | Quick   |     0    |Due to  its small size and light weight hollow body |
+|              | Low cost|      -16 |Due to usage of many attacking  components|           
