@@ -24,7 +24,7 @@ Design a gesture Controlled war robot the robot should be stable on a surface & 
 |3   |Attack|
 |4   |Defense|
 
-![](https://user-images.githubusercontent.com/47136676/52959994-baf58980-33bd-11e9-9aa3-4a09ec8bd2ef.png)
+![](https://user-images.githubusercontent.com/47136371/53008531-9baf3880-345f-11e9-95e3-a2da12e706fa.png)
 
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
