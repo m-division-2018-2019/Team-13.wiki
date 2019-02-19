@@ -2,18 +2,17 @@
 
 |Sl.No|sub system name|
 |-----|---------------|
-|-------|----------|
-|----------|-----------|
-|------------|-------------|
+|1|Controlling unit|
+|2|Attacking unit|
+|3|Defensing unit|
 
                subsystem 1
-
-|---------|------------|---------|---------|
-|-|-   |- |-  |
-|-|-|-|-|
-|-|-|-|-|
-|-|-|-|--|
-|-|--|-|--|
+|-----------------|Subsystem 2 |Subsystem 3 |
+|---------|------------|---------|
+|Energy interaction|***|***|
+|Data interaction|***|---|
+|Material interaction|---|--|
+|Spatial interaction|--|---|
 
 
 Explination:
@@ -29,13 +28,12 @@ Explination:
 
 
               subsystem 2
-
-|---------|------------|---------|---------|
-|-|-   |- |-  |
-|-|-|-|-|
-|-|-|-|-|
-|-|-|-|--|
-|-|--|-|--|
+|---------|Subsystem 1  |Subsystem 3 |
+|---------|------------|---------|
+|Energy interaction|***|---|
+|Data interaction|---|---|
+|Material interaction|***|***|
+|spatial interaction|--|***|
 
 
 Explination:
@@ -52,33 +50,18 @@ Explination:
 
 
 
-
-              subsystem 3
-
-|---------|------------|---------|---------|
-|-|-   |- |-  |
-|-|-|-|-|
-|-|-|-|-|
-|-|-|-|--|
-|-|--|-|--|
+         Subsystem 3
+|---------|Subsystem 1  |Subsystem 2 |
+|---------|------------|---------|
+|Energy interaction|***|***|
+|Data interaction|----|----|
+|Material interaction|----|***|
+|spatial interaction|--|--|
 
 Explination:
 
 
 
-
-
-
-
-              subsystem 4
-|---------|------------|---------|---------|
-|-|-   |- |-  |
-|-|-|-|-|
-|-|-|-|-|
-|-|-|-|--|
-|-|--|-|--|
-
-Explination:
 
 
 
