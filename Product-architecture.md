@@ -44,7 +44,9 @@
 
 ### Explanation:
   Sub2->Sub3 There is flow of data signals  which is decoded and  actions are performed.
+
   Sub2->Sub3 This both actions go hand in hand and both are mounted on a single bot.
+
   Sub2->Sub4 This both actions go hand in hand and both are mounted on a single bot.
                 
 
@@ -60,19 +62,22 @@
 
 ### Explanation:
 Sub 3->Sub 2   The sub3 id mounted on sub2 and hence its actions depend on sub2
+
 Sub 3->Sub 4   They are connected to the same sub 2
                
 
-###Subsystem 4  
+###Subsystem 4 
+ 
 |          |Subsystem 1  |Subsystem 2 |Subsystem 3|
 |----------|-------------|------------|-----------|
 |Energy interaction|        0    |0   |0    |
 |Data interaction| 0 | 0|0|
 |Material interaction|0 |0|0|
-|spatial interaction|  0 |  1 |1|
+|spatial interaction|0|1|1|
 
 ### Explanation:
-Sub 2->Sub 3   sub3 and sub 4 work hand in hand against the enemies 
+Sub 2->Sub 3   sub3 and sub 4 work hand in hand against the enemies
+ 
 Sub 4->Sub 2   sub 2 provides support to sub4
 
 
