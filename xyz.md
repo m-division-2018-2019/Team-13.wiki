@@ -25,7 +25,7 @@
 
               **subsystem 2**
 |               |Subsystem 1  |Subsystem 3 |Subsystem 4|
-|---------------|-----------------|-----------|
+|---------------|-----------------|-----------|---------|
 |Energy interaction|0|0|0|
 |Data interaction|1|0|0|
 |Material interaction|0|0|0|
