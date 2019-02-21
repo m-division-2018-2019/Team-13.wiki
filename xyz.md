@@ -43,7 +43,7 @@
 |-------------------|------------|---------|--------|
 |Energy interaction|0|0|0|
 |Data interaction| 0|0|0|
-|Material interaction|1|0|0|
+|Material interaction|0|0|0|
 |spatial interaction|   0|1|1|
 
 **Explanation**:Sub 3->Sub 1 T  
@@ -54,9 +54,9 @@
 |          |Subsystem 1  |Subsystem 2 |Subsystem 3|
 |---------|------------|---------|--------|
 |Energy interaction|0|0|0|
-|Data interaction|  |     ||
-|Material interaction|      ||||
-|spatial interaction|   |     |||
+|Data interaction| 0 | 0|0|
+|Material interaction|0 |0|0|
+|spatial interaction|  0 |  1   |1|
 
 **Explanation**:
 
