@@ -70,7 +70,7 @@ Priority among various objectives is set through a technique called pair-Wise co
 
 Rank the objectives in order of decreasing value of importance 
 
-1.Safety(overheating)
+1.Safety
 
 2.stable
 
@@ -108,7 +108,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Problem Definition version 1.3
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
+Design a Gesture Controlled toy robot .The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
 
 
 
