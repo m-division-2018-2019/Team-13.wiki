@@ -1,7 +1,11 @@
-### Prioritised Objectives 
+### Prioritised Objectives:
+ 
 1.Portable
+
 2.Stable
+
 3.Low Cost
+
 4.Quick
 
 # Assign weightage for the stated objectives:
