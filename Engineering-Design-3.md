@@ -1,12 +1,12 @@
 ### Prioritised Objectives:
  
-1.Portable
+1.Stable
 
-2.Stable
+2.Quick
 
-3.Low Cost
+3.Portable
 
-4.Quick
+4.Low Cost
 
 # Assign weightage for the stated objectives:
 |OBJECTIVES  |  WEIGHTAGE |
