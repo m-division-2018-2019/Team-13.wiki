@@ -44,15 +44,37 @@ Design a gesture Controlled war robot the robot should be stable on a surface & 
 ![](https://user-images.githubusercontent.com/47136371/53159858-ba8f0580-35ec-11e9-9570-279a1e30cc62.jpeg)
 |Sl.no|Means|
 |-----|----------|
-|1.|
+|1.|Shield|
+|2.|Hand gesture|
+|3.|Vertical blades|
+|4.|Wheels|
 
 ### Design 2
 ![](https://user-images.githubusercontent.com/47136371/53159935-e4482c80-35ec-11e9-8d27-a000b50d2928.jpeg)
 
+|Sl.no|Means|
+|-----|----------|
+|1.|Spikes,Shield|
+|2.|Hand gesture|
+|3.|Overhead Axe|
+|4.|Belt Drive|
+
 ### Design 3
 ![](https://user-images.githubusercontent.com/47136371/53160014-0b9ef980-35ed-11e9-852b-b93233a25272.jpeg)
+
+|Sl.no|Means|
+|-----|----------|
+|1.|Wedge|
+|2.|Hand gesture|
+|3.|Arms|
+|4.|Wheels|
 
 ### Design 4
 ![](https://user-images.githubusercontent.com/47136371/53160066-25d8d780-35ed-11e9-948a-5c20f2d417a8.jpeg)
 
-
+|Sl.no|Means|
+|-----|----------|
+|1.|Shield|
+|2.|Hand gesture|
+|3.|Overhead Axe,Arms|
+|4.|Wheels|
