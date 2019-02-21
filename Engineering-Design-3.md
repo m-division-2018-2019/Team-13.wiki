@@ -27,7 +27,8 @@
 |  -Score  |           |   -7   |   -17   |    0       |   -16   |
 |  Total   |           |   39   |   -8    |    0       |     1   |
 
-**The best concept selected is *IDEA 1*
+**The best concept selected is *IDEA 1
+![](https://user-images.githubusercontent.com/47136676/53195486-c3f38e80-363b-11e9-8461-da3d39bb7bad.jpeg)
 
 # JUSTIFICATIONS:
 |DESIGN IDEA NO.|OBJECTIVE|    SCORE|JUSTIFICATION|
