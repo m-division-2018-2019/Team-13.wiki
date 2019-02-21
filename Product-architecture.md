@@ -9,7 +9,7 @@
 ## Function Tree
 ![](https://user-images.githubusercontent.com/47136633/53194563-a4f3fd00-3639-11e9-9b4a-1a771dd08b4d.png)
 
-**Identified sub system list:**
+## Identified sub system list:
 
 |Sl.No|sub system name|
 |-----|---------------|
@@ -18,7 +18,7 @@
 |3|Attacking unit|
 |4|Defencing unit|
 
-              **subsystem 1**
+ ### subsystem 1
 |                 |Subsystem 2 |Subsystem 3 |subsystem 4|
 |-----------------|------------|---------|--------|
 |Energy interaction|0|0|0|  
@@ -27,13 +27,13 @@
 |Spatial interaction|0|0|0|
 
 
-**Explanation**:
+### Explanation:
                 Sub1->Sub2 The instruction (signals)  given by the sub1 is followed by the sub2.
               
                 
 
 
-#               **subsystem 2**
+ ### subsystem 2
 |               |Subsystem 1  |Subsystem 3 |Subsystem 4|
 |---------------|-----------------|-----------|---------|
 |Energy interaction|0|0|0|
@@ -42,16 +42,16 @@
 |spatial interaction|0|1|1|
 
 
-**Explanation:
-                Sub2->Sub3 There is flow of data signals  which is decoded and  actions are performed.
-               
-                Sub2->Sub3 This both actions go hand in hand and both are mounted on a single bot.
+### Explanation:
 
+                Sub2->Sub3 There is flow of data signals  which is decoded and  actions are performed.
+                Sub2->Sub3 This both actions go hand in hand and both are mounted on a single bot.
                 Sub2->Sub4 This both actions go hand in hand and both are mounted on a single bot.
                 
 
 
-        **Subsystem 3**  
+
+ ### Subsystem 3
 |                   |Subsystem 1  |Subsystem 2 |Subsystem 4|
 |-------------------|------------|---------|--------|
 |Energy interaction|0|0|0|
@@ -59,11 +59,11 @@
 |Material interaction|0|0|0|
 |spatial interaction|   0|1|1|
 
-**Explanation**:Sub 3->Sub 2   the sub3 id mounted on sub2 and hence its actions depend on sub2
+### Explanation:Sub 3->Sub 2   the sub3 id mounted on sub2 and hence its actions depend on sub2
                 Sub 3->Sub 4   They are connected to the same sub 2
                
 
-         **Subsystem 4**  
+###Subsystem 4  
 |          |Subsystem 1  |Subsystem 2 |Subsystem 3|
 |---------|------------|---------|--------|
 |Energy interaction|0|0|0|
@@ -71,7 +71,7 @@
 |Material interaction|0 |0|0|
 |spatial interaction|  0 |  1   |1|
 
-**Explanation**:Sub 2->Sub 3   sub3 and sub 4 work hand in hand against the enemies
+### Explanation:Sub 2->Sub 3   sub3 and sub 4 work hand in hand against the enemies
                  Sub 4->Sub 2   sub 2 provides support to sub4
 
 
