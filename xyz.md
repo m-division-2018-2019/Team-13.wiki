@@ -7,12 +7,12 @@
 |3|Defensing unit|
 
               **subsystem 1**
-||Subsystem 2 |Subsystem 3 |
-|---------|------------|---------|
-|Energy interaction|***|***|
-|Data interaction|***||
-|Material interaction|||
-|Spatial interaction|||
+||Subsystem 2 |Subsystem 3 |subsystem 4|
+|---------|------------|---------|--------|
+|Energy interaction|***|***||  |
+|Data interaction|***||||
+|Material interaction|||||
+|Spatial interaction|||||
 
 
 **Explination**:
@@ -28,15 +28,15 @@
 
 
               **subsystem 2**
-||Subsystem 1  |Subsystem 3 |
-|---------|------------|---------|
-|Energy interaction|***|
-|Data interaction|||
-|Material interaction|***|***|
-|spatial interaction||***|
+||Subsystem 1  |Subsystem 3 |Subsystem 4|
+|---------|-----------------|-----------|
+|Energy interaction|***|||
+|Data interaction|||||
+|Material interaction|***|***||
+|spatial interaction||***||
 
 
-**Explination:**
+**Explanation:**
 
 
 
@@ -51,16 +51,25 @@
 
 
          **Subsystem 3**  
-||Subsystem 1  |Subsystem 2 |
-|---------|------------|---------|
-|Energy interaction|***|***|
-|Data interaction|||
-|Material interaction||***|
-|spatial interaction|||
+||Subsystem 1  |Subsystem 2 |Subsystem 4|
+|---------|------------|---------|--------|
+|Energy interaction|***|***|||
+|Data interaction|      |     |||
+|Material interaction|      |***|||
+|spatial interaction|   |     |||
 
-**Explination**:
+**Explanation**:
 
 
+         **Subsystem 4**  
+||Subsystem 1  |Subsystem 2 |Subsystem 3|
+|---------|------------|---------|--------|
+|Energy interaction|||||
+|Data interaction|      |     |||
+|Material interaction|      ||||
+|spatial interaction|   |     |||
+
+**Explanation**:
 
 
 
