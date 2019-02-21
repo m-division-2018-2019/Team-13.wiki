@@ -13,14 +13,13 @@
 |Energy interaction|0|0|0|  
 |Data interaction|1|0|0|
 |Material interaction|0|0|0|
-|Spatial interaction|0|1|1|
+|Spatial interaction|0|0|0|
 
 
 **Explanation**:
                 Sub1->Sub2 The instruction (signals)  given by the sub1 is followed by the sub2.
               
                 
-
 
 
               **subsystem 2**
