@@ -40,19 +40,19 @@ Design a gesture Controlled war robot the robot should be stable on a surface & 
 ## Conceptual Design
 
 ### Design 1
-![](https://user-images.githubusercontent.com/47136371/52963300-648c4900-33c5-11e9-88d9-e1c925434e50.jpeg)
-|Sl.no|Components|
+
+![](https://user-images.githubusercontent.com/47136371/53159858-ba8f0580-35ec-11e9-9570-279a1e30cc62.jpeg)
+|Sl.no|Means|
 |-----|----------|
 |1.|
 
 ### Design 2
-![](https://user-images.githubusercontent.com/47136371/52963488-e7150880-33c5-11e9-8239-45c63ca203e4.jpeg)
+![](https://user-images.githubusercontent.com/47136371/53159935-e4482c80-35ec-11e9-8d27-a000b50d2928.jpeg)
 
 ### Design 3
-![](https://user-images.githubusercontent.com/47136371/52963627-4d9a2680-33c6-11e9-9017-01a846954b8c.jpeg)
+![](https://user-images.githubusercontent.com/47136371/53160014-0b9ef980-35ed-11e9-852b-b93233a25272.jpeg)
 
 ### Design 4
-![](https://user-images.githubusercontent.com/47136371/52967766-15e4ac00-33d1-11e9-8cef-cc1011198c12.jpeg)
+![](https://user-images.githubusercontent.com/47136371/53160066-25d8d780-35ed-11e9-948a-5c20f2d417a8.jpeg)
 
-### Design 5
-![](https://user-images.githubusercontent.com/47136371/52967808-3ad91f00-33d1-11e9-8dbd-ccc2a07a97c8.jpeg)
+
