@@ -42,6 +42,7 @@ Design a gesture Controlled war robot the robot should be stable on a surface & 
 ### Design 1
 
 ![](https://user-images.githubusercontent.com/47136371/53159858-ba8f0580-35ec-11e9-9570-279a1e30cc62.jpeg)
+
 |Sl.no|Means|
 |-----|----------|
 |1.|Shield|
