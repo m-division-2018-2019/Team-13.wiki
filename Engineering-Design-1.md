@@ -54,33 +54,33 @@ Step 1: Prepare a list of design objectives
 |Sl No.|  Objectives |
 |------|-------------|
 |1.| The Robot should be  stable on the surface  and should not topple|
-|2.| There should be no heating of components inside the machine|
+|2.| The Robot should be carried easily (Portable)|
 |3.| The robot should be quick to attack as well as defense himself|
 |4.|The robot should be affordable|
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called pair-Wise comparison chart(PCC)
 
- |Objectives| **Safety**   |   **Stable**       | **Quick**    | **low cost**|**Score**|
+ |Objectives| **Portable**   |   **Stable**       | **Quick**    | **low cost**|**Score**|
  |----------|------------|-------------------------|------------------|-----------|-----|
- |**Safety**  |****        |1                        |1                 |1          |3    |
- |  **Stable**|   0  |****                    | 1                |1          | 2  |
- | **Quick**  |0      |0                       |****              |0      |0 |
- | **low cost**|0           |0                       |0                 |****       |1    |
+ |**Portable**  |****        |0                      |0                 |1          |1   |
+ |  **Stable**|   1  |****                    | 1                |1          | 3 |
+ | **Quick**  |1     |0                       |****              |1      |2 |
+ | **low cost**|0           |0                       |0                 |****       |0    |
 
 Rank the objectives in order of decreasing value of importance 
 
-1.Safety
+1.stable
 
-2.stable
+2.Quick
 
-3.low cost
+3.Portable
 
-4.Quick
+4.low cost
 
 ## Problem Definition version 1.1
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.
+Design a Hand Gesture Controlled toy robot .The robot should be stable on a surface & should not topple on one side . It should be able to Quick in attacking and defensing action. The robot should be carried easily.The robot should be low cost.
 
 ### Identify the Constraints
 
@@ -94,7 +94,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Problem Definition version 1.2
 
-There is a need to design a much more convenient means of interaction of machine with humans.Design a Hand Gesture Controlled toy robot which is safe to use.The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours The robot should be ready in 3 months.
+Design a Hand Gesture Controlled toy robot.The robot should be stable on a surface & should not topple on one side . It should be able to Quick in attacking and defensing action.The robot should be carried easily.The robot should be low cost.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours The robot should be ready in 3 months.
 
 ### Establish Functions
 
@@ -108,7 +108,7 @@ There is a need to design a much more convenient means of interaction of machine
 
 ## Problem Definition version 1.3
 
-Design a Gesture Controlled toy robot .The robot should be stable on a surface & should not topple on one side .The robot should be low cost. It should be able to Quick in attacking and defensing action.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
+Design a Gesture Controlled toy robot.The robot should be stable on a surface & should not topple on one side . It should be able to Quick in attacking and defensing action. The robot should be carried easily.The robot should be low cost.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
 
 
 
