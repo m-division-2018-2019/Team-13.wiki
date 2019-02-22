@@ -78,9 +78,9 @@ Sub 3->Sub 4 : They are connected to the same sub 2
 |spatial interaction|0|1|1|
 
 ### Explanation:
-Sub 2->Sub 3 : sub3 and sub 4 work hand in hand against the enemies
+Sub 4->Sub 3 : sub3 and sub 4 work hand in hand against the enemies
  
-Sub 4->Sub 2 :   sub 2 provides support to sub4
+Sub 4->Sub 2 :   sub 4 is build and attached to  sub 2
 
 
 
