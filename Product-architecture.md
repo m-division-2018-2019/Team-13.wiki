@@ -45,11 +45,11 @@
 
 
 ### Explanation:
-  Sub2->Sub1 There is flow of data signals  which is decoded and  actions are performed.
+  Sub2->Sub1 : There is flow of data signals  which is decoded and  actions are performed.
 
-  Sub2->Sub3 Both  systems  go hand in hand and both are mounted on a single base.
+  Sub2->Sub3 : Both  systems  go hand in hand and both are mounted on a single base.
 
-  Sub2->Sub4  Actions of both the systems go hand in hand and both are mounted on a single base.
+  Sub2->Sub4 : Actions of both the systems go hand in hand and both are mounted on a single base.
                 
 
 
@@ -63,9 +63,9 @@
 |spatial interaction|   0|1|1|
 
 ### Explanation:
-Sub 3->Sub 2   The sub3 iS mounted on sub2 and hence its actions depend on sub2
+Sub 3->Sub 2 : The sub3 iS mounted on sub2 and hence its actions depend on sub2
 
-Sub 3->Sub 4   They are connected to the same sub 2
+Sub 3->Sub 4 : They are connected to the same sub 2
                
 
 ###Subsystem 4 
@@ -78,9 +78,9 @@ Sub 3->Sub 4   They are connected to the same sub 2
 |spatial interaction|0|1|1|
 
 ### Explanation:
-Sub 2->Sub 3   sub3 and sub 4 work hand in hand against the enemies
+Sub 2->Sub 3 : sub3 and sub 4 work hand in hand against the enemies
  
-Sub 4->Sub 2   sub 2 provides support to sub4
+Sub 4->Sub 2 :   sub 2 provides support to sub4
 
 
 
