@@ -1,12 +1,14 @@
 # Product architecture
 ## Glass Box Representation
+![](https://user-images.githubusercontent.com/47136371/53158566-ed83ca00-35e9-11e9-9932-359ae6969554.png)
 
+## Product Architecture
 ![](https://user-images.githubusercontent.com/47136371/53158701-42274500-35ea-11e9-826e-f4bacfa74a87.png)
 
 ## Glass Box with Clustering
 ![](https://user-images.githubusercontent.com/47136676/53197797-f653ba80-3640-11e9-95a6-a76f70ea4599.png)
 
-## Function Tree
+## Product Hierarchy
 ![](https://user-images.githubusercontent.com/47136633/53194563-a4f3fd00-3639-11e9-9b4a-1a771dd08b4d.png)
 
 ## Identified sub system list:
