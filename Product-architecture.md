@@ -20,7 +20,7 @@
 |3|Attacking unit|
 |4|Defencing unit|
 
- ### subsystem 1
+ ### Subsystem 1
 |                 |Subsystem 2 |Subsystem 3 |subsystem 4|
 |-----------------|------------|---------|--------|
 |Energy interaction|0|0|0|  
@@ -35,7 +35,7 @@
                 
 
 
- ### subsystem 2
+ ### Subsystem 2
 |               |Subsystem 1  |Subsystem 3 |Subsystem 4|
 |---------------|-----------------|-----------|---------|
 |Energy interaction|0|0|0|
@@ -68,7 +68,7 @@ Sub 3->Sub 2 : The sub3 iS mounted on sub2 and hence its actions depend on sub2
 Sub 3->Sub 4 : They are connected to the same sub 2
                
 
-###Subsystem 4 
+## Subsystem 4 
  
 |          |Subsystem 1  |Subsystem 2 |Subsystem 3|
 |----------|-------------|------------|-----------|
@@ -78,7 +78,7 @@ Sub 3->Sub 4 : They are connected to the same sub 2
 |spatial interaction|0|1|1|
 
 ### Explanation:
-Sub 4->Sub 3 : sub3 and sub 4 work hand in hand against the enemies
+Sub 4->Sub 3 : Sub 3 and sub 4 work hand in hand against the enemies
  
 Sub 4->Sub 2 :   sub 4 is build and attached to  sub 2
 
