@@ -20,6 +20,6 @@
 |-----|---------|
 |1|Arduino Mega|
 |2|433 MHz RF receiver|
-|3|L293D motor driver IC|
-|4|Lipo Battery|
-|6|Jumper Wires|
+|3|Lipo Battery|
+|4|Jumper Wires|
+|5|Breadboard|
