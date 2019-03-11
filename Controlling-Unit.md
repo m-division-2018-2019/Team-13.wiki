@@ -5,8 +5,8 @@
 
 |Sl No|Part Name|Material|Description|Quantity Required|
 |-----|---------|--------|-----------|-----------------|
-|1|Arduino Mega||
-|2| RF receiver||433 MHz|
-|3|Lipo Battery||7.4V|
+|1|Arduino Mega|||1|
+|2| RF receiver||433 MHz|1|
+|3|Lipo Battery||7.4V|1|
 |4|Jumper Wires|||10|
 |5|Breadboard|||1|
