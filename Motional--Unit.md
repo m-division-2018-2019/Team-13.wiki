@@ -8,4 +8,5 @@
 
 
 
-## Sub unit
+##Bill Of Materials
+|Sl No|Part Name|Material|Description|Quantity|Fabrication Process|
