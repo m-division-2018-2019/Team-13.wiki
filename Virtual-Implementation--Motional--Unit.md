@@ -1,14 +1,14 @@
 ## Circuit Diagram
 
 
-
+## Virtual Design
 
 ## Flow Chart
+![](https://user-images.githubusercontent.com/47136676/54135126-3edfe600-443f-11e9-8c32-65f8d2223b7d.png)
 
 
 
-
-##Bill Of Materials
+## Bill Of Materials
 
 |Sl No|Part Name|Material|Description|Quantity|Fabrication Process|
 |-----|---------|--------|-----------|--------|-------------------|
