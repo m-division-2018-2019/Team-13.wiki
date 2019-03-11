@@ -20,3 +20,11 @@
 
 
 ## Bill of Materials
+|Sl no|Part Names|Material|Description|Quantity|Fabrication process|
+|-----|----------|--------|-----------|--------|-------------------|
+|1.|dc motor||60 rpm|1||
+|2.|spokes|metal|diameter-1cm length-4cm|6|cutting machine|
+|3.|wedge|metal|length-12cm width 4cm height-3cm|1|universal vertical and horizontal milling|
+|4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
+|5.|connecting wires|||||
+|6.|Nuts and Bolts|||||
