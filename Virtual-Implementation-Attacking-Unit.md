@@ -1,7 +1,6 @@
 ## Circuit diagram
 
-![](https://user-images.githubusercontent.com/47136371/54142442-b157c280-444d-11e9-91fb-1fbbc93926bb.jpg)
-
+![](https://user-images.githubusercontent.com/47136371/54144011-fb8e7300-4450-11e9-9ccd-918e9fbf64df.jpg)
 ## Virtual Design
 
 ### 1.Attacking arm
