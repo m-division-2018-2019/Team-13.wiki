@@ -11,7 +11,9 @@
 ## Bill of materials
 |Sl no|Part Name|Material|Description|Quantity required|Fabrication process|
 |-----|---------|--------|-----------|-----------------|-------------------|
-|1.|DC motors|
-|2.|Arms|
-|3.|Blades|
-|4.|Relay|
+|1.|DC motors||60 rpm|2||
+|2.|Arms|Acrylic|length-20cm width-5cm thickness-0.5cm|2||
+|3.|Spinner|metal|Diameter-11cm thickness 1cm|1||
+|4.|Relay||2 channel relay|1||
+|5.|Nuts and Bolts|metal||||
+|6.|lipo battery||12V (12Ah)|1||
