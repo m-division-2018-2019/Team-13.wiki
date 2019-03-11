@@ -1,9 +1,6 @@
 # Defense Unit
 ## Circuit Diagram
-
-
-
-
+![](https://user-images.githubusercontent.com/47136371/54142618-22977580-444e-11e9-85db-928ae4f7d4a3.png)
 
 ## Virtual  Design
 ### 1.Wedge
