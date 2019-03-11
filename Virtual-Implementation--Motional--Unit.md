@@ -1,5 +1,6 @@
 ## Circuit Diagram
 
+![](https://user-images.githubusercontent.com/47136371/54139641-05f83f00-4448-11e9-8b39-ca8913fc44ad.png)
 
 ## Virtual Design
 
