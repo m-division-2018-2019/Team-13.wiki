@@ -13,6 +13,10 @@
 ### 3.Spokes
 ![](https://user-images.githubusercontent.com/47136676/54125906-48ac1e00-442c-11e9-9028-c5d99e236252.png)
 
+### Cam Mechanism
+
+![](https://user-images.githubusercontent.com/47136371/54143143-398a9780-444f-11e9-9c0c-31ea741f598e.png)
+
 ## Flow Chart
 ![](https://user-images.githubusercontent.com/47136676/54134907-cda03300-443e-11e9-900e-0b2734c1703a.png)
 
