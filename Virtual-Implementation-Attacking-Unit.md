@@ -6,9 +6,13 @@
 
 ### 1.Attacking arm
 ![](https://user-images.githubusercontent.com/47136676/54126073-b35d5980-442c-11e9-8d1b-1edb76919e24.png)
+
 ## Flow Chart
 
+![](https://user-images.githubusercontent.com/47136676/54135326-99794200-443f-11e9-89b0-c5a7613225fd.png)
+
 ## Bill of materials
+
 |Sl no|Part Name|Material|Description|Quantity required|Fabrication process|
 |-----|---------|--------|-----------|-----------------|-------------------|
 |1.|DC motors||60 rpm|2||
