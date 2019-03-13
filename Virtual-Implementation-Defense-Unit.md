@@ -1,6 +1,6 @@
 # Defense Unit
 ## Circuit Diagram
-![](https://user-images.githubusercontent.com/47136371/54142618-22977580-444e-11e9-85db-928ae4f7d4a3.png)
+![](https://user-images.githubusercontent.com/47136371/54290424-f0625100-45d0-11e9-8ab8-faab8a367b80.jpg)
 
 ## Virtual  Design
 ### 1.Wedge
@@ -29,4 +29,4 @@
 |4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
 |5.|connecting wires|||||
 |6.|Nuts and Bolts|||||
-|7.|lipo battery||12V (12Ah)|1||
+|7.|lipo battery||12V (12Ah)|2||
