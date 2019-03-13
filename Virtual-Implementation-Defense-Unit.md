@@ -18,8 +18,7 @@
 ![](https://user-images.githubusercontent.com/47136371/54143143-398a9780-444f-11e9-9c0c-31ea741f598e.png)
 
 ## Flow Chart
-![](https://user-images.githubusercontent.com/47136676/54134907-cda03300-443e-11e9-900e-0b2734c1703a.png)
-
+![](https://user-images.githubusercontent.com/47136371/54288442-78def280-45cd-11e9-999d-e41b56312b20.jpg)
 
 ## Bill of Materials
 |Sl no|Part Names|Material|Description|Quantity|Fabrication process|
@@ -30,3 +29,4 @@
 |4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
 |5.|connecting wires|||||
 |6.|Nuts and Bolts|||||
+|7.|lipo battery||12V (12Ah)|1||
