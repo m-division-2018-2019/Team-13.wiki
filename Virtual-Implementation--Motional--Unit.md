@@ -5,9 +5,7 @@
 ## Virtual Design
 
 ## Flow Chart
-![](https://user-images.githubusercontent.com/47136676/54135126-3edfe600-443f-11e9-8c32-65f8d2223b7d.png)
-
-
+![](https://user-images.githubusercontent.com/47136676/54291238-4be10e80-45d2-11e9-9574-c77fa377545d.jpg)
 
 ## Bill Of Materials
 
