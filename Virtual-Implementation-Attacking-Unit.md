@@ -1,6 +1,6 @@
 ## Circuit diagram
 
-![](https://user-images.githubusercontent.com/47136371/54144011-fb8e7300-4450-11e9-9ccd-918e9fbf64df.jpg)
+![](https://user-images.githubusercontent.com/47136371/54281609-1cc1a180-45c0-11e9-98c1-e5d7540096b5.jpg)
 ## Virtual Design
 
 ### 1.Attacking arm
@@ -19,5 +19,5 @@
 |3.|Spinner|metal|Diameter-11cm thickness 1cm|1||
 |4.|Relay||2 channel relay|2||
 |5.|Nuts and Bolts|metal||||
-|6.|lipo battery||12V (12Ah)|1||
+|6.|lipo battery||12V (12Ah)|2||
 |7.|bluetooth receiver|||1||
