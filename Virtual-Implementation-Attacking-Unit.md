@@ -1,14 +1,16 @@
+## Virtual Design
+### 1.Attacking arm
+
+![](https://user-images.githubusercontent.com/47136676/54126073-b35d5980-442c-11e9-8d1b-1edb76919e24.png)
+
 ## Circuit diagram
 
 ![](https://user-images.githubusercontent.com/47136371/54281609-1cc1a180-45c0-11e9-98c1-e5d7540096b5.jpg)
-## Virtual Design
 
-### 1.Attacking arm
-![](https://user-images.githubusercontent.com/47136676/54126073-b35d5980-442c-11e9-8d1b-1edb76919e24.png)
 
 ## Flow Chart
 
-![](https://user-images.githubusercontent.com/47136676/54135326-99794200-443f-11e9-89b0-c5a7613225fd.png)
+![](https://user-images.githubusercontent.com/47136676/54295114-6e762600-45d8-11e9-81a5-9a2f987062b7.jpeg)
 
 ## Bill of materials
 
