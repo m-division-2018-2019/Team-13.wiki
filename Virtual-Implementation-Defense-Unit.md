@@ -5,7 +5,7 @@
 
 
 ## Circuit Diagram
-![](https://user-images.githubusercontent.com/47136371/54290424-f0625100-45d0-11e9-8ab8-faab8a367b80.jpg)
+![](https://user-images.githubusercontent.com/47136371/54365582-1e10ce00-4695-11e9-83c3-4dfb7d592034.jpg)
 
 ## Virtual  Design
 ### 1.Wedge
