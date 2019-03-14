@@ -2,7 +2,7 @@
 
 ## Flow Chart
 
-![](https://user-images.githubusercontent.com/47136676/54295114-6e762600-45d8-11e9-81a5-9a2f987062b7.jpeg)
+![](https://github.com/m-division-2018-2019/Team-13/blob/master/Screenshot%20(12).png?raw=true)
 
 ## Circuit diagram
 
