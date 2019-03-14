@@ -1,15 +1,14 @@
-## Virtual Design
-
-![](https://user-images.githubusercontent.com/47136676/54294847-f445a180-45d7-11e9-8f77-b0f7d69a5787.jpeg)
-
+## Flow Chart
+![](https://user-images.githubusercontent.com/47136676/54364818-a9895f80-4693-11e9-875e-fa7f123c8c12.jpg)
 ## Circuit Diagram
 
 ![](https://user-images.githubusercontent.com/47136371/54139641-05f83f00-4448-11e9-8b39-ca8913fc44ad.png)
 
+## Virtual Design
+
+![](https://user-images.githubusercontent.com/47136676/54294847-f445a180-45d7-11e9-8f77-b0f7d69a5787.jpeg)
 
 
-## Flow Chart
-![](https://user-images.githubusercontent.com/47136676/54291238-4be10e80-45d2-11e9-9574-c77fa377545d.jpg)
 
 ## Bill Of Materials
 
