@@ -3,7 +3,7 @@
 ![](https://user-images.githubusercontent.com/47136676/54364818-a9895f80-4693-11e9-875e-fa7f123c8c12.jpg)
 ## Circuit Diagram
 
-![](https://user-images.githubusercontent.com/47136371/54139641-05f83f00-4448-11e9-8b39-ca8913fc44ad.png)
+![](https://user-images.githubusercontent.com/47136371/54368007-5e724b00-4699-11e9-87bb-d7b96b4218dd.jpg)
 
 ## Virtual Design
 
