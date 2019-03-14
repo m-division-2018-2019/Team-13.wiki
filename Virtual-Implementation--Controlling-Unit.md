@@ -1,5 +1,8 @@
 # Controlling Unit
 
+## Flow Chart
+![](https://user-images.githubusercontent.com/47136676/54295389-ecd2c800-45d8-11e9-8c25-5f7c2a1ce713.jpeg)
+
 ## Circuit Diagram
 ### Transmitting Section
 
@@ -8,8 +11,6 @@
 
 ![](https://user-images.githubusercontent.com/47136371/54304402-109f0980-45eb-11e9-8c2a-2a92a51ec3d5.jpg)
 
-## Flow Chart
-![](https://user-images.githubusercontent.com/47136676/54295389-ecd2c800-45d8-11e9-8c25-5f7c2a1ce713.jpeg)
 
 
 ## Bill of Materials
