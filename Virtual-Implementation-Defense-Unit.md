@@ -1,4 +1,9 @@
 # Defense Unit
+
+## Flow Chart
+![](https://user-images.githubusercontent.com/47136371/54288442-78def280-45cd-11e9-999d-e41b56312b20.jpg)
+
+# Defense Unit
 ## Circuit Diagram
 ![](https://user-images.githubusercontent.com/47136371/54290424-f0625100-45d0-11e9-8ab8-faab8a367b80.jpg)
 
@@ -17,8 +22,6 @@
 
 ![](https://user-images.githubusercontent.com/47136371/54143143-398a9780-444f-11e9-9c0c-31ea741f598e.png)
 
-## Flow Chart
-![](https://user-images.githubusercontent.com/47136371/54288442-78def280-45cd-11e9-999d-e41b56312b20.jpg)
 
 ## Bill of Materials
 |Sl no|Part Names|Material|Description|Quantity|Fabrication process|
