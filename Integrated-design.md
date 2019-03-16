@@ -4,10 +4,12 @@
 ## Circuit Diagram
 
 ![](https://user-images.githubusercontent.com/47136371/54365244-7f846d00-4694-11e9-82c1-93c5d4e8773b.jpg)
-##  Virtual Design
-![](https://github.com/m-division-2018-2019/Team-13/blob/master/Screenshot%20(3).png?raw=true)
 
-## Bill of Materials
+##  Virtual Design
+![](https://user-images.githubusercontent.com/47136676/54470793-)
+
+
+
 ## Bill of Materials
 |Sl No|Part Name|Material|Description|Quantity Required|
 |-----|---------|--------|-----------|-----------------|
