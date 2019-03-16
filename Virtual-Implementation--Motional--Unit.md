@@ -1,15 +1,15 @@
 # Motional unit
+
 ## Flow Chart
 ![](https://user-images.githubusercontent.com/47136676/54364818-a9895f80-4693-11e9-875e-fa7f123c8c12.jpg)
+
 ## Circuit Diagram
 
 ![](https://user-images.githubusercontent.com/47136371/54368007-5e724b00-4699-11e9-87bb-d7b96b4218dd.jpg)
 
 ## Virtual Design
 
-![](https://user-images.githubusercontent.com/47136676/54294847-f445a180-45d7-11e9-8f77-b0f7d69a5787.jpeg)
-
-
+![](https://user-images.githubusercontent.com/47136676/54470827-e9a42b80-47d4-11e9-8afd-9b8b5c839441.png)
 
 ## Bill Of Materials
 
