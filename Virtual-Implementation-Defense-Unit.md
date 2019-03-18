@@ -32,4 +32,4 @@
 |4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
 |5.|connecting wires|||||
 |6.|Nuts and Bolts|||||
-|7.|lipo battery||12V (7.5Ah) |2||
+|7.|battery||12V (7.5Ah) |2||
