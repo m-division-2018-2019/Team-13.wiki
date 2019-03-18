@@ -1,7 +1,7 @@
 # Controlling Unit
 
 ## Flow Chart
-![](https://user-images.githubusercontent.com/47136371/54532056-dcda3000-49ac-11e9-8eba-c0920b06d725.jpg)
+![](https://user-images.githubusercontent.com/47136371/54551702-96003080-49d4-11e9-8d0b-93841e960cc0.jpg)
 
 ## Circuit Diagram
 ### Transmitting Section
