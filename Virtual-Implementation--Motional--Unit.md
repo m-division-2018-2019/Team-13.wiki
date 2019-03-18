@@ -15,10 +15,10 @@
 
 |Sl No|Part Name|Material|Description|Quantity|Fabrication Process|
 |-----|---------|--------|-----------|--------|-------------------|
-|1.|DC motor||60rpm|4|-|
-|2.|Wheels||Diameter-5cm|4|-|
-|3.|Lipo Battery||12V (12Ah)|1|-|
-|4.|Chassis |Acrylic sheet|length-25cm width-23cm|1|-|
+|1.|DC motor||60rpm|2|-|
+|2.|Wheels||Diameter-7cm|4|-|
+|3.|Lipo Battery||12V (7.5Ah)|1|-|
+|4.|Chassis |Acrylic sheet|length-27cm width-21cm|1|-|
 |5.|Relay||4 channel relay|1|-|
 |6.|Nuts and Bolts|metal|||-|
 |7.|Breadboard|plastic||1|-|
