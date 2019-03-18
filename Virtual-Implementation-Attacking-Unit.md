@@ -27,5 +27,5 @@
 |3.|Spinner|metal|Diameter-11cm thickness 1cm|1||
 |4.|Relay||2 channel relay|2||
 |5.|Nuts and Bolts|metal||||
-|6.|lipo battery||12V (12Ah)|2||
+|6.|battery||12V (12Ah)|2||
 |7.|bluetooth receiver|||1||
