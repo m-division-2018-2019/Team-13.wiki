@@ -3,7 +3,7 @@
 
 ## Circuit Diagram
 
-![](https://user-images.githubusercontent.com/47136371/54365244-7f846d00-4694-11e9-82c1-93c5d4e8773b.jpg)
+![](https://user-images.githubusercontent.com/47136371/54532723-80781000-49ae-11e9-86d3-7cb8cb898c43.jpg)
 
 ##  Virtual Design
 ![](https://user-images.githubusercontent.com/47136676/54470793-1c99ef80-47d4-11e9-91e3-5c655c2bbff6.png)
@@ -15,17 +15,17 @@
 |-----|---------|--------|-----------|-----------------|
 |1|Arduino Mega||ATmega 2560|1|
 |2| RF receiver||433 MHz|1|
-|3|Lipo Battery||12V|2|
+|3|Lipo Battery||12V (7.5Ah)|2|
 |4|RF Transmitter||433 MHz|1|
 |5|Lilypad arduino|||1|
 |6|Encoder IC||HT12E|1|
 |7|Accelerometer||ADXL335|1|
 |8|Resistor||750kohm, 33kohm|1|
 |9|Decoder IC||HT12D|1|
-|10|DC motor||60rpm|7|-|
-|11.|Wheels||Diameter-5cm|4|-|
-|12.|Chassis |Acrylic sheet|length-25cm width-23cm|1|-|
-|13.|Relay||2 channel relay|7|-||
+|10|DC motor||60rpm|5|-|
+|11.|Wheels||Diameter-7cm|4|-|
+|12.|Chassis |Acrylic sheet|length-27cm width-21cm|1|-|
+|13.|Relay||2 channel relay|5|-||
 |15.|Arms|Acrylic sheet and duck tape |length-20cm width-5cm thickness-0.5cm|2||
 |16.|Spinner|metal|Diameter-11cm thickness 1cm|1||
 |17.|Bluetooth receiver|||1||
