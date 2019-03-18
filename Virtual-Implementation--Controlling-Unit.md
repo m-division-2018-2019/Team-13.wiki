@@ -18,7 +18,7 @@
 |-----|---------|--------|-----------|-----------------|
 |1|Arduino Mega||ATmega 2560|1|
 |2| RF receiver||433 MHz|1|
-|3|Lipo Battery||12V (7.5 Ah)|2|
+|3| Battery||12V (7.5 Ah)|2|
 |4|Jumper Wires|||-|
 |5|Breadboard|||2|
 |6|RF Transmitter||433 MHz|1|
