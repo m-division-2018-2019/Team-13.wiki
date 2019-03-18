@@ -1,7 +1,7 @@
 # Motional unit
 
 ## Flow Chart
-![](https://user-images.githubusercontent.com/47136676/54364818-a9895f80-4693-11e9-875e-fa7f123c8c12.jpg)
+![](https://user-images.githubusercontent.com/47136676/54549638-7e26ad80-49d0-11e9-92ad-5e78a60287cb.jpg)
 
 ## Circuit Diagram
 
