@@ -15,9 +15,9 @@
 |-----|---------|--------|-----------|-----------------|
 |1|Arduino Mega||ATmega 2560|1|
 |2| RF receiver||433 MHz|1|
-|3|Lipo Battery||12V (7.5Ah)|2|
+|3| Battery||12V (7.5Ah)|2|
 |4|RF Transmitter||433 MHz|1|
-|5|Lilypad arduino|||1|
+|5| arduino uno |||1|
 |6|Encoder IC||HT12E|1|
 |7|Accelerometer||ADXL335|1|
 |8|Resistor||750kohm, 33kohm|1|
