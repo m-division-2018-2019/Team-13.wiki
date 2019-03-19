@@ -17,7 +17,7 @@
 |-----|---------|--------|-----------|--------|-------------------|
 |1.|DC motor||60rpm|2|-|
 |2.|Wheels||Diameter-7cm|4|-|
-|3.|Lipo Battery||12V (7.5Ah)|1|-|
+|3.|Battery||12V (7.5Ah)|1|-|
 |4.|Chassis |Acrylic sheet|length-27cm width-21cm|1|-|
 |5.|Relay||4 channel relay|1|-|
 |6.|Nuts and Bolts|metal|||-|
