@@ -6,7 +6,7 @@
 
 ## Circuit Diagram
 
-![](https://user-images.githubusercontent.com/47136371/54532659-57577f80-49ae-11e9-8db9-e4e5f0eab8ea.jpg)
+![](https://user-images.githubusercontent.com/47136371/54880813-45bf1d80-4e6f-11e9-8bcc-957a99d3d68d.jpg)
 
 ## Virtual Design
 
