@@ -1,4 +1,4 @@
-# Sub-System Name-Attacking Unit
+# Sub-System Name-Defensing Unit
 ## Fabrication Plan
 
 ## Interaction Aspects Details
