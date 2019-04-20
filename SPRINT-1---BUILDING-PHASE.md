@@ -1,5 +1,4 @@
-# BUILDING PHASE
-## Sub-System Name-Motional Unit
+# Sub-System Name-Motional Unit
 
 ## Fabrication Plan
 
