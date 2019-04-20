@@ -18,197 +18,89 @@ int in3=6;
 
 int in4=7;
 
-void forward()
+void setup() {
 
-{
+  
 
-    digitalWrite(en1,HIGH);
+pinMode(en1,OUTPUT);
 
-    digitalWrite(en2,HIGH);
+pinMode(en2,OUTPUT);
 
-    digitalWrite(in1,HIGH);
+pinMode(in1,OUTPUT);
 
-    digitalWrite(in2,LOW);
+pinMode(in2,OUTPUT);
 
-    digitalWrite(in3,HIGH);
+pinMode(in3,OUTPUT);
 
-    digitalWrite(in4,LOW);
-
-    
-
-}
-
-void backward()
-
-{
-
-    digitalWrite(en1,HIGH);
-
-    digitalWrite(en2,HIGH);
-
-    digitalWrite(in1,LOW);
-
-    digitalWrite(in2,HIGH);
-
-    digitalWrite(in3,LOW);
-
-    digitalWrite(in4,HIGH);
-
-   
-
-}
-
-void left()
-
-{
-
-    digitalWrite(en1,HIGH);
-
-    digitalWrite(en2,HIGH);
-
-    digitalWrite(in1,HIGH);
-
-    digitalWrite(in2,LOW);
-
-    digitalWrite(in3,LOW);
-
-    digitalWrite(in4,HIGH);
-
-    
-
-}
-
-void right()
-
-{
-
-    digitalWrite(en1,HIGH);
-
-    digitalWrite(en2,HIGH);
-
-    digitalWrite(in1,LOW);
-
-    digitalWrite(in2,HIGH);
-
-    digitalWrite(in3,HIGH);
-
-    digitalWrite(in4,LOW);
-
-    
+pinMode(in4,OUTPUT);
 
 }
 
 
 
-void stop()
+void loop() {
 
-{
+  
 
-    digitalWrite(en1,LOW);
+digitalWrite(en1,HIGH);
 
-    digitalWrite(en2,LOW);
+digitalWrite(en2,HIGH);
 
-    digitalWrite(in1,LOW);
+digitalWrite(in1,HIGH);
 
-    digitalWrite(in2,LOW);
+digitalWrite(in2,LOW);
 
-    digitalWrite(in3,LOW);
+digitalWrite(in3,HIGH);
 
-    digitalWrite(in4,LOW);
+digitalWrite(in4,LOW);
 
-   
+delay(2000);
 
-}
+digitalWrite(en1,HIGH);
+
+digitalWrite(en2,HIGH);
+
+digitalWrite(in1,LOW);
+
+digitalWrite(in2,HIGH);
+
+digitalWrite(in3,LOW);
+
+digitalWrite(in4,HIGH);
+
+delay(2000);
+
+digitalWrite(en1,HIGH);
+
+digitalWrite(en2,HIGH);
+
+digitalWrite(in1,HIGH);
+
+digitalWrite(in2,LOW);
+
+digitalWrite(in3,LOW);
+
+digitalWrite(in4,HIGH);
+
+delay(3000);
 
 
 
-void setup()
+digitalWrite(en1,HIGH);
 
-{
+digitalWrite(en2,HIGH);
 
- 
+digitalWrite(in1,LOW);
 
-    Serial.begin(9600);
+digitalWrite(in2,HIGH);
 
-    pinMode(en1,OUTPUT);
+digitalWrite(in3,HIGH);
 
-    pinMode(en2,OUTPUT);
+digitalWrite(in4,LOW);
 
-    pinMode(in1,OUTPUT);
-
-    pinMode(in2,OUTPUT);
-
-    pinMode(in3,OUTPUT);
-
-    pinMode(in4,OUTPUT);
-
-}
-
-void loop()
-
-{
-
-    char data;
-
-    while(Serial.available())
-
-    {
-
-        char data=Serial.read();
-
-        if(data=='F')
-
-        {
-
-            Serial.println("FORWARD");
-
-            forward();
-
-         }
-
-        else if(data=='B')
-
-        {
-
-            Serial.println("BACKWARD");
-
-            backward();
-
-        }
-
-        else if (data=='R')
-
-        {
-
-            Serial.println("RIGHT");
-
-            right();
-
-        }
-
-        else if (data=='L')
-
-        {
-            Serial.println("LEFT");
-
-            left();
-
-            }
-
-        else if(data=='S')
-
-          { 
-
-          Serial.println("STOP");
-
-            stop();
-
-          } 
-
-     }
+delay(3000);
 
 }
-
 ## Built Sub System Photo
 ### Virtual
 
