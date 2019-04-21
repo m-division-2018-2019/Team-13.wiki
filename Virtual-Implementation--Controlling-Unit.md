@@ -4,12 +4,8 @@
 ![](https://user-images.githubusercontent.com/47136371/54551702-96003080-49d4-11e9-8d0b-93841e960cc0.jpg)
 
 ## Circuit Diagram
-### Transmitting Section
 
-![](https://user-images.githubusercontent.com/47136371/54552613-8681e700-49d6-11e9-9fd9-7aa657092c15.jpg)
-### Receiver Section
-
-![](https://user-images.githubusercontent.com/47136371/54304402-109f0980-45eb-11e9-8c2a-2a92a51ec3d5.jpg)
+![](https://user-images.githubusercontent.com/47136371/54281609-1cc1a180-45c0-11e9-98c1-e5d7540096b5.jpg)
 
 
 
