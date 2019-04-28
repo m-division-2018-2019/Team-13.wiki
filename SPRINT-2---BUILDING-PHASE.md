@@ -1,7 +1,10 @@
 # Sub-System name- Controlling Unit
+
 ## Fabrication Plan
+Through an mobile application we can control the movement of the robot using the Bluetooth module.
 
 ## Interaction Aspect Details
+There is data interaction between motional,controlling and attacking subsystems.
 
 ## Program
 
@@ -211,3 +214,6 @@ void loop()
 ## Built Sub System Photo 
 
 ![](https://user-images.githubusercontent.com/47136371/56452975-8ec39e00-6357-11e9-978e-5e4230f800af.jpeg)
+
+## Functionality Report
+Through the hand gestures we are able to move the robot in forward,backward,right,and left using the mobile app.
