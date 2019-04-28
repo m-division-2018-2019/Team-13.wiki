@@ -1,7 +1,10 @@
-# Sub-System Name-Defensing Unit
+# Sub-System Name-Defensing 
+
 ## Fabrication Plan
+For the spokes we used the grinding operation of screws . And for the shield and wedge we did sheet metal bending. Holes were drilled on both chassis ,shield and wedge so that we could fix it to the chassis. Laser cutting of acrylic sheet was done for the cam mechanism.
 
 ## Interaction Aspects Details
+There is spatial interaction between motional and defensing subsystems.
 
 ## Program
 
@@ -312,4 +315,8 @@ void loop()
 
 
 ### Physical
+
+
+## Functionality Test Report
+The spokes move in and out through cam mechanism. The shield and wedge defend the robot from the opponents.
 
