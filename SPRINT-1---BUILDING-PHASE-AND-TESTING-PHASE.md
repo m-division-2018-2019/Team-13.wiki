@@ -1,8 +1,10 @@
 # Sub-System Name-Motional Unit
 
 ## Fabrication Plan
+   Sheet metal bending was done on the sheet for making the chassis. Holes were drilled on the sheet metal to fit the clamps and motor of 60 rpm were fixed.
 
 ## Interaction Aspects Details
+There is data interaction between controlling and motional subsystems. And spatial interaction between wheels motors and chassis.
 
 ## Program
 
@@ -109,3 +111,9 @@ delay(3000);
 ### Physical
 
 ![](https://user-images.githubusercontent.com/47136371/56452907-40fa6600-6356-11e9-81b2-2c4746a3c0a7.jpeg)
+
+
+#TESTING PHASE
+
+##Functionality Test Report
+The robot moves left,forward,backward,right through hand gestures using Bluetooth. It was submitted on 25th March 2019.
