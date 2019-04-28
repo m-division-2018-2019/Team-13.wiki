@@ -113,8 +113,8 @@ delay(3000);
 ![](https://user-images.githubusercontent.com/47136371/56452907-40fa6600-6356-11e9-81b2-2c4746a3c0a7.jpeg)
 
 
-#TESTING PHASE
+# TESTING PHASE
 
-##Functionality Test Report
+## Functionality Test Report
 
 The robot moves left,forward,backward,right through hand gestures using Bluetooth. It was submitted on 25th March 2019.
