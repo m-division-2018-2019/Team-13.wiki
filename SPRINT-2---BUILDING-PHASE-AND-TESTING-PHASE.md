@@ -1,4 +1,4 @@
-# Sub-System name- Controlling Unit
+# Sub-System name- Controlling 
 
 ## Fabrication Plan
 Through an mobile application we can control the movement of the robot using the Bluetooth module.
