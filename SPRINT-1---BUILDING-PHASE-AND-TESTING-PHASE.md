@@ -1,4 +1,4 @@
-# Sub-System Name-Motional Unit
+# Sub-System Name-Motional 
 
 ## Fabrication Plan
    Sheet metal bending was done on the sheet for making the chassis. Holes were drilled on the sheet metal to fit the clamps and motor of 60 rpm were fixed.
