@@ -1,4 +1,4 @@
-# Sub-System Name-Attacking Unit
+# Sub-System Name-Attacking 
 
 ## Fabrication Plan
 laser cutting of acrylic sheet was done to build the arm and blade is used as the spinner. the spinner is connected to 500rpm motor. And the fixed with chassis using motor clamps. The arm is connected to the servo motor and controlled via Bluetooth.
