@@ -1,5 +1,9 @@
-## Overall Learning
+## Overview
 
-The course project has helped us in many ways:
+The main aim of the course has been to teach us to work like an Engineer with ethics and develop solution to the given problem statement. The problem definition given to us was “Gesture based Robotics”. In recent days, most of the industries are equipped with automated devices to increase the productivity and efficiency. Several robots have been developed based on the need of application. Amongst them the most fascinating one is the Gesture Controlled Robot. A Gesture Controlled robot is a kind of robot which can be controlled by your hand gestures and has been an innovation in the arena of robotics. In the current decade, the booming growth of gesture control is devastatingly eradicating keyboards and mouse for communication purpose with PC.  This has made it possible to pacify the thirst of simple and reliable devices which is need of the current society. Hence working on this topic was a great experience.
 
-Initially we were thought what is our role as an Engineer.We 
+## About the Solution
+
+We have built a War Robot named “Duncan 13”.  Initially four different brains with different skills were teamed up together. The whole team was very interactive during the entire course project. The course helped us to develop multiple skills (technically, mechanically). The execution of the project began step by step. Beginning with planning, designing, virtual implementation and last the show stopper is the physical implementation. The war robot we built has multiple functions that is, to attack the enemies, defend itself and move smoothly. There were many challenges initially since we were the freshers with minimum technical knowledge and a team with contrasting ideas. Encouraging and motivational guidance from our mentor, our efforts and dedication towards building the bot has made us reach this stage where we  see ourselves as proud Engineers. 
+
+
