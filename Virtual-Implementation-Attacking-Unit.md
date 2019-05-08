@@ -22,10 +22,10 @@
 
 |Sl no|Part Name|Material|Description|Quantity required|Fabrication process|
 |-----|---------|--------|-----------|-----------------|-------------------|
-|1.|DC motors||60 rpm|2||
+|1.|DC motor||500 rpm|1||
 |2.|Arms|Acrylic|length-20cm width-5cm thickness-0.5cm|2||
-|3.|Spinner|metal|Diameter-11cm thickness 1cm|1||
-|4.|Relay||2 channel relay|2||
+|3.|Spinner|metal|Diameter-11cm thickness 0.1cm|1||
+|4.|Relay||2 channel relay|1||
 |5.|Nuts and Bolts|metal||||
-|6.|battery||12V (12Ah)|2||
-|7.|bluetooth receiver|||1||
+|6.|battery||12V (1.3Ah)|2||
+|7.|bluetooth receiver||HC-05|1||
