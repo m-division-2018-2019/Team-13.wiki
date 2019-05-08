@@ -1,9 +1,9 @@
 # Product Architecture
 ## Glass Box Representation
-![](https://user-images.githubusercontent.com/47136371/53158566-ed83ca00-35e9-11e9-9932-359ae6969554.png)
+![](https://user-images.githubusercontent.com/47136371/57351844-fe6fc080-7180-11e9-8806-781e5f4b91aa.png)
 
 ## Product Architecture
-![](https://user-images.githubusercontent.com/47136371/53158701-42274500-35ea-11e9-826e-f4bacfa74a87.png)
+![](https://user-images.githubusercontent.com/47136371/57352832-31678380-7184-11e9-92ff-f20f20d5e37f.png)
 
 ## Glass Box with Clustering
 ![](https://user-images.githubusercontent.com/47136676/53197797-f653ba80-3640-11e9-95a6-a76f70ea4599.png)
