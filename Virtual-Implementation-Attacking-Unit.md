@@ -19,11 +19,11 @@
 |Sl no|Part Name|Material|Description|Quantity required|Fabrication process|
 |-----|---------|--------|-----------|-----------------|-------------------|
 |1.|DC motor||500 rpm|1||
-|2.|Arms|Acrylic|length-20cm width-5cm thickness-0.5cm|2||
+|2.|Arms|Acrylic|length-20cm width-5cm thickness-0.5cm|1|laser cutting|
 |3.|Spinner|metal|Diameter-11cm thickness 0.1cm|1||
 |4.|Relay||2 channel relay|1||
 |5.|Nuts and Bolts|metal||||
-|6.|battery||12V (1.3Ah)|2||
+|6.|battery||12V (1.3Ah)|1||
 |7.|bluetooth module||HC-05|1||
-|8|Servo motor||MG995|1||
-|9|Arduino Mega||Atmega 2560|1||
+|8.|Servo motor||MG995|1||
+|9.|Arduino Mega||Atmega 2560|1||
