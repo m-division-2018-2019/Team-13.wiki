@@ -308,13 +308,26 @@ void loop()
 ![](https://user-images.githubusercontent.com/47136676/54141989-bec07d00-444c-11e9-904e-14aba654db1e.png)
 
 ### 2.Shield
+
 ![](https://user-images.githubusercontent.com/47136676/54125808-07b40980-442c-11e9-92ff-cf7807f9cc48.png)
 
 ### 3.Spokes
+
 ![](https://user-images.githubusercontent.com/47136676/54125906-48ac1e00-442c-11e9-9028-c5d99e236252.png)
 
 
-### Physical
+## Physical
+### 1.Spokes
+
+![](https://user-images.githubusercontent.com/47136371/57356922-501f4780-718f-11e9-8f9f-9654f44b53bc.jpeg)
+
+### 2.Wedge
+
+![](https://user-images.githubusercontent.com/47136371/57357019-852b9a00-718f-11e9-89f2-f616963f93e5.jpeg)
+
+### 3.Shield
+
+![](https://user-images.githubusercontent.com/47136371/57357053-9d9bb480-718f-11e9-8503-729f992c0a84.jpeg)
 
 
 ## Functionality Test Report
