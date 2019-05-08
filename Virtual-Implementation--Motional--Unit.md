@@ -20,10 +20,10 @@
 |2.|Wheels||Diameter-7cm|4|-|
 |3.|Battery||12V (1.3Ah)|1|-|
 |4.|Chassis |sheet metal|length-27cm width-21cm|1|-|
-|5.|Motor Driver||L298|1|-|
+|5.|Motor Driver||L298N|1|-|
 |6.|Nuts and Bolts|metal|||-|
 |7.|Breadboard|plastic||1|-|
-|8.|Connecting Wires||||
-|9.|Jumper Wires||||
-|10|Motor clamps|||4||
-|11|Arduino mega||Atmega 2560|1||
+|8.|Connecting Wires|||-|
+|9.|Jumper Wires|||-|
+|10|Motor clamps|||4|-|
+|11|Arduino mega||Atmega 2560|1|-|
