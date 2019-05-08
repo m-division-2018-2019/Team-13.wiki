@@ -13,13 +13,10 @@
 |Sl No|Part Name|Material|Description|Quantity Required|
 |-----|---------|--------|-----------|-----------------|
 |1|Arduino Mega||ATmega 2560|1|
-|2| RF receiver||433 MHz|1|
-|3| Battery||12V (7.5 Ah)|2|
-|4|Jumper Wires|||-|
+|2| Battery||12V (1.3 Ah)|2|
+|3|Jumper Wires|||-|
 |5|Breadboard|||2|
-|6|RF Transmitter||433 MHz|1|
-|7|Arduino Uno|||1|
-|8|Encoder IC||HT12E|1|
-|9|Aceelerometer||ADXL335|1|
-|10|Resistor||750kohm, 33kohm|1|
-|11|Decoder IC||HT12D|1|
+|6|Bluetooth module||HC-05|1|
+|7|2 channel relay|||2|
+|8|DC motor||60 rpm|2|
+
