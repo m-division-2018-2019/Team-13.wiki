@@ -25,7 +25,7 @@
 |10.|Bluetooth receiver|||1||
 |11.|Spokes|metal|diameter-0.6cm length-130cm|4|cutting machine|
 |12.|Wedge|metal|length-12cm width 4cm height-3cm|1|universal vertical and horizontal milling|
-|13.|Sheild|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
+|13.|Shield|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
 |14.|Jumper Wires|||-|
 |15.|Breadboard|||1|
 |16.|Nuts and Bolts|metal||-|
