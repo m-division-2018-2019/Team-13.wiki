@@ -21,12 +21,12 @@ Gesture based robotics is slowly gaining its momentum in industrial applications
 |-------|---------------------|-------------------------|-----------------------|
 |1.|    On what surface should the robot work?   |On smooth as well as rough surface|Objective|
 |2.|    Any specific design specification?         |Appearance should be like a war Robot|objective|
-|3.|    What safety measures do you want in your device?|The device should not get overheated| Objective |
+|3.|    What safety measures do you want in your device?|The components should not get short circuited| Objective |
 |4.|    Should the robot be portable or stationary?|It should be freely movable |Objective
 |5.|    What output do you want from the device?|Attack the opponent and defend itself| Objective|
 |6.|    What should be the functioning time?|It should work for at least 3 hour |Constraint| 
-|6.|    What should be the mass of the robot?|On an average the weight should be 2 kg |Constraint| 
-|7.|    What should be dimension of the robot?|The robot should be easily carried(35 cm x 25 cm x 35 cm)|Constraint |
+|6.|    What should be the mass of the robot?|On an average the weight should be 3 kg |Constraint| 
+|7.|    What should be dimension of the robot?|The robot should be easily carried|Constraint |
 |8.|    What should be the cost of the product?|It should be less than 5000 Rs|constraint|
 |9.|    How should the robot interact?|Through hand gestures  |Function|
 |10.|   What are the functions the robot should perform?|It should attack and defense himself|Function|
@@ -39,10 +39,10 @@ Gesture based robotics is slowly gaining its momentum in industrial applications
 
 |S No.|Observation and from Lit-survey|Requirements|
 |-----|-------------------------------|------------|
-|1.| Based on the cost of the machines from the market | the cost of the machine should not exceed 4500 Rs|
-|2.| Based on the size of the available machines   |the size should be 2 feet x 1.5 feet x 2 feet   |
-|3.| Based on the standard weights available in the market   | the weight should not exceed 2 kg       |
-|4.| Based on the functioning time of machines available from market |it should work for about 1 hours            |                 
+|1.| Based on the cost of the machines from the market | the cost of the machine should not exceed 5000 Rs|
+|2.| Based on the size of the available machines   |the size should be 1 feet x 1 feet x 1 feet   |
+|3.| Based on the standard weights available in the market   | the weight should not exceed 3 kg       |
+|4.| Based on the functioning time of machines available from market |it should work for about 3hours            |                 
  
 
 
@@ -80,13 +80,13 @@ Rank the objectives in order of decreasing value of importance
 
 ## Problem Definition version 1.1
 
-Design a Hand Gesture Controlled war robot .The robot should be stable on a surface & should not topple on one side . It should be able to Quick in attacking and defensing action. The robot should be carried easily.The robot should be low cost.
+Design a Hand Gesture Controlled war robot .The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action. The robot should be carried easily.
 
 ### Identify the Constraints
 
-1.The robot should cost less than 4500 RS.
+1.The robot should cost less than 5000 RS.
 
-2.The dimensions of the robot should be 35 cm x 25 cm x 35 cm
+2.The dimensions of the robot should be 1 feet x 1 feet x 1 feet
 
 3.The robot  should be ready within 3 months.
 
@@ -94,7 +94,7 @@ Design a Hand Gesture Controlled war robot .The robot should be stable on a surf
 
 ## Problem Definition version 1.2
 
-Design a Hand Gesture Controlled war robot.The robot should be stable on a surface & should not topple on one side . It should be able to Quick in attacking and defensing action.The robot should be carried easily.The robot should be low cost.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours The robot should be ready in 3 months.
+Design a Hand Gesture Controlled war robot.The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action.The robot should be carried easily.The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.
 
 ### Establish Functions
 
@@ -108,7 +108,7 @@ Design a Hand Gesture Controlled war robot.The robot should be stable on a surfa
 
 ## Problem Definition version 1.3
 
-Design a Gesture Controlled war robot.The robot should be stable on a surface & should not topple on one side . It should be able to Quick in attacking and defensing action. The robot should be carried easily.The robot should be low cost.The cost of building the robot should not exceed 4500 Rs.The dimensions of the robot should be 2 feet X 1.5 feet X 2 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
+Design a Gesture Controlled war robot.The robot should be stable on a surface & should not topple  . It should be able to Quick in attacking and defensing action. The robot should be carried easily..The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
 
 
 
