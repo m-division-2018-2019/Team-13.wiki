@@ -26,10 +26,13 @@
 ## Bill of Materials
 |Sl no|Part Names|Material|Description|Quantity|Fabrication process|
 |-----|----------|--------|-----------|--------|-------------------|
-|1.|dc motor||60 rpm|1||
-|2.|spokes|metal|diameter-1cm length-4cm|6|cutting machine|
-|3.|wedge|metal|length-12cm width 4cm height-3cm|1|universal vertical and horizontal milling|
-|4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
+|1.|dc motor||100 rpm|1||
+|2.|spokes|metal|diameter-0.6cm length-130cm|4|grinding machine|
+|3.|wedge|metal|length-12cm width 4cm height-3cm|1|sheet metal bending|
+|4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|sheet metal bending|
 |5.|connecting wires|||||
 |6.|Nuts and Bolts|||||
-|7.|battery||12V (7.5Ah) |2||
+|7.|battery||12V (1.3Ah) |1||
+|8.|Arduino mega||aTmega 2560|1||
+|9|cam|acrylic|diameter-15cm|1|laser cutting|
+|10|Relay||2 channel|1||
