@@ -80,7 +80,7 @@ Rank the objectives in order of decreasing value of importance
 
 ## Problem Definition version 1.1
 
-Design a Hand Gesture Controlled war robot .The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action. The robot should be carried easily.
+Design a Hand Gesture Controlled war robot .The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action. The robot should be easy to carry.
 
 ### Identify the Constraints
 
@@ -94,7 +94,7 @@ Design a Hand Gesture Controlled war robot .The robot should be stable on a surf
 
 ## Problem Definition version 1.2
 
-Design a Hand Gesture Controlled war robot.The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action.The robot should be carried easily.The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.
+Design a Hand Gesture Controlled war robot.The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action.The robot should be easy to carry and safe to use.The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.
 
 ### Establish Functions
 
@@ -108,7 +108,7 @@ Design a Hand Gesture Controlled war robot.The robot should be stable on a surfa
 
 ## Problem Definition version 1.3
 
-Design a Gesture Controlled war robot.The robot should be stable on a surface & should not topple  . It should be able to Quick in attacking and defensing action. The robot should be carried easily..The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.The robot should  respond to hand gestures.
+Design a Gesture Controlled War robot.The robot should be stable on a surface & should not topple . It should be Quick in attacking and defensing actions. The robot should be easy to carry and safe to use.The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours and should be ready in 3 months.The robot should be controlled through hand Gestures.
 
 
 
