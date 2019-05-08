@@ -6,7 +6,7 @@
 ![](https://user-images.githubusercontent.com/47136371/57352832-31678380-7184-11e9-92ff-f20f20d5e37f.png)
 
 ## Glass Box with Clustering
-![](https://user-images.githubusercontent.com/47136676/53197797-f653ba80-3640-11e9-95a6-a76f70ea4599.png)
+![](https://user-images.githubusercontent.com/47136371/57357196-02570f00-7190-11e9-9da1-a252ebec704e.png)
 
 ## Components Hierarchy
 ![](https://user-images.githubusercontent.com/47136633/53194563-a4f3fd00-3639-11e9-9b4a-1a771dd08b4d.png)
