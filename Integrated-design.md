@@ -23,7 +23,7 @@
 |8.|Arms|Acrylic sheet|length-20cm width-5cm thickness-0.5cm|1|laser cutting|
 |9.|Spinner|metal|Diameter-11cm thickness 0.1cm|1||
 |10.|Bluetooth receiver|||1||
-|11.|Spokes|metal|diameter-0.6cm length-130cm|4|cutting machine|
+|11.|Spokes|metal|diameter-0.6cm length-130mm|4|cutting machine|
 |12.|Wedge|metal|length-12cm width 4cm height-3cm|1|universal vertical and horizontal milling|
 |13.|Shield|metal|height-7cm length-44cm thickness-1cm|1|universal vertical milling|
 |14.|Jumper Wires|||-|
