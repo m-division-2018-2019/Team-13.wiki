@@ -26,3 +26,4 @@
 |8.|Connecting Wires||||
 |9.|Jumper Wires||||
 |10|Motor clamps|||4||
+|11|Arduino mega||Atmega 2560|1||
