@@ -27,7 +27,7 @@
 |Sl no|Part Names|Material|Description|Quantity|Fabrication process|
 |-----|----------|--------|-----------|--------|-------------------|
 |1.|dc motor||100 rpm|1||
-|2.|spokes|metal|diameter-0.6cm length-130cm|4|grinding machine|
+|2.|spokes|metal|diameter-0.6cm length-130mm|4|grinding machine|
 |3.|wedge|metal|length-12cm width 4cm height-3cm|1|sheet metal bending|
 |4.|sheild|metal|height-7cm length-44cm thickness-1cm|1|sheet metal bending|
 |5.|connecting wires|||||
