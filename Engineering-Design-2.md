@@ -30,7 +30,7 @@ Design a Gesture Controlled War robot.The robot should be stable on a surface & 
 
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
 
-![](https://user-images.githubusercontent.com/47136371/53158566-ed83ca00-35e9-11e9-9932-359ae6969554.png)
+![](https://user-images.githubusercontent.com/47136371/57351844-fe6fc080-7180-11e9-8806-781e5f4b91aa.png)
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 ![](https://user-images.githubusercontent.com/47136371/52912261-06803880-32d5-11e9-8238-f2db31773ceb.png)
