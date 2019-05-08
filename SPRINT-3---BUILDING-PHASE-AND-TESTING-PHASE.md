@@ -281,5 +281,5 @@ void loop()
 ![](https://user-images.githubusercontent.com/47136371/56453130-c7b14200-635a-11e9-9680-cd1b461822dc.jpeg)
 
 ## Functionality Test Report
-Through the mobile app via Bluetooth module we are able to control the movement of the arm. The arm moves up and down at angle of 45 degree.
+Through the mobile app via Bluetooth module we are able to control the movement of the arm. The arm moves up and down at angle of 45 degree. It was submitted on 3rd april 2019.
 
