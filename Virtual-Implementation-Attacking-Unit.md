@@ -14,10 +14,6 @@
 ![](https://user-images.githubusercontent.com/47136676/54126073-b35d5980-442c-11e9-8d1b-1edb76919e24.png)
 
 
-
-
-
-
 ## Bill of materials
 
 |Sl no|Part Name|Material|Description|Quantity required|Fabrication process|
@@ -28,4 +24,6 @@
 |4.|Relay||2 channel relay|1||
 |5.|Nuts and Bolts|metal||||
 |6.|battery||12V (1.3Ah)|2||
-|7.|bluetooth receiver||HC-05|1||
+|7.|bluetooth module||HC-05|1||
+|8|Servo motor||MG995|1||
+|9|Arduino Mega||Atmega 2560|1||
