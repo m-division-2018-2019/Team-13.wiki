@@ -24,12 +24,12 @@ Gesture based robotics is slowly gaining its momentum in industrial applications
 |3.|    What safety measures do you want in your device?|The device should not get overheated| Objective |
 |4.|    Should the robot be portable or stationary?|It should be freely movable |Objective
 |5.|    What output do you want from the device?|Attack the opponent and defend itself| Objective|
-|6.|    What should be the functioning time?|It should work for at least 1 hour |Constraint| 
+|6.|    What should be the functioning time?|It should work for at least 3 hour |Constraint| 
 |6.|    What should be the mass of the robot?|On an average the weight should be 2 kg |Constraint| 
 |7.|    What should be dimension of the robot?|The robot should be easily carried(35 cm x 25 cm x 35 cm)|Constraint |
-|8.|    What should be the cost of the product?|It should be less than 4500 Rs|constraint|
-|9.|    How should the robot interact?|Through hand gestures and voice control| Function|
-|10.|   what are the functions the robot should perform?|It should attack and defense himself|Function|
+|8.|    What should be the cost of the product?|It should be less than 5000 Rs|constraint|
+|9.|    How should the robot interact?|Through hand gestures  |Function|
+|10.|   What are the functions the robot should perform?|It should attack and defense himself|Function|
 |11.|   How age group can use the robot?| Its a toy for a children and also a prototype of a war robot |Function|
 |12.|   Any Extra features Required?|Bluetooth connectivity |Function| 
 
