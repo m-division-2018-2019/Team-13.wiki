@@ -318,5 +318,5 @@ void loop()
 
 
 ## Functionality Test Report
-The spokes move in and out through cam mechanism. The shield and wedge defend the robot from the opponents.
+The spokes move in and out through cam mechanism. The shield and wedge defend the robot from the opponents. It was submitted on 7th April 2019.
 
